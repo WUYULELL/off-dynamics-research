@@ -1,0 +1,18 @@
+[auto_runner] start 2026-11-29T15:58:42+08:00 host=<HOSTNAME> attempt=1 CUDA_VISIBLE_DEVICES=0 maxsec=28800
+[auto_runner] python=~/conda-envs/offdynamics38/bin/python
+[asrc] job=j013_adapt_preflight CUDA_VISIBLE_DEVICES=0
+Traceback (most recent call last):
+  File "~/auto_jobs/j013_adapt_preflight/code/controller.py", line 19, in main
+    code = module.main(cfg)
+  File "~/auto_jobs/j013_adapt_preflight/code/ctl_preflight.py", line 209, in main
+    d4rl = asrc_data.import_d4rl()
+  File "~/auto_jobs/j013_adapt_preflight/code/asrc_data.py", line 52, in import_d4rl
+    import d4rl
+  File "~/auto_jobs/j013_adapt_preflight/code/d4rl/__init__.py", line 7, in <module>
+    from d4rl.offline_env import set_dataset_path, get_keys
+  File "~/auto_jobs/j013_adapt_preflight/code/d4rl/offline_env.py", line 8, in <module>
+    from tqdm import tqdm
+ModuleNotFoundError: No module named 'tqdm'
+
+[asrc] exit code 1
+[auto_runner] end 2026-11-29T15:59:46+08:00 rc=1

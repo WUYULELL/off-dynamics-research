@@ -1,0 +1,16 @@
+[auto_runner] start 2026-11-29T15:58:57+08:00 host=<HOSTNAME> attempt=1 CUDA_VISIBLE_DEVICES=2 maxsec=57600
+[auto_runner] python=~/conda-envs/offdynamics38/bin/python
+[asrc] job=j015a_dyn_models CUDA_VISIBLE_DEVICES=2
+[j015a_dyn_models 2026-11-29T08:00:59Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:01:59Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:02:59Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:03:59Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:04:59Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:06:00Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:07:00Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:08:00Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:09:00Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:10:00Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:11:01Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:12:01Z] source pending 4 running 6 done 0 failed 0
+[j015a_dyn_models 2026-11-29T08:13:01Z] source pending 4 running 6 done 0 failed 0

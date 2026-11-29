@@ -1,0 +1,6 @@
+{
+  "time": "2026-11-29T07:59:45Z",
+  "job": "j013_adapt_preflight",
+  "phase": "controller_error",
+  "traceback": "Traceback (most recent call last):\n  File \"~/auto_jobs/j013_adapt_preflight/code/controller.py\", line 19, in main\n    code = module.main(cfg)\n  File \"~/auto_jobs/j013_adapt_preflight/code/ctl_preflight.py\", line 209, in main\n    d4rl = asrc_data.import_d4rl()\n  File \"~/auto_jobs/j013_adapt_preflight/code/asrc_data.py\", line 52, in import_d4rl\n    import d4rl\n  File \"~/auto_jobs/j013_adapt_preflight/code/d4rl/__init__.py\", line 7, in <module>\n    from d4rl.offline_env import set_dataset_path, get_keys\n  File \"~/auto_jobs/j013_adapt_preflight/code/d4rl/offline_env.py\", line 8, in <module>\n    from tqdm import tqdm\nModuleNotFoundError: No module named 'tqdm'\n"
+}

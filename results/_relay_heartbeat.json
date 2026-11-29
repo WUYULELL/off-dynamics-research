@@ -1,10 +1,7 @@
 {
-  "time": "2026-11-29T15:58:57+08:00",
-  "time_epoch": 1795939137,
-  "running": [
-    "j013_adapt_preflight",
-    "j015a_dyn_models"
-  ],
+  "time": "2026-11-29T16:13:58+08:00",
+  "time_epoch": 1795940038,
+  "running": [],
   "pending": [
     "j010b_survey_walker"
   ]

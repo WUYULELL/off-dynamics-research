@@ -1,0 +1,17 @@
+{
+  "time": "2026-11-29T08:13:01Z",
+  "phase": "source",
+  "pending": 4,
+  "running": 6,
+  "done": 0,
+  "failed": 0,
+  "memory_used": 0.06344098784268448,
+  "progress": {
+    "source_hopper_s3129": "135000/1000000",
+    "source_hopper_s3130": "135000/1000000",
+    "source_hopper_s3131": "140000/1000000",
+    "source_hopper_s3132": "135000/1000000",
+    "source_hopper_s3133": "125000/1000000",
+    "source_walker2d_s3129": "125000/1000000"
+  }
+}
