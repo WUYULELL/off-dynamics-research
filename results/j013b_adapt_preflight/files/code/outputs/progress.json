@@ -1,0 +1,15 @@
+{
+  "time": "2026-11-29T11:05:51Z",
+  "phase": "throughput",
+  "pending": 0,
+  "running": 4,
+  "done": 2,
+  "failed": 0,
+  "memory_used": 0.06746750734802376,
+  "progress": {
+    "thr_rho20T_hoplegm_s2999": "20000/20000",
+    "thr_rho100T_hoplegm_s2999": "19000/20000",
+    "thr_rho80T_hoplegm_s2999": "20000/20000",
+    "thr_rho80R_hoplegm_s2999": "20000/20000"
+  }
+}

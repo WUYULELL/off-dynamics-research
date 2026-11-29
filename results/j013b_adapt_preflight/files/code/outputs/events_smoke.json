@@ -1,0 +1,98 @@
+[
+  {
+    "time": "2026-11-29T10:11:59Z",
+    "event": "start",
+    "job": "smoke_rho0_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:12:19Z",
+    "event": "start",
+    "job": "smoke_rho80_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:12:39Z",
+    "event": "start",
+    "job": "smoke_rho20T_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:12:59Z",
+    "event": "start",
+    "job": "smoke_rho100T_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:13:20Z",
+    "event": "start",
+    "job": "smoke_rho80T_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:13:40Z",
+    "event": "start",
+    "job": "smoke_rho80R_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:14:10Z",
+    "event": "exit",
+    "job": "smoke_rho20T_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 1,
+    "completed": false
+  },
+  {
+    "time": "2026-11-29T10:14:10Z",
+    "event": "exit",
+    "job": "smoke_rho100T_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 1,
+    "completed": false
+  },
+  {
+    "time": "2026-11-29T10:15:00Z",
+    "event": "exit",
+    "job": "smoke_rho0_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T10:15:10Z",
+    "event": "exit",
+    "job": "smoke_rho80_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T10:16:10Z",
+    "event": "exit",
+    "job": "smoke_rho80T_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T10:16:40Z",
+    "event": "exit",
+    "job": "smoke_rho80R_hopfootm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]

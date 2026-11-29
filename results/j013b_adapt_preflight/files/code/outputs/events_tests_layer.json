@@ -1,0 +1,34 @@
+[
+  {
+    "time": "2026-11-29T10:07:48Z",
+    "event": "start",
+    "job": "test_layer_hoplegm",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:08:08Z",
+    "event": "start",
+    "job": "test_layer_walkthih",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:10:59Z",
+    "event": "exit",
+    "job": "test_layer_hoplegm",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T10:11:49Z",
+    "event": "exit",
+    "job": "test_layer_walkthih",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]

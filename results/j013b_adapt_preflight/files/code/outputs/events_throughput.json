@@ -1,0 +1,98 @@
+[
+  {
+    "time": "2026-11-29T10:38:45Z",
+    "event": "start",
+    "job": "thr_rho0_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:38:45Z",
+    "event": "start",
+    "job": "thr_rho80_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:38:45Z",
+    "event": "start",
+    "job": "thr_rho20T_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:38:46Z",
+    "event": "start",
+    "job": "thr_rho100T_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:38:46Z",
+    "event": "start",
+    "job": "thr_rho80T_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T10:38:46Z",
+    "event": "start",
+    "job": "thr_rho80R_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-11-29T11:02:40Z",
+    "event": "exit",
+    "job": "thr_rho0_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T11:02:40Z",
+    "event": "exit",
+    "job": "thr_rho80_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T11:06:01Z",
+    "event": "exit",
+    "job": "thr_rho20T_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T11:06:01Z",
+    "event": "exit",
+    "job": "thr_rho80T_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T11:06:01Z",
+    "event": "exit",
+    "job": "thr_rho80R_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-11-29T11:06:11Z",
+    "event": "exit",
+    "job": "thr_rho100T_hoplegm_s2999",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]
