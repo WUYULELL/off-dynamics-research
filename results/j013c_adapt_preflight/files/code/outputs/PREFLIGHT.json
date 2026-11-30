@@ -1,0 +1,2536 @@
+{
+  "job": "j013c_adapt_preflight",
+  "started": "2026-11-30T07:19:58Z",
+  "checks": {
+    "frozen_official": {
+      "frozen_files": 43,
+      "official": {
+        "otdf_official/algo/OTDF.py": {
+          "sha256": "af78c07d83abc5ca41e8e80581e788d91fa6d46f53b1078920dc5f4f88fcc898",
+          "crlf_checkout_sha256": "93575496e5171207a89968b1dc66e3b7af363bc84a81a905bf04c242aff5a32a"
+        },
+        "otdf_official/algo/utils.py": {
+          "sha256": "3eb5cd0249b91216ad507ac44c24a3eca6ce914e8c11334c3faa3efe7cc64801",
+          "crlf_checkout_sha256": "8f78857a82f03d039d00ca6f85c6aadcd3fada9c0642aa0828cec0cc7df0c875"
+        },
+        "otdf_official/info.py": {
+          "sha256": "487707945b042a7cd93f9a0d0802f516fe7975309d2f3319a3e785652a4a47a3",
+          "crlf_checkout_sha256": "fd4b47387a6e782c56fe63491fd93678d65a86340994452b142e2cda0952240b"
+        },
+        "otdf_official/make_otdf_cost.py": {
+          "sha256": "8a7dec164f9df030440f9d4024fb64d469906b05533070324027c75093bfec37",
+          "crlf_checkout_sha256": "831c67cb50c931a27be4bfd9a41e945acadbe22b0c338a625374f7aabc19bac5"
+        },
+        "otdf_official/train_otdf.py": {
+          "sha256": "203347335831b10495037862148eabe6b1d0af15489990bf21a8a7e761501f88",
+          "crlf_checkout_sha256": "19abd768440180b68917540f43440e65bd31e25b432f61dcc73d40f450747062"
+        },
+        "otdf_official/config/otdf/hopper.yaml": {
+          "sha256": "a3acb00ecee00ddafcb1b5d2a6ea5732acad34d4123dcc8f59b514ecf1898c32"
+        },
+        "otdf_official/config/otdf/hopper_morph.yaml": {
+          "sha256": "0a0649be9be27a29137937d25ce1cf0d5e132f89716b48f0a125ac729e585e66"
+        },
+        "otdf_official/config/otdf/walker2d.yaml": {
+          "sha256": "09403a50bcc4e6ac0d990864bbb0327d0aee9433cebb57155e71155c9a53fc63"
+        },
+        "otdf_official/config/otdf/walker2d_gravity.yaml": {
+          "sha256": "48e3e4127acc2d1d4a00f61075133a204e7dbf87cf019dd2af7958a619701816"
+        },
+        "otdf_official/config/otdf/walker2d_morph.yaml": {
+          "sha256": "e004ba0eebb0796e40a80e1c2732d3a9204a05afced32f9e6d07aa1163807816"
+        },
+        "otdf_official/envs/assets/hopper_morph.xml": {
+          "sha256": "003f4d6399dddba9417f7af1b2579d766481e441d5e86f1469e9e87ac27fc7e5"
+        },
+        "d4rl/__init__.py": {
+          "sha256": "e553e6157ad01efd1e7bc43ffc6260211dd0d9792c5d47145bbd767948aca750",
+          "crlf_checkout_sha256": "67fb5606d33c686d23315cb5dbd08a7ff9312f2be27e75599e1b7f23a4baa830"
+        },
+        "d4rl/infos.py": {
+          "sha256": "4460cbb9d49e05d5b494a94f922bac1ed3ee559dbf298fd14a658f70f8c86732"
+        },
+        "d4rl/offline_env.py": {
+          "sha256": "e5c82d394ec71d569654ecfec110672dc82ef084c0ee09e646b7ce3f1333c834",
+          "crlf_checkout_sha256": "314261682aa0bc2035ef56aadaca394f1d0a5c70172ca823636e6b3d8c799713"
+        }
+      }
+    },
+    "xml": {
+      "hopper-kinematic-footjnt-medium": "196bb3d0b556155b5b733a9d1ab13701f2a0e8e5463ab0f262698046fb39cdf4",
+      "walker2d-gravity-2.0": "4041a0d451c958febe91a5c17f2dc32426024a1578ebfa7c93958673bf37e4c3",
+      "walker2d-morph-leg-hard": "ef5c6f10e3d5602be00250b8897e12fea21d6d4a640f3ff671856e5f7fcbd491",
+      "hopper-kinematic-legjnt-medium": "11e5861cd1fcd4142418978911b95240001f142282f3cacdacfe99bf3a1209a8",
+      "walker2d-kinematic-thighjnt-hard": "cabadec6f494e02ae4d9ff3bc37d4f81401f8cb87a8d54a8fdca177f91724458",
+      "walker2d-gravity-0.5": "52761d753cba01e0c28588afd809b2f2aa6be651cf470ca595600d8527b1c260",
+      "hopper-morph": "003f4d6399dddba9417f7af1b2579d766481e441d5e86f1469e9e87ac27fc7e5"
+    },
+    "data_files": "passed",
+    "arrays_match_ot_manifest": "passed",
+    "cost_length_equals_source_rows": "passed",
+    "unit_tests": "passed",
+    "smoke": "passed",
+    "throughput": "passed",
+    "state_restoration": "passed"
+  },
+  "blocked": [],
+  "failures": [],
+  "notes": [],
+  "environment": {
+    "python": "3.8.13",
+    "cpu_count": 128,
+    "cpu_affinity": 128,
+    "memory_used_fraction": 0.02355509743717077,
+    "numpy": "1.23.5",
+    "torch": "1.11.0+cu113",
+    "gym": "0.18.3",
+    "h5py": "3.11.0",
+    "yaml": "6.0.3",
+    "tqdm": "4.70.1",
+    "scipy": "1.4.1"
+  },
+  "ot": {
+    "python": "~/conda-envs/otdf_ot/bin/python3.10",
+    "versions": {
+      "jax": "0.4.20",
+      "jaxlib": "0.4.20",
+      "ott": "0.4.5",
+      "jaxopt": "?",
+      "h5py": "3.11.0",
+      "numpy": "1.26.4"
+    },
+    "probes": [
+      {
+        "python": "~/conda-envs/offdynamics38/bin/python3.8",
+        "result": "import failed",
+        "stderr_tail": "vs/offdynamics38/lib/python3.8/importlib/__init__.py\", line 127, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n  File \"<frozen importlib._bootstrap>\", line 1014, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 991, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 973, in _find_and_load_unlocked\nModuleNotFoundError: No module named 'jax'\n"
+      },
+      {
+        "python": "~/conda-envs/otdf_ot/bin/python3.10",
+        "result": "ok",
+        "versions": {
+          "jax": "0.4.20",
+          "jaxlib": "0.4.20",
+          "ott": "0.4.5",
+          "jaxopt": "?",
+          "h5py": "3.11.0",
+          "numpy": "1.26.4"
+        }
+      }
+    ],
+    "parallel_processes": 7,
+    "failed": {},
+    "timed_out": false,
+    "status": "done"
+  },
+  "unit_tests": {
+    "test_a_hoplegm": {
+      "test": "a",
+      "task": "hopper-kinematic-legjnt-medium",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 98.83296179771423,
+      "identical": true,
+      "compared_entries": 170,
+      "differing": [],
+      "finite": true,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 300,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "sanity_w_far_half_differs": true,
+      "passed": true,
+      "seconds": 460.7183310985565
+    },
+    "test_a_walkthih": {
+      "test": "a",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 127.83511638641357,
+      "identical": true,
+      "compared_entries": 170,
+      "differing": [],
+      "finite": true,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 300,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "sanity_w_far_half_differs": true,
+      "passed": true,
+      "seconds": 464.87636709213257
+    },
+    "test_b_hopfootm": {
+      "test": "b",
+      "task": "hopper-kinematic-footjnt-medium",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 100.04782390594482,
+      "official_finite": true,
+      "tiered_finite": true,
+      "tiered_near_rows": 11,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 300,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 330.4634802341461
+    },
+    "test_b_walkg20": {
+      "test": "b",
+      "task": "walker2d-gravity-2.0",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 136.11198544502258,
+      "official_finite": true,
+      "tiered_finite": true,
+      "tiered_near_rows": 0,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 300,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "passed": true,
+      "seconds": 373.6824083328247
+    },
+    "test_b_walklegh": {
+      "test": "b",
+      "task": "walker2d-morph-leg-hard",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 131.3321659564972,
+      "official_finite": true,
+      "tiered_finite": true,
+      "tiered_near_rows": 5,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 300,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 372.26475501060486
+    },
+    "test_b_hoplegm": {
+      "test": "b",
+      "task": "hopper-kinematic-legjnt-medium",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 117.22036480903625,
+      "official_finite": true,
+      "tiered_finite": true,
+      "tiered_near_rows": 241,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 356.1179573535919
+    },
+    "test_b_walkthih": {
+      "test": "b",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 117.88161063194275,
+      "official_finite": true,
+      "tiered_finite": true,
+      "tiered_near_rows": 198,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 329.0748975276947
+    },
+    "test_b_walkg05": {
+      "test": "b",
+      "task": "walker2d-gravity-0.5",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 112.35541939735413,
+      "official_finite": true,
+      "tiered_finite": true,
+      "tiered_near_rows": 85704,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 333.0983073711395
+    },
+    "test_b_hopmorph": {
+      "test": "b",
+      "task": "hopper-morph",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 109.336345911026,
+      "official_finite": true,
+      "tiered_finite": true,
+      "tiered_near_rows": 8,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 300,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 337.57248306274414
+    },
+    "test_c_hopfootm": {
+      "test": "c",
+      "task": "hopper-kinematic-footjnt-medium",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 112.9921805858612,
+      "tiered_finite": true,
+      "official_finite": true,
+      "near_rows": 14,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 300,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 338.9981336593628
+    },
+    "test_c_walkg20": {
+      "test": "c",
+      "task": "walker2d-gravity-2.0",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 111.37965321540833,
+      "tiered_finite": true,
+      "official_finite": true,
+      "near_rows": 0,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 300,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "passed": true,
+      "seconds": 339.1334195137024
+    },
+    "test_c_walklegh": {
+      "test": "c",
+      "task": "walker2d-morph-leg-hard",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 116.94559836387634,
+      "tiered_finite": true,
+      "official_finite": true,
+      "near_rows": 5,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 300,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 341.3038558959961
+    },
+    "test_c_hoplegm": {
+      "test": "c",
+      "task": "hopper-kinematic-legjnt-medium",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 102.62287378311157,
+      "tiered_finite": true,
+      "official_finite": true,
+      "near_rows": 284,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 305.0631959438324
+    },
+    "test_c_walkthih": {
+      "test": "c",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 107.07765793800354,
+      "tiered_finite": true,
+      "official_finite": true,
+      "near_rows": 232,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 312.42166686058044
+    },
+    "test_c_walkg05": {
+      "test": "c",
+      "task": "walker2d-gravity-0.5",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 115.5107684135437,
+      "tiered_finite": true,
+      "official_finite": true,
+      "near_rows": 107151,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 317.8588037490845
+    },
+    "test_c_hopmorph": {
+      "test": "c",
+      "task": "hopper-morph",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "synthetic",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 95.2759120464325,
+      "tiered_finite": true,
+      "official_finite": true,
+      "near_rows": 10,
+      "tiered_stats": {
+        "steps": 300,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 300,
+        "near_rows": 19200
+      },
+      "passed": true,
+      "seconds": 296.32105326652527
+    },
+    "test_d_hopfootm": {
+      "near_rows": 14,
+      "random_rows": 14,
+      "same_size": true,
+      "random_inside_ret": true,
+      "random_unique": true,
+      "reproducible": true,
+      "overlap_with_near": 0,
+      "ret_rows": 799998,
+      "near_digest": "53ee21bbda39eca39ad5487cc587201a3092a83c401765a574194c73350eca13",
+      "random_digest": "accaecc20e7df2ec9e34095fb08f773f5ba192d982fddce6c4646c7d3065c25f",
+      "passed": true,
+      "test": "d",
+      "task": "hopper-kinematic-footjnt-medium",
+      "cost_kind": "real"
+    },
+    "test_d_walkg20": {
+      "near_rows": 0,
+      "random_rows": 0,
+      "same_size": true,
+      "random_inside_ret": true,
+      "random_unique": true,
+      "reproducible": true,
+      "overlap_with_near": 0,
+      "ret_rows": 799457,
+      "near_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "random_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true,
+      "test": "d",
+      "task": "walker2d-gravity-2.0",
+      "cost_kind": "real"
+    },
+    "test_d_walklegh": {
+      "near_rows": 5,
+      "random_rows": 5,
+      "same_size": true,
+      "random_inside_ret": true,
+      "random_unique": true,
+      "reproducible": true,
+      "overlap_with_near": 0,
+      "ret_rows": 799457,
+      "near_digest": "47d6c7b3a0523d634a3702fda5a8c39cc6fcd91d0954bed5a54528713da062d5",
+      "random_digest": "de268c86686842e62ba96eb81a7c84872d794fdbb061bfba2471845d58e3f519",
+      "passed": true,
+      "test": "d",
+      "task": "walker2d-morph-leg-hard",
+      "cost_kind": "real"
+    },
+    "test_d_hoplegm": {
+      "near_rows": 284,
+      "random_rows": 284,
+      "same_size": true,
+      "random_inside_ret": true,
+      "random_unique": true,
+      "reproducible": true,
+      "overlap_with_near": 0,
+      "ret_rows": 799998,
+      "near_digest": "ed8e6acf536288f1f40d4e4dd2e1dcebe5fbc0920c9b50a6ff8a986b6197801c",
+      "random_digest": "ede3bf09de1943e4e98f9bb09390dd9d62c3a5acad43f130824cf33e01034c72",
+      "passed": true,
+      "test": "d",
+      "task": "hopper-kinematic-legjnt-medium",
+      "cost_kind": "real"
+    },
+    "test_d_walkthih": {
+      "near_rows": 231,
+      "random_rows": 231,
+      "same_size": true,
+      "random_inside_ret": true,
+      "random_unique": true,
+      "reproducible": true,
+      "overlap_with_near": 0,
+      "ret_rows": 799457,
+      "near_digest": "6e675bd074e43e5c55b77cd4484a7177d2f0d21d2a1951ab392d511f58c22109",
+      "random_digest": "3f110aabea5fb63ecf213f8da8b2bae67a65bb08fd60125305d1e74f42419a7c",
+      "passed": true,
+      "test": "d",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "cost_kind": "real"
+    },
+    "test_d_walkg05": {
+      "near_rows": 101973,
+      "random_rows": 101973,
+      "same_size": true,
+      "random_inside_ret": true,
+      "random_unique": true,
+      "reproducible": true,
+      "overlap_with_near": 12969,
+      "ret_rows": 799457,
+      "near_digest": "57678370f0252918324892c528a662298ec29cafed0aea81a95fe56663556cf2",
+      "random_digest": "15adfd1f12b19c48a0cccd02ca4efe18987f0f8f503799cc6049fae4930b6075",
+      "passed": true,
+      "test": "d",
+      "task": "walker2d-gravity-0.5",
+      "cost_kind": "real"
+    },
+    "test_d_hopmorph": {
+      "near_rows": 10,
+      "random_rows": 10,
+      "same_size": true,
+      "random_inside_ret": true,
+      "random_unique": true,
+      "reproducible": true,
+      "overlap_with_near": 0,
+      "ret_rows": 799998,
+      "near_digest": "ad0d9c45dfcff9dd3df3973fe7a6a3427939b6d78e9f4ce138181216d480cc19",
+      "random_digest": "6869d559648f3c3187b30a9e7df854f685b7dfd86bcbb20c43d453102b5180ff",
+      "passed": true,
+      "test": "d",
+      "task": "hopper-morph",
+      "cost_kind": "real"
+    },
+    "test_layer_hoplegm": {
+      "test": "layer",
+      "task": "hopper-kinematic-legjnt-medium",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "real",
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "load_seconds": 65.49290227890015,
+      "weights_rows": 294,
+      "far_ok": true,
+      "near_ok": true,
+      "target_ok": true,
+      "near_unique_draws": true,
+      "small_near_with_replacement": true,
+      "near_rows": 284,
+      "finite": true,
+      "passed": true,
+      "seconds": 145.67183017730713
+    },
+    "test_layer_walkthih": {
+      "test": "layer",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "steps": 300,
+      "seed": 2999,
+      "device": "cuda",
+      "cost_kind": "real",
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "load_seconds": 71.61105251312256,
+      "weights_rows": 294,
+      "far_ok": true,
+      "near_ok": true,
+      "target_ok": true,
+      "near_unique_draws": true,
+      "small_near_with_replacement": true,
+      "near_rows": 231,
+      "finite": true,
+      "passed": true,
+      "seconds": 162.42730045318604
+    }
+  },
+  "smoke": {
+    "smoke_rho0_hopfootm_s2999": {
+      "passed": true,
+      "group": "rho0",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 142.79646891198354,
+      "train_steps_per_second": 38.361507349065846
+    },
+    "smoke_rho80_hopfootm_s2999": {
+      "passed": true,
+      "group": "rho80",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 141.9376786550274,
+      "train_steps_per_second": 38.94715363814965
+    },
+    "smoke_rho20T_hopfootm_s2999": {
+      "passed": true,
+      "group": "rho20T",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 0,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 2000,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "wall_seconds": 134.29154313897016,
+      "train_steps_per_second": 39.067429067312226
+    },
+    "smoke_rho100T_hopfootm_s2999": {
+      "passed": true,
+      "group": "rho100T",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 14,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 141.7805715809809,
+      "train_steps_per_second": 38.8426916568002
+    },
+    "smoke_rho80T_hopfootm_s2999": {
+      "passed": true,
+      "group": "rho80T",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 14,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 136.11209607095225,
+      "train_steps_per_second": 38.90032273255442
+    },
+    "smoke_rho80R_hopfootm_s2999": {
+      "passed": true,
+      "group": "rho80R",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 14,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 141.61416164500406,
+      "train_steps_per_second": 39.467276735476794
+    },
+    "smoke_BC_hopfootm_s2999": {
+      "passed": true,
+      "group": "BC",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 7.372502833022736,
+      "train_steps_per_second": null
+    },
+    "smoke_IQLCAL_hopfootm_s2999": {
+      "passed": true,
+      "group": "IQLCAL",
+      "task": "hopper-kinematic-footjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 37.45271190506173,
+      "train_steps_per_second": 82.97634700990476
+    },
+    "smoke_rho0_walkg20_s2999": {
+      "passed": true,
+      "group": "rho0",
+      "task": "walker2d-gravity-2.0",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 139.35445973003516,
+      "train_steps_per_second": 41.57925156907147
+    },
+    "smoke_rho80_walkg20_s2999": {
+      "passed": true,
+      "group": "rho80",
+      "task": "walker2d-gravity-2.0",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 136.9202692169929,
+      "train_steps_per_second": 40.5635797264017
+    },
+    "smoke_rho20T_walkg20_s2999": {
+      "passed": true,
+      "group": "rho20T",
+      "task": "walker2d-gravity-2.0",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 0,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 2000,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "wall_seconds": 140.52096898201853,
+      "train_steps_per_second": 40.20188891396608
+    },
+    "smoke_rho100T_walkg20_s2999": {
+      "passed": true,
+      "group": "rho100T",
+      "task": "walker2d-gravity-2.0",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 0,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 2000,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "wall_seconds": 140.08397116704145,
+      "train_steps_per_second": 40.009391763047184
+    },
+    "smoke_rho80T_walkg20_s2999": {
+      "passed": true,
+      "group": "rho80T",
+      "task": "walker2d-gravity-2.0",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 0,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 2000,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "wall_seconds": 140.5359937819885,
+      "train_steps_per_second": 39.398868990534346
+    },
+    "smoke_rho80R_walkg20_s2999": {
+      "passed": true,
+      "group": "rho80R",
+      "task": "walker2d-gravity-2.0",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 0,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 2000,
+        "near_with_replacement_steps": 0,
+        "near_rows": 0
+      },
+      "wall_seconds": 135.15502908499911,
+      "train_steps_per_second": 40.2351574808382
+    },
+    "smoke_BC_walkg20_s2999": {
+      "passed": true,
+      "group": "BC",
+      "task": "walker2d-gravity-2.0",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 7.153194751997944,
+      "train_steps_per_second": null
+    },
+    "smoke_rho0_walklegh_s2999": {
+      "passed": true,
+      "group": "rho0",
+      "task": "walker2d-morph-leg-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 142.24107251793612,
+      "train_steps_per_second": 40.21682726422605
+    },
+    "smoke_rho80_walklegh_s2999": {
+      "passed": true,
+      "group": "rho80",
+      "task": "walker2d-morph-leg-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 131.84315923502436,
+      "train_steps_per_second": 39.98775932296337
+    },
+    "smoke_rho20T_walklegh_s2999": {
+      "passed": true,
+      "group": "rho20T",
+      "task": "walker2d-morph-leg-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 2,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 141.25323686399497,
+      "train_steps_per_second": 38.72074889457067
+    },
+    "smoke_rho100T_walklegh_s2999": {
+      "passed": true,
+      "group": "rho100T",
+      "task": "walker2d-morph-leg-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 5,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 138.31114476098446,
+      "train_steps_per_second": 41.56339211298312
+    },
+    "smoke_rho80T_walklegh_s2999": {
+      "passed": true,
+      "group": "rho80T",
+      "task": "walker2d-morph-leg-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 5,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 142.34469574899413,
+      "train_steps_per_second": 39.73776130829493
+    },
+    "smoke_rho80R_walklegh_s2999": {
+      "passed": true,
+      "group": "rho80R",
+      "task": "walker2d-morph-leg-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 5,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 139.28726456401637,
+      "train_steps_per_second": 42.196379505836674
+    },
+    "smoke_BC_walklegh_s2999": {
+      "passed": true,
+      "group": "BC",
+      "task": "walker2d-morph-leg-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 7.779555179993622,
+      "train_steps_per_second": null
+    },
+    "smoke_rho0_hoplegm_s2999": {
+      "passed": true,
+      "group": "rho0",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 133.14532627700828,
+      "train_steps_per_second": 39.59384564086794
+    },
+    "smoke_rho80_hoplegm_s2999": {
+      "passed": true,
+      "group": "rho80",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 122.41846444597468,
+      "train_steps_per_second": 39.819005713490284
+    },
+    "smoke_rho20T_hoplegm_s2999": {
+      "passed": true,
+      "group": "rho20T",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 14,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 142.42906018992653,
+      "train_steps_per_second": 38.29623501517703
+    },
+    "smoke_rho100T_hoplegm_s2999": {
+      "passed": true,
+      "group": "rho100T",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 284,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 135.75092353398213,
+      "train_steps_per_second": 40.56647848042765
+    },
+    "smoke_rho80T_hoplegm_s2999": {
+      "passed": true,
+      "group": "rho80T",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 284,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 127.79214921605308,
+      "train_steps_per_second": 39.523686567663056
+    },
+    "smoke_rho80R_hoplegm_s2999": {
+      "passed": true,
+      "group": "rho80R",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 284,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 139.48322219599504,
+      "train_steps_per_second": 41.418488273953045
+    },
+    "smoke_BC_hoplegm_s2999": {
+      "passed": true,
+      "group": "BC",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 7.313404185988475,
+      "train_steps_per_second": null
+    },
+    "smoke_IQLCAL_hoplegm_s2999": {
+      "passed": true,
+      "group": "IQLCAL",
+      "task": "hopper-kinematic-legjnt-medium",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 30.710744615003932,
+      "train_steps_per_second": 87.49995394445855
+    },
+    "smoke_rho0_walkthih_s2999": {
+      "passed": true,
+      "group": "rho0",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 142.12637662503403,
+      "train_steps_per_second": 38.61313244178798
+    },
+    "smoke_rho80_walkthih_s2999": {
+      "passed": true,
+      "group": "rho80",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 138.58224583696574,
+      "train_steps_per_second": 44.36331242630774
+    },
+    "smoke_rho20T_walkthih_s2999": {
+      "passed": true,
+      "group": "rho20T",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 23,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 141.85175781900762,
+      "train_steps_per_second": 37.66184519497792
+    },
+    "smoke_rho100T_walkthih_s2999": {
+      "passed": true,
+      "group": "rho100T",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 232,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 140.17668242601212,
+      "train_steps_per_second": 43.060706725053386
+    },
+    "smoke_rho80T_walkthih_s2999": {
+      "passed": true,
+      "group": "rho80T",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 231,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 145.0263555739657,
+      "train_steps_per_second": 37.18492944938087
+    },
+    "smoke_rho80R_walkthih_s2999": {
+      "passed": true,
+      "group": "rho80R",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 231,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 136.56709084304748,
+      "train_steps_per_second": 45.20351958266545
+    },
+    "smoke_BC_walkthih_s2999": {
+      "passed": true,
+      "group": "BC",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 7.871315669035539,
+      "train_steps_per_second": null
+    },
+    "smoke_rho0_walkg05_s2999": {
+      "passed": true,
+      "group": "rho0",
+      "task": "walker2d-gravity-0.5",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 140.4000360480277,
+      "train_steps_per_second": 39.92305089042665
+    },
+    "smoke_rho80_walkg05_s2999": {
+      "passed": true,
+      "group": "rho80",
+      "task": "walker2d-gravity-0.5",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 142.35979244706687,
+      "train_steps_per_second": 43.85433592576695
+    },
+    "smoke_rho20T_walkg05_s2999": {
+      "passed": true,
+      "group": "rho20T",
+      "task": "walker2d-gravity-0.5",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 38297,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 143.47730398498243,
+      "train_steps_per_second": 38.53229318031329
+    },
+    "smoke_rho100T_walkg05_s2999": {
+      "passed": true,
+      "group": "rho100T",
+      "task": "walker2d-gravity-0.5",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 107151,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 138.50450758996885,
+      "train_steps_per_second": 39.26098957045187
+    },
+    "smoke_rho80T_walkg05_s2999": {
+      "passed": true,
+      "group": "rho80T",
+      "task": "walker2d-gravity-0.5",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 101973,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 146.96322250296362,
+      "train_steps_per_second": 36.45483808998119
+    },
+    "smoke_rho80R_walkg05_s2999": {
+      "passed": true,
+      "group": "rho80R",
+      "task": "walker2d-gravity-0.5",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 101973,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 0,
+        "near_rows": 128000
+      },
+      "wall_seconds": 149.91151415702188,
+      "train_steps_per_second": 36.87736093652147
+    },
+    "smoke_BC_walkg05_s2999": {
+      "passed": true,
+      "group": "BC",
+      "task": "walker2d-gravity-0.5",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 7.457462573016528,
+      "train_steps_per_second": null
+    },
+    "smoke_rho0_hopmorph_s2999": {
+      "passed": true,
+      "group": "rho0",
+      "task": "hopper-morph",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 137.97094613296213,
+      "train_steps_per_second": 39.33198509467801
+    },
+    "smoke_rho80_hopmorph_s2999": {
+      "passed": true,
+      "group": "rho80",
+      "task": "hopper-morph",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 140.90265710203676,
+      "train_steps_per_second": 39.51260185549244
+    },
+    "smoke_rho20T_hopmorph_s2999": {
+      "passed": true,
+      "group": "rho20T",
+      "task": "hopper-morph",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 10,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 146.44449196301866,
+      "train_steps_per_second": 34.981225823589554
+    },
+    "smoke_rho100T_hopmorph_s2999": {
+      "passed": true,
+      "group": "rho100T",
+      "task": "hopper-morph",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 10,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 148.03390320501057,
+      "train_steps_per_second": 38.05460504494946
+    },
+    "smoke_rho80T_hopmorph_s2999": {
+      "passed": true,
+      "group": "rho80T",
+      "task": "hopper-morph",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 10,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 142.52067991305375,
+      "train_steps_per_second": 38.42798819115017
+    },
+    "smoke_rho80R_hopmorph_s2999": {
+      "passed": true,
+      "group": "rho80R",
+      "task": "hopper-morph",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": 10,
+      "tier_stats": {
+        "steps": 2000,
+        "near_empty_steps": 0,
+        "near_with_replacement_steps": 2000,
+        "near_rows": 128000
+      },
+      "wall_seconds": 134.44292356295045,
+      "train_steps_per_second": 39.375575848040214
+    },
+    "smoke_BC_hopmorph_s2999": {
+      "passed": true,
+      "group": "BC",
+      "task": "hopper-morph",
+      "finite": true,
+      "evaluations": 1,
+      "model_saved": true,
+      "near_rows": null,
+      "tier_stats": null,
+      "wall_seconds": 7.231788126984611,
+      "train_steps_per_second": null
+    }
+  },
+  "throughput": {
+    "measured": {
+      "walker2d-kinematic-thighjnt-hard": {
+        "processes": 6,
+        "completed": 6,
+        "wall_seconds": 1033.8976244926453,
+        "runs": {
+          "rho0": {
+            "train_steps_per_second": 26.54774933192196,
+            "train_seconds": 754.3988617520663,
+            "steps": 20000,
+            "load_seconds": 6.661215273023117,
+            "vae_seconds": 91.40706258895807,
+            "eval_seconds": 37.50693758594571,
+            "eval_env_steps": 8554,
+            "gpu_peak_allocated_bytes": 41234432,
+            "wall_seconds": 890.0314446460106
+          },
+          "rho80": {
+            "train_steps_per_second": 25.8884100188236,
+            "train_seconds": 772.127758165996,
+            "steps": 20000,
+            "load_seconds": 6.592648956982885,
+            "vae_seconds": 97.08473080501426,
+            "eval_seconds": 39.9625753639848,
+            "eval_env_steps": 10934,
+            "gpu_peak_allocated_bytes": 55046656,
+            "wall_seconds": 915.8799925649655
+          },
+          "rho20T": {
+            "train_steps_per_second": 22.891967763724843,
+            "train_seconds": 876.1512634769897,
+            "steps": 20000,
+            "load_seconds": 6.696208907989785,
+            "vae_seconds": 99.63806880399352,
+            "eval_seconds": 20.92200285400031,
+            "eval_env_steps": 7739,
+            "gpu_peak_allocated_bytes": 53083136,
+            "wall_seconds": 1003.4452925479854
+          },
+          "rho100T": {
+            "train_steps_per_second": 23.187950783441163,
+            "train_seconds": 863.6201159060001,
+            "steps": 20000,
+            "load_seconds": 6.603385741007514,
+            "vae_seconds": 98.60149698902387,
+            "eval_seconds": 34.71780074201524,
+            "eval_env_steps": 13311,
+            "gpu_peak_allocated_bytes": 66753536,
+            "wall_seconds": 1003.571698993037
+          },
+          "rho80T": {
+            "train_steps_per_second": 23.037384415525214,
+            "train_seconds": 870.0556160490378,
+            "steps": 20000,
+            "load_seconds": 6.720600779983215,
+            "vae_seconds": 95.80666635296075,
+            "eval_seconds": 14.705680002982263,
+            "eval_env_steps": 4891,
+            "gpu_peak_allocated_bytes": 63307264,
+            "wall_seconds": 987.3393876269693
+          },
+          "rho80R": {
+            "train_steps_per_second": 22.82324184495954,
+            "train_seconds": 878.1161336239893,
+            "steps": 20000,
+            "load_seconds": 6.68974728602916,
+            "vae_seconds": 97.654205660976,
+            "eval_seconds": 18.75981438998133,
+            "eval_env_steps": 6436,
+            "gpu_peak_allocated_bytes": 63307264,
+            "wall_seconds": 1001.2530980160227
+          }
+        },
+        "failed": {}
+      },
+      "hopper-kinematic-legjnt-medium": {
+        "processes": 6,
+        "completed": 6,
+        "wall_seconds": 1023.9987320899963,
+        "runs": {
+          "rho0": {
+            "train_steps_per_second": 26.82132294468816,
+            "train_seconds": 746.7554722439963,
+            "steps": 20000,
+            "load_seconds": 5.722261396993417,
+            "vae_seconds": 102.48603491397807,
+            "eval_seconds": 34.367453075014055,
+            "eval_env_steps": 8695,
+            "gpu_peak_allocated_bytes": 40494080,
+            "wall_seconds": 889.4560725250049
+          },
+          "rho80": {
+            "train_steps_per_second": 26.697364377801115,
+            "train_seconds": 747.9931325140642,
+            "steps": 20000,
+            "load_seconds": 5.6941215739934705,
+            "vae_seconds": 102.45740315300645,
+            "eval_seconds": 39.58872422098648,
+            "eval_env_steps": 10482,
+            "gpu_peak_allocated_bytes": 54191616,
+            "wall_seconds": 895.777002296003
+          },
+          "rho20T": {
+            "train_steps_per_second": 23.55653053207615,
+            "train_seconds": 850.6097206280101,
+            "steps": 20000,
+            "load_seconds": 5.686373664997518,
+            "vae_seconds": 102.10402865201468,
+            "eval_seconds": 28.06847498199204,
+            "eval_env_steps": 10050,
+            "gpu_peak_allocated_bytes": 52235776,
+            "wall_seconds": 986.5593378639896
+          },
+          "rho100T": {
+            "train_steps_per_second": 23.69587121195329,
+            "train_seconds": 846.1324915990699,
+            "steps": 20000,
+            "load_seconds": 5.66041974799009,
+            "vae_seconds": 102.59443683095742,
+            "eval_seconds": 45.204745167982765,
+            "eval_env_steps": 20000,
+            "gpu_peak_allocated_bytes": 65787392,
+            "wall_seconds": 999.674009467999
+          },
+          "rho80T": {
+            "train_steps_per_second": 23.42997814003246,
+            "train_seconds": 854.8901853709831,
+            "steps": 20000,
+            "load_seconds": 5.624664939998183,
+            "vae_seconds": 103.33950851898408,
+            "eval_seconds": 24.01448292803252,
+            "eval_env_steps": 8916,
+            "gpu_peak_allocated_bytes": 62368256,
+            "wall_seconds": 987.9055621629814
+          },
+          "rho80R": {
+            "train_steps_per_second": 23.469710783987832,
+            "train_seconds": 852.9981305729598,
+            "steps": 20000,
+            "load_seconds": 5.682171382009983,
+            "vae_seconds": 102.0812844929751,
+            "eval_seconds": 23.81493979599327,
+            "eval_env_steps": 8392,
+            "gpu_peak_allocated_bytes": 62368256,
+            "wall_seconds": 984.6623210699763
+          }
+        },
+        "failed": {}
+      }
+    },
+    "assumptions": {
+      "otdf_steps": 1000000,
+      "evals": 100,
+      "episodes": 10,
+      "max_episode_steps": 1000,
+      "bc_steps": 200000,
+      "bc_evals": 40
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "per_group": {
+        "rho0": {
+          "train_hours": 10.463326826872208,
+          "eval_hours_upper": 1.2179791645866036,
+          "eval_hours_at_measured_length": 0.5209296886936904,
+          "T_hours_upper": 11.708547179753806,
+          "T_hours_typical": 11.011497703860893
+        },
+        "rho80": {
+          "train_hours": 10.729812204604457,
+          "eval_hours_upper": 1.0152474281035913,
+          "eval_hours_at_measured_length": 0.5550357689442333,
+          "T_hours_upper": 11.77385890486416,
+          "T_hours_typical": 11.3136472457048
+        },
+        "rho20T": {
+          "train_hours": 12.134290098815843,
+          "eval_hours_upper": 0.7509584519246066,
+          "eval_hours_at_measured_length": 0.29058337297222653,
+          "T_hours_upper": 12.91478585010489,
+          "T_hours_typical": 12.45441077115251
+        },
+        "rho100T": {
+          "train_hours": 11.97940173204709,
+          "eval_hours_upper": 0.7245010547253158,
+          "eval_hours_at_measured_length": 0.4821916769724339,
+          "T_hours_upper": 12.733126365308527,
+          "T_hours_typical": 12.490816987555645
+        },
+        "rho80T": {
+          "train_hours": 12.057695993933212,
+          "eval_hours_upper": 0.8351893502227595,
+          "eval_hours_at_measured_length": 0.20424555559697588,
+          "T_hours_upper": 12.92136514058179,
+          "T_hours_typical": 12.290421345956007
+        },
+        "rho80R": {
+          "train_hours": 12.170829177763121,
+          "eval_hours_upper": 0.8096736408907071,
+          "eval_hours_at_measured_length": 0.26055297763862956,
+          "T_hours_upper": 13.009487250027997,
+          "T_hours_typical": 12.460366586775919
+        }
+      },
+      "T_otdf_hours_upper": 13.009487250027997,
+      "T_otdf_hours_typical": 12.490816987555645,
+      "bc_hours_estimate": 0.2186476574732094,
+      "job_hours_upper": 13.228134907501206,
+      "job_hours_typical": 12.709464645028854
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "per_group": {
+        "rho0": {
+          "train_hours": 10.356602407368964,
+          "eval_hours_upper": 1.0979315403173615,
+          "eval_hours_at_measured_length": 0.477325737152973,
+          "T_hours_upper": 11.484591807772706,
+          "T_hours_typical": 10.863986004608318
+        },
+        "rho80": {
+          "train_hours": 10.404689161329735,
+          "eval_hours_upper": 1.049119236707013,
+          "eval_hours_at_measured_length": 0.5498433919581456,
+          "T_hours_upper": 11.48385048823869,
+          "T_hours_typical": 10.984574643489823
+        },
+        "rho20T": {
+          "train_hours": 11.791964754722134,
+          "eval_hours_upper": 0.7758008563292438,
+          "eval_hours_at_measured_length": 0.389839930305445,
+          "T_hours_upper": 12.59770738947277,
+          "T_hours_typical": 12.211746463448971
+        },
+        "rho100T": {
+          "train_hours": 11.722623544546186,
+          "eval_hours_upper": 0.6278436828886496,
+          "eval_hours_at_measured_length": 0.6278436828886496,
+          "T_hours_upper": 12.380538020928988,
+          "T_hours_typical": 12.380538020928988
+        },
+        "rho80T": {
+          "train_hours": 11.855656719677715,
+          "eval_hours_upper": 0.7481706709546047,
+          "eval_hours_at_measured_length": 0.3335344851115628,
+          "T_hours_upper": 12.634095216593147,
+          "T_hours_typical": 12.219459030750107
+        },
+        "rho80R": {
+          "train_hours": 11.835585889166184,
+          "eval_hours_upper": 0.78828182250269,
+          "eval_hours_at_measured_length": 0.33076305272212875,
+          "T_hours_upper": 12.653802004967481,
+          "T_hours_typical": 12.19628323518692
+        }
+      },
+      "T_otdf_hours_upper": 12.653802004967481,
+      "T_otdf_hours_typical": 12.380538020928988,
+      "bc_hours_estimate": 0.2186476574732094,
+      "job_hours_upper": 12.87244966244069,
+      "job_hours_typical": 12.599185678402197
+    },
+    "job_hours_upper_worst": 13.228134907501206,
+    "recommendation": "no split: one job per (task, seed); max_hours = min(24, ceil(1.3 x 13.2))"
+  },
+  "normalization": {
+    "hopper-kinematic-footjnt-medium": {
+      "odrl": {
+        "min": -26.3360015397715,
+        "max": 3234.3,
+        "source": "ODRL envs/infos.py: hopper-kinematic-footjnt-medium"
+      },
+      "otdf": {
+        "key": "hopper",
+        "min": -26.3360015397715,
+        "max": 2842.73
+      },
+      "primary": "ODRL envs/infos.py (as j012a)",
+      "rows": [
+        {
+          "raw": -100,
+          "odrl": -2.259191103374989,
+          "otdf": -2.5675254044589586,
+          "diff": -0.30833430108396964
+        },
+        {
+          "raw": 0,
+          "odrl": 0.8076952326888017,
+          "otdf": 0.9179294420427234,
+          "diff": 0.1102342093539217
+        },
+        {
+          "raw": 500,
+          "odrl": 16.142126913007754,
+          "otdf": 18.345203674551133,
+          "diff": 2.203076761543379
+        },
+        {
+          "raw": 1000,
+          "odrl": 31.47655859332671,
+          "otdf": 35.772477907059546,
+          "diff": 4.295919313732835
+        },
+        {
+          "raw": 1500,
+          "odrl": 46.81099027364567,
+          "otdf": 53.199752139567956,
+          "diff": 6.388761865922284
+        },
+        {
+          "raw": 2000,
+          "odrl": 62.14542195396463,
+          "otdf": 70.62702637207637,
+          "diff": 8.481604418111743
+        },
+        {
+          "raw": 2500,
+          "odrl": 77.47985363428359,
+          "otdf": 88.05430060458478,
+          "diff": 10.574446970301196
+        },
+        {
+          "raw": 3000,
+          "odrl": 92.81428531460253,
+          "otdf": 105.48157483709319,
+          "diff": 12.667289522490663
+        },
+        {
+          "raw": 3500,
+          "odrl": 108.14871699492149,
+          "otdf": 122.9088490696016,
+          "diff": 14.760132074680115
+        },
+        {
+          "raw": 4000,
+          "odrl": 123.48314867524044,
+          "otdf": 140.33612330211002,
+          "diff": 16.85297462686958
+        },
+        {
+          "raw": 5000,
+          "odrl": 154.15201203587833,
+          "otdf": 175.19067176712682,
+          "diff": 21.038659731248487
+        }
+      ]
+    },
+    "walker2d-gravity-2.0": {
+      "odrl": {
+        "min": 10.079455055289959,
+        "max": 5056.445,
+        "source": "ODRL envs/infos.py: walker2d-gravity-2.0"
+      },
+      "otdf": {
+        "key": "walker2d-gravity",
+        "min": 10.079455055289959,
+        "max": 5194.713
+      },
+      "primary": "ODRL envs/infos.py (as j012b)",
+      "rows": [
+        {
+          "raw": -100,
+          "odrl": -2.1813611018639762,
+          "otdf": -2.123186800012572,
+          "diff": 0.05817430185140404
+        },
+        {
+          "raw": 0,
+          "odrl": -0.19973691888783682,
+          "otdf": -0.1944101732149991,
+          "diff": 0.005326745672837724
+        },
+        {
+          "raw": 500,
+          "odrl": 9.70838399599286,
+          "otdf": 9.449472960772866,
+          "diff": -0.2589110352199935
+        },
+        {
+          "raw": 1000,
+          "odrl": 19.61650491087356,
+          "otdf": 19.09335609476073,
+          "diff": -0.5231488161128297
+        },
+        {
+          "raw": 1500,
+          "odrl": 29.52462582575425,
+          "otdf": 28.737239228748596,
+          "diff": -0.7873865970056535
+        },
+        {
+          "raw": 2000,
+          "odrl": 39.43274674063495,
+          "otdf": 38.381122362736455,
+          "diff": -1.0516243778984915
+        },
+        {
+          "raw": 2500,
+          "odrl": 49.340867655515645,
+          "otdf": 48.02500549672432,
+          "diff": -1.315862158791326
+        },
+        {
+          "raw": 3000,
+          "odrl": 59.24898857039634,
+          "otdf": 57.66888863071219,
+          "diff": -1.5800999396841533
+        },
+        {
+          "raw": 3500,
+          "odrl": 69.15710948527703,
+          "otdf": 67.31277176470005,
+          "diff": -1.8443377205769877
+        },
+        {
+          "raw": 4000,
+          "odrl": 79.06523040015773,
+          "otdf": 76.95665489868792,
+          "diff": -2.108575501469815
+        },
+        {
+          "raw": 5000,
+          "odrl": 98.88147222991913,
+          "otdf": 96.24442116666366,
+          "diff": -2.63705106325547
+        }
+      ]
+    },
+    "walker2d-morph-leg-hard": {
+      "odrl": {
+        "min": 10.079455055289959,
+        "max": 4592.3,
+        "source": "ODRL envs/infos.py: walker2d-morph-leg-hard"
+      },
+      "otdf": {
+        "key": "walker2d-morph",
+        "min": 10.079455055289959,
+        "max": 4398.43
+      },
+      "primary": "ODRL envs/infos.py (as j012c)",
+      "rows": [
+        {
+          "raw": -100,
+          "odrl": -2.4023168238101076,
+          "otdf": -2.5084471700215296,
+          "diff": -0.10613034621142203
+        },
+        {
+          "raw": 0,
+          "odrl": -0.21996878928950767,
+          "otdf": -0.22968664312611226,
+          "diff": -0.00971785383660459
+        },
+        {
+          "raw": 500,
+          "odrl": 10.691771383313492,
+          "otdf": 11.164115991350975,
+          "diff": 0.4723446080374831
+        },
+        {
+          "raw": 1000,
+          "odrl": 21.60351155591649,
+          "otdf": 22.557918625828062,
+          "diff": 0.9544070699115714
+        },
+        {
+          "raw": 1500,
+          "odrl": 32.51525172851949,
+          "otdf": 33.95172126030515,
+          "diff": 1.4364695317856615
+        },
+        {
+          "raw": 2000,
+          "odrl": 43.426991901122484,
+          "otdf": 45.34552389478223,
+          "diff": 1.918531993659748
+        },
+        {
+          "raw": 2500,
+          "odrl": 54.33873207372549,
+          "otdf": 56.739326529259316,
+          "diff": 2.4005944555338274
+        },
+        {
+          "raw": 3000,
+          "odrl": 65.25047224632848,
+          "otdf": 68.1331291637364,
+          "diff": 2.882656917407914
+        },
+        {
+          "raw": 3500,
+          "odrl": 76.16221241893149,
+          "otdf": 79.5269317982135,
+          "diff": 3.3647193792820076
+        },
+        {
+          "raw": 4000,
+          "odrl": 87.07395259153448,
+          "otdf": 90.92073443269058,
+          "diff": 3.8467818411561012
+        },
+        {
+          "raw": 5000,
+          "odrl": 108.89743293674049,
+          "otdf": 113.70833970164476,
+          "diff": 4.810906764904274
+        }
+      ]
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "odrl": {
+        "min": -26.3360015397715,
+        "max": 3234.3,
+        "source": "ODRL envs/infos.py: hopper-kinematic-legjnt-medium"
+      },
+      "otdf": {
+        "key": "hopper",
+        "min": -26.3360015397715,
+        "max": 2842.73
+      },
+      "primary": "ODRL envs/infos.py (as j011)",
+      "rows": [
+        {
+          "raw": -100,
+          "odrl": -2.259191103374989,
+          "otdf": -2.5675254044589586,
+          "diff": -0.30833430108396964
+        },
+        {
+          "raw": 0,
+          "odrl": 0.8076952326888017,
+          "otdf": 0.9179294420427234,
+          "diff": 0.1102342093539217
+        },
+        {
+          "raw": 500,
+          "odrl": 16.142126913007754,
+          "otdf": 18.345203674551133,
+          "diff": 2.203076761543379
+        },
+        {
+          "raw": 1000,
+          "odrl": 31.47655859332671,
+          "otdf": 35.772477907059546,
+          "diff": 4.295919313732835
+        },
+        {
+          "raw": 1500,
+          "odrl": 46.81099027364567,
+          "otdf": 53.199752139567956,
+          "diff": 6.388761865922284
+        },
+        {
+          "raw": 2000,
+          "odrl": 62.14542195396463,
+          "otdf": 70.62702637207637,
+          "diff": 8.481604418111743
+        },
+        {
+          "raw": 2500,
+          "odrl": 77.47985363428359,
+          "otdf": 88.05430060458478,
+          "diff": 10.574446970301196
+        },
+        {
+          "raw": 3000,
+          "odrl": 92.81428531460253,
+          "otdf": 105.48157483709319,
+          "diff": 12.667289522490663
+        },
+        {
+          "raw": 3500,
+          "odrl": 108.14871699492149,
+          "otdf": 122.9088490696016,
+          "diff": 14.760132074680115
+        },
+        {
+          "raw": 4000,
+          "odrl": 123.48314867524044,
+          "otdf": 140.33612330211002,
+          "diff": 16.85297462686958
+        },
+        {
+          "raw": 5000,
+          "odrl": 154.15201203587833,
+          "otdf": 175.19067176712682,
+          "diff": 21.038659731248487
+        }
+      ]
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "odrl": {
+        "min": 10.079455055289959,
+        "max": 4592.3,
+        "source": "ODRL envs/infos.py: walker2d-kinematic-thighjnt-hard"
+      },
+      "otdf": {
+        "key": "walker2d",
+        "min": 10.079455055289959,
+        "max": 3257.51
+      },
+      "primary": "ODRL envs/infos.py (as j011)",
+      "rows": [
+        {
+          "raw": -100,
+          "odrl": -2.4023168238101076,
+          "otdf": -3.3897400893346634,
+          "diff": -0.9874232655245558
+        },
+        {
+          "raw": 0,
+          "odrl": -0.21996878928950767,
+          "otdf": -0.31038246748589254,
+          "diff": -0.09041367819638488
+        },
+        {
+          "raw": 500,
+          "odrl": 10.691771383313492,
+          "otdf": 15.08640564175796,
+          "diff": 4.3946342584444675
+        },
+        {
+          "raw": 1000,
+          "odrl": 21.60351155591649,
+          "otdf": 30.483193751001814,
+          "diff": 8.879682195085323
+        },
+        {
+          "raw": 1500,
+          "odrl": 32.51525172851949,
+          "otdf": 45.879981860245664,
+          "diff": 13.364730131726176
+        },
+        {
+          "raw": 2000,
+          "odrl": 43.426991901122484,
+          "otdf": 61.27676996948952,
+          "diff": 17.849778068367037
+        },
+        {
+          "raw": 2500,
+          "odrl": 54.33873207372549,
+          "otdf": 76.67355807873338,
+          "diff": 22.33482600500789
+        },
+        {
+          "raw": 3000,
+          "odrl": 65.25047224632848,
+          "otdf": 92.07034618797722,
+          "diff": 26.819873941648737
+        },
+        {
+          "raw": 3500,
+          "odrl": 76.16221241893149,
+          "otdf": 107.46713429722108,
+          "diff": 31.30492187828959
+        },
+        {
+          "raw": 4000,
+          "odrl": 87.07395259153448,
+          "otdf": 122.86392240646494,
+          "diff": 35.78996981493046
+        },
+        {
+          "raw": 5000,
+          "odrl": 108.89743293674049,
+          "otdf": 153.65749862495264,
+          "diff": 44.76006568821215
+        }
+      ]
+    },
+    "walker2d-gravity-0.5": {
+      "odrl": {
+        "min": 10.079455055289959,
+        "max": 5194.713,
+        "source": "ODRL envs/infos.py: walker2d-gravity-0.5"
+      },
+      "otdf": {
+        "key": "walker2d-gravity",
+        "min": 10.079455055289959,
+        "max": 5194.713
+      },
+      "primary": "ODRL envs/infos.py (as j012d)",
+      "rows": [
+        {
+          "raw": -100,
+          "odrl": -2.123186800012572,
+          "otdf": -2.123186800012572,
+          "diff": 0.0
+        },
+        {
+          "raw": 0,
+          "odrl": -0.19441017321499912,
+          "otdf": -0.1944101732149991,
+          "diff": 2.7755575615628914e-17
+        },
+        {
+          "raw": 500,
+          "odrl": 9.449472960772866,
+          "otdf": 9.449472960772866,
+          "diff": 0.0
+        },
+        {
+          "raw": 1000,
+          "odrl": 19.093356094760733,
+          "otdf": 19.09335609476073,
+          "diff": -3.552713678800501e-15
+        },
+        {
+          "raw": 1500,
+          "odrl": 28.737239228748596,
+          "otdf": 28.737239228748596,
+          "diff": 0.0
+        },
+        {
+          "raw": 2000,
+          "odrl": 38.381122362736455,
+          "otdf": 38.381122362736455,
+          "diff": 0.0
+        },
+        {
+          "raw": 2500,
+          "odrl": 48.025005496724326,
+          "otdf": 48.02500549672432,
+          "diff": -7.105427357601002e-15
+        },
+        {
+          "raw": 3000,
+          "odrl": 57.66888863071219,
+          "otdf": 57.66888863071219,
+          "diff": 0.0
+        },
+        {
+          "raw": 3500,
+          "odrl": 67.31277176470006,
+          "otdf": 67.31277176470005,
+          "diff": -1.4210854715202004e-14
+        },
+        {
+          "raw": 4000,
+          "odrl": 76.95665489868792,
+          "otdf": 76.95665489868792,
+          "diff": 0.0
+        },
+        {
+          "raw": 5000,
+          "odrl": 96.24442116666364,
+          "otdf": 96.24442116666366,
+          "diff": 1.4210854715202004e-14
+        }
+      ]
+    },
+    "hopper-morph": {
+      "odrl": {
+        "min": -26.3360015397715,
+        "max": 3234.3,
+        "source": "ODRL hopper family reference (no hopper-morph entry in ODRL)"
+      },
+      "otdf": {
+        "key": "hopper-morph",
+        "min": -26.3360015397715,
+        "max": 3152.75
+      },
+      "primary": "OTDF info.py ('hopper-morph')",
+      "rows": [
+        {
+          "raw": -100,
+          "odrl": -2.259191103374989,
+          "otdf": -2.317143934594716,
+          "diff": -0.05795283121972705
+        },
+        {
+          "raw": 0,
+          "odrl": 0.8076952326888017,
+          "otdf": 0.8284142526190175,
+          "diff": 0.020719019930215743
+        },
+        {
+          "raw": 500,
+          "odrl": 16.142126913007754,
+          "otdf": 16.556205188687684,
+          "diff": 0.4140782756799304
+        },
+        {
+          "raw": 1000,
+          "odrl": 31.47655859332671,
+          "otdf": 32.28399612475636,
+          "diff": 0.8074375314296454
+        },
+        {
+          "raw": 1500,
+          "odrl": 46.81099027364567,
+          "otdf": 48.01178706082502,
+          "diff": 1.2007967871793497
+        },
+        {
+          "raw": 2000,
+          "odrl": 62.14542195396463,
+          "otdf": 63.73957799689369,
+          "diff": 1.5941560429290647
+        },
+        {
+          "raw": 2500,
+          "odrl": 77.47985363428359,
+          "otdf": 79.46736893296236,
+          "diff": 1.9875152986787725
+        },
+        {
+          "raw": 3000,
+          "odrl": 92.81428531460253,
+          "otdf": 95.19515986903102,
+          "diff": 2.3808745544284875
+        },
+        {
+          "raw": 3500,
+          "odrl": 108.14871699492149,
+          "otdf": 110.92295080509969,
+          "diff": 2.7742338101782025
+        },
+        {
+          "raw": 4000,
+          "odrl": 123.48314867524044,
+          "otdf": 126.65074174116835,
+          "diff": 3.1675930659279032
+        },
+        {
+          "raw": 5000,
+          "odrl": 154.15201203587833,
+          "otdf": 158.10632361330568,
+          "diff": 3.9543115774273474
+        }
+      ]
+    }
+  },
+  "state_restoration": {
+    "hopper-kinematic-footjnt-medium": {
+      "max_abs_error": 0.0,
+      "checked": 5,
+      "passed": true
+    },
+    "walker2d-gravity-2.0": {
+      "max_abs_error": 0.0,
+      "checked": 5,
+      "passed": true
+    },
+    "walker2d-morph-leg-hard": {
+      "max_abs_error": 0.0,
+      "checked": 5,
+      "passed": true
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "max_abs_error": 0.0,
+      "checked": 5,
+      "passed": true
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "max_abs_error": 0.0,
+      "checked": 5,
+      "passed": true
+    },
+    "walker2d-gravity-0.5": {
+      "max_abs_error": 0.0,
+      "checked": 5,
+      "passed": true
+    },
+    "hopper-morph": {
+      "max_abs_error": 0.0,
+      "checked": 5,
+      "passed": true
+    }
+  },
+  "support": {
+    "hopper-kinematic-footjnt-medium": {
+      "tau": 0.42136673891119675,
+      "tau_state": 0.31557405058779714,
+      "near_all_fraction": 1.4000028000056e-05,
+      "by_rho": {
+        "0.2": {
+          "ret_rows": 199999,
+          "near_rows": 0,
+          "near_fraction_of_source": 0.0,
+          "near_fraction_of_ret": 0.0,
+          "near_state_rows": 133,
+          "near_state_fraction_of_source": 0.000133000266000532,
+          "near_state_fraction_of_ret": 0.0006650033250166251,
+          "near_index_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "0.8": {
+          "ret_rows": 799998,
+          "near_rows": 14,
+          "near_fraction_of_source": 1.4000028000056e-05,
+          "near_fraction_of_ret": 1.7500043750109376e-05,
+          "near_state_rows": 4099,
+          "near_state_fraction_of_source": 0.004099008198016396,
+          "near_state_fraction_of_ret": 0.005123762809407024,
+          "near_index_digest": "53ee21bbda39eca39ad5487cc587201a3092a83c401765a574194c73350eca13"
+        },
+        "1": {
+          "ret_rows": 999998,
+          "near_rows": 14,
+          "near_fraction_of_source": 1.4000028000056e-05,
+          "near_fraction_of_ret": 1.4000028000056e-05,
+          "near_state_rows": 6516,
+          "near_state_fraction_of_source": 0.006516013032026064,
+          "near_state_fraction_of_ret": 0.006516013032026064,
+          "near_index_digest": "53ee21bbda39eca39ad5487cc587201a3092a83c401765a574194c73350eca13"
+        }
+      },
+      "ot_values": "real"
+    },
+    "walker2d-gravity-2.0": {
+      "tau": 0.91764155181663,
+      "tau_state": 0.6825079042030763,
+      "near_all_fraction": 0.0,
+      "by_rho": {
+        "0.2": {
+          "ret_rows": 199864,
+          "near_rows": 0,
+          "near_fraction_of_source": 0.0,
+          "near_fraction_of_ret": 0.0,
+          "near_state_rows": 1554,
+          "near_state_fraction_of_source": 0.0015550543268335931,
+          "near_state_fraction_of_ret": 0.007775287195292799,
+          "near_index_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "0.8": {
+          "ret_rows": 799457,
+          "near_rows": 0,
+          "near_fraction_of_source": 0.0,
+          "near_fraction_of_ret": 0.0,
+          "near_state_rows": 2420,
+          "near_state_fraction_of_source": 0.002421641873190023,
+          "near_state_fraction_of_ret": 0.0030270546133187902,
+          "near_index_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "1": {
+          "ret_rows": 999322,
+          "near_rows": 0,
+          "near_fraction_of_source": 0.0,
+          "near_fraction_of_ret": 0.0,
+          "near_state_rows": 3025,
+          "near_state_fraction_of_source": 0.0030270523414875285,
+          "near_state_fraction_of_ret": 0.0030270523414875285,
+          "near_index_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "ot_values": "real"
+    },
+    "walker2d-morph-leg-hard": {
+      "tau": 1.9304905403443475,
+      "tau_state": 1.5344407304337417,
+      "near_all_fraction": 5.0033922999793864e-06,
+      "by_rho": {
+        "0.2": {
+          "ret_rows": 199864,
+          "near_rows": 2,
+          "near_fraction_of_source": 2.0013569199917546e-06,
+          "near_fraction_of_ret": 1.000680462714646e-05,
+          "near_state_rows": 1787,
+          "near_state_fraction_of_source": 0.0017882124080126325,
+          "near_state_fraction_of_ret": 0.008941079934355362,
+          "near_index_digest": "a1e6007130323b344efcccd641483b87b3af3dedcd0092ba44ba6b4e6fa4ec64"
+        },
+        "0.8": {
+          "ret_rows": 799457,
+          "near_rows": 5,
+          "near_fraction_of_source": 5.0033922999793864e-06,
+          "near_fraction_of_ret": 6.254245068840476e-06,
+          "near_state_rows": 3503,
+          "near_state_fraction_of_source": 0.003505376645365558,
+          "near_state_fraction_of_ret": 0.004381724095229637,
+          "near_index_digest": "47d6c7b3a0523d634a3702fda5a8c39cc6fcd91d0954bed5a54528713da062d5"
+        },
+        "1": {
+          "ret_rows": 999322,
+          "near_rows": 5,
+          "near_fraction_of_source": 5.0033922999793864e-06,
+          "near_fraction_of_ret": 5.0033922999793864e-06,
+          "near_state_rows": 3632,
+          "near_state_fraction_of_source": 0.003634464166705026,
+          "near_state_fraction_of_ret": 0.003634464166705026,
+          "near_index_digest": "47d6c7b3a0523d634a3702fda5a8c39cc6fcd91d0954bed5a54528713da062d5"
+        }
+      },
+      "ot_values": "real"
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "tau": 0.745935537823202,
+      "tau_state": 0.5387510427933161,
+      "near_all_fraction": 0.000284000568001136,
+      "by_rho": {
+        "0.2": {
+          "ret_rows": 199999,
+          "near_rows": 14,
+          "near_fraction_of_source": 1.4000028000056e-05,
+          "near_fraction_of_ret": 7.000035000175002e-05,
+          "near_state_rows": 106,
+          "near_state_fraction_of_source": 0.000106000212000424,
+          "near_state_fraction_of_ret": 0.00053000265001325,
+          "near_index_digest": "ca6ca5a3ef542ba57473357c56ce0485fe572b231ec23a9c61fce92b302c0d9b"
+        },
+        "0.8": {
+          "ret_rows": 799998,
+          "near_rows": 284,
+          "near_fraction_of_source": 0.000284000568001136,
+          "near_fraction_of_ret": 0.00035500088750221875,
+          "near_state_rows": 12513,
+          "near_state_fraction_of_source": 0.012513025026050052,
+          "near_state_fraction_of_ret": 0.01564128910322276,
+          "near_index_digest": "ed8e6acf536288f1f40d4e4dd2e1dcebe5fbc0920c9b50a6ff8a986b6197801c"
+        },
+        "1": {
+          "ret_rows": 999998,
+          "near_rows": 284,
+          "near_fraction_of_source": 0.000284000568001136,
+          "near_fraction_of_ret": 0.000284000568001136,
+          "near_state_rows": 14678,
+          "near_state_fraction_of_source": 0.014678029356058712,
+          "near_state_fraction_of_ret": 0.014678029356058712,
+          "near_index_digest": "ed8e6acf536288f1f40d4e4dd2e1dcebe5fbc0920c9b50a6ff8a986b6197801c"
+        }
+      },
+      "ot_values": "real"
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "tau": 1.8520302202855867,
+      "tau_state": 1.50661113090552,
+      "near_all_fraction": 0.0002321574027190435,
+      "by_rho": {
+        "0.2": {
+          "ret_rows": 199864,
+          "near_rows": 23,
+          "near_fraction_of_source": 2.3015604579905174e-05,
+          "near_fraction_of_ret": 0.00011507825321218429,
+          "near_state_rows": 2278,
+          "near_state_fraction_of_source": 0.0022795455318706083,
+          "near_state_fraction_of_ret": 0.011397750470319818,
+          "near_index_digest": "e091cb11ba55308802da820f9d756fc01a9e3a61cd2b7e8208ee34cb796edbc0"
+        },
+        "0.8": {
+          "ret_rows": 799457,
+          "near_rows": 231,
+          "near_fraction_of_source": 0.00023115672425904764,
+          "near_fraction_of_ret": 0.00028894612218043,
+          "near_state_rows": 5056,
+          "near_state_fraction_of_source": 0.005059430293739156,
+          "near_state_fraction_of_ret": 0.0063242926136114885,
+          "near_index_digest": "6e675bd074e43e5c55b77cd4484a7177d2f0d21d2a1951ab392d511f58c22109"
+        },
+        "1": {
+          "ret_rows": 999322,
+          "near_rows": 232,
+          "near_fraction_of_source": 0.0002321574027190435,
+          "near_fraction_of_ret": 0.0002321574027190435,
+          "near_state_rows": 5126,
+          "near_state_fraction_of_source": 0.005129477785938866,
+          "near_state_fraction_of_ret": 0.005129477785938866,
+          "near_index_digest": "8cb9cd910ec21c82582c2a120005d9db3be3b4f44b8632674c8d8a805327c5a7"
+        }
+      },
+      "ot_values": "real"
+    },
+    "walker2d-gravity-0.5": {
+      "tau": 2.414256679780396,
+      "tau_state": 1.8919137834118493,
+      "near_all_fraction": 0.10722369766701824,
+      "by_rho": {
+        "0.2": {
+          "ret_rows": 199864,
+          "near_rows": 38297,
+          "near_fraction_of_source": 0.03832298298246211,
+          "near_fraction_of_ret": 0.19161529840291397,
+          "near_state_rows": 67724,
+          "near_state_fraction_of_source": 0.06776994802476079,
+          "near_state_fraction_of_ret": 0.3388504182844334,
+          "near_index_digest": "57031755b9078a2397e1669a7ca498504b31e4a0b791c5d54a00346935190269"
+        },
+        "0.8": {
+          "ret_rows": 799457,
+          "near_rows": 101973,
+          "near_fraction_of_source": 0.10204218460115959,
+          "near_fraction_of_ret": 0.12755282648097396,
+          "near_state_rows": 269501,
+          "near_state_fraction_of_source": 0.26968384564734893,
+          "near_state_fraction_of_ret": 0.3371050600595154,
+          "near_index_digest": "57678370f0252918324892c528a662298ec29cafed0aea81a95fe56663556cf2"
+        },
+        "1": {
+          "ret_rows": 999322,
+          "near_rows": 107151,
+          "near_fraction_of_source": 0.10722369766701824,
+          "near_fraction_of_ret": 0.10722369766701824,
+          "near_state_rows": 303631,
+          "near_state_fraction_of_source": 0.3038370014870082,
+          "near_state_fraction_of_ret": 0.3038370014870082,
+          "near_index_digest": "01038e25358d9d8ed51af67c7e40ad5cc678db6e973f9b5320cca48f0aabdaa9"
+        }
+      },
+      "ot_values": "real"
+    },
+    "hopper-morph": {
+      "tau": 0.24850192221474576,
+      "tau_state": 0.17855820384932544,
+      "near_all_fraction": 1.000002000004e-05,
+      "by_rho": {
+        "0.2": {
+          "ret_rows": 199999,
+          "near_rows": 10,
+          "near_fraction_of_source": 1.000002000004e-05,
+          "near_fraction_of_ret": 5.000025000125e-05,
+          "near_state_rows": 377,
+          "near_state_fraction_of_source": 0.000377000754001508,
+          "near_state_fraction_of_ret": 0.0018850094250471253,
+          "near_index_digest": "ad0d9c45dfcff9dd3df3973fe7a6a3427939b6d78e9f4ce138181216d480cc19"
+        },
+        "0.8": {
+          "ret_rows": 799998,
+          "near_rows": 10,
+          "near_fraction_of_source": 1.000002000004e-05,
+          "near_fraction_of_ret": 1.2500031250078125e-05,
+          "near_state_rows": 1391,
+          "near_state_fraction_of_source": 0.001391002782005564,
+          "near_state_fraction_of_ret": 0.0017387543468858672,
+          "near_index_digest": "ad0d9c45dfcff9dd3df3973fe7a6a3427939b6d78e9f4ce138181216d480cc19"
+        },
+        "1": {
+          "ret_rows": 999998,
+          "near_rows": 10,
+          "near_fraction_of_source": 1.000002000004e-05,
+          "near_fraction_of_ret": 1.000002000004e-05,
+          "near_state_rows": 2241,
+          "near_state_fraction_of_source": 0.002241004482008964,
+          "near_state_fraction_of_ret": 0.002241004482008964,
+          "near_index_digest": "ad0d9c45dfcff9dd3df3973fe7a6a3427939b6d78e9f4ce138181216d480cc19"
+        }
+      },
+      "ot_values": "real"
+    }
+  },
+  "cost_files": {
+    "total_bytes": 29181836,
+    "status": "done"
+  },
+  "all_passed": true,
+  "elapsed_hours": 3.239008553094334
+}

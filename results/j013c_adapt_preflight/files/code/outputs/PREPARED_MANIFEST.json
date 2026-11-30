@@ -1,0 +1,575 @@
+{
+  "loader": {
+    "asrc_data_sha256": "6cc649fa4c664f67f2dbd694fdf5a7807c63ccee64abb4512e1df4966cc30c00",
+    "d4rl_init_sha256": "e553e6157ad01efd1e7bc43ffc6260211dd0d9792c5d47145bbd767948aca750",
+    "source": "hdf5 -> dict (get_keys) -> d4rl.qlearning_dataset(None, dataset=dict), vendored d4rl 1.1",
+    "target": "call_tar_dataset_copy (official loop, next state = observations[i+1], N-1 rows)"
+  },
+  "source": {
+    "hopper": {
+      "file": "~/d4rl_source_20261121/hopper_medium-v2.hdf5",
+      "sha256": "5bdf1bc4a713c82941de44633df669b36c89850b652a25985166796d25cf71a0",
+      "info": {
+        "raw_rows": 1000000,
+        "rows": 999998,
+        "raw_timeouts": 1,
+        "raw_terminals": 2185,
+        "qlearning_terminals": 2185
+      },
+      "digest": {
+        "observations": {
+          "sha256": "4a18480a305861758736b000ce9b446dc5021c9572a80d2bb938c8a09c77e2c4",
+          "dtype": "float32",
+          "shape": [
+            999998,
+            11
+          ]
+        },
+        "actions": {
+          "sha256": "fbd825dd4853eb33dfedf6f407b7a21a2fe5642edcbd708fc7e27e64913ea9f1",
+          "dtype": "float32",
+          "shape": [
+            999998,
+            3
+          ]
+        },
+        "next_observations": {
+          "sha256": "b100a53912752517df816da1897a089f0cd942ee14ba4845525256dc626f07f0",
+          "dtype": "float32",
+          "shape": [
+            999998,
+            11
+          ]
+        },
+        "rewards": {
+          "sha256": "29ee075a34d3ab13d20543541c695c63639db19071d277e6e49ea86bb4da2fac",
+          "dtype": "float32",
+          "shape": [
+            999998
+          ]
+        },
+        "terminals": {
+          "sha256": "5302b32e0e405dbcf03a21113513cffa6c5fa8d0e166d0d83ee7ca71ed70a0a1",
+          "dtype": "bool",
+          "shape": [
+            999998
+          ]
+        },
+        "features_sas": {
+          "sha256": "8aee1988f0efa98f428c1c0585a1ff56be2c80668bf73960506213da0ef0f583",
+          "dtype": "float32",
+          "shape": [
+            999998,
+            25
+          ]
+        },
+        "rows": 999998
+      },
+      "npy": "ot_inputs/source_hopper.npy"
+    },
+    "walker2d": {
+      "file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5",
+      "sha256": "cf00f43add04c17fdfc2958dd581dea0851b2e5bedbe6fda073758a8f841aeda",
+      "info": {
+        "raw_rows": 1000000,
+        "rows": 999322,
+        "raw_timeouts": 677,
+        "raw_terminals": 513,
+        "qlearning_terminals": 513
+      },
+      "digest": {
+        "observations": {
+          "sha256": "d047ee733a5a8d15259162f55b03adb8c43cfbe8146641f8d17aba2a500c933c",
+          "dtype": "float32",
+          "shape": [
+            999322,
+            17
+          ]
+        },
+        "actions": {
+          "sha256": "d3c168027f0a353dba9603cc5985565e04cce31b10c796577a4b9f7458f7990a",
+          "dtype": "float32",
+          "shape": [
+            999322,
+            6
+          ]
+        },
+        "next_observations": {
+          "sha256": "d5eef8a126d0896481b11214c49aa9398b8c004c10e062de13ee757d35b15e4f",
+          "dtype": "float32",
+          "shape": [
+            999322,
+            17
+          ]
+        },
+        "rewards": {
+          "sha256": "4b553c47b5c7e1b3f4fbc559c142902a8af0cbf860fa568524f8eccba1911b73",
+          "dtype": "float32",
+          "shape": [
+            999322
+          ]
+        },
+        "terminals": {
+          "sha256": "3977ed63e3ef5e599a2d2a333aa0cdefc63112d75191d091a2d3f59a92931af3",
+          "dtype": "bool",
+          "shape": [
+            999322
+          ]
+        },
+        "features_sas": {
+          "sha256": "9929c913088a1b07722caa54ca98d1aba2b01bb82ba526ffff245bc8097f02a3",
+          "dtype": "float32",
+          "shape": [
+            999322,
+            40
+          ]
+        },
+        "rows": 999322
+      },
+      "npy": "ot_inputs/source_walker2d.npy"
+    }
+  },
+  "target": {
+    "hopper-kinematic-footjnt-medium": {
+      "file": "~/odrl_target_extra_20261121/raw/hopper_kinematic_footjnt_medium_medium.hdf5",
+      "sha256": "c6a64c6ddcc5f113a185076e6049c6baa75fb2304c12862a17e86369514e5134",
+      "raw_rows": 5000,
+      "segments": {
+        "rows": 5000,
+        "segments": 6,
+        "terminals": 1,
+        "timeouts": 0,
+        "discontinuities": 5
+      },
+      "trajectories_in_training_rows": 6,
+      "digest": {
+        "observations": {
+          "sha256": "6a59235d55214e1a7ab2587a154384c55c96ae14d65d6e568425a620d2157cae",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            11
+          ]
+        },
+        "actions": {
+          "sha256": "6683e8668b1d88420605cb2be0f6f47aa28193586024ee8a6bfa1624967110c6",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            3
+          ]
+        },
+        "next_observations": {
+          "sha256": "b735ce3cafcb6a54d0c884ca049882471356de08406c6e93976be84a9d5c6813",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            11
+          ]
+        },
+        "rewards": {
+          "sha256": "8c7afa494f1151b52ba45fc65c1aec57ad2ad7a1d50a1cc658ee46a66e4bbd17",
+          "dtype": "float32",
+          "shape": [
+            4999
+          ]
+        },
+        "terminals": {
+          "sha256": "cd12d53b3a9d58bc1486b39aca66ca27d9086415f1da7ccfafcec74146d57791",
+          "dtype": "bool",
+          "shape": [
+            4999
+          ]
+        },
+        "features_sas": {
+          "sha256": "e5a124ce4be179ca988399f42843e6cceee96373a641b7e2cbdacc5cfb8b34e7",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            25
+          ]
+        },
+        "rows": 4999
+      },
+      "npy": "ot_inputs/target_hopfootm.npy"
+    },
+    "walker2d-gravity-2.0": {
+      "file": "~/odrl_target_extra_20261121/raw/walker2d_gravity_2.0_medium.hdf5",
+      "sha256": "339c59c2f608c1541c13fadb55f41946e457403dfefd43e217744602e995845b",
+      "raw_rows": 5000,
+      "segments": {
+        "rows": 5000,
+        "segments": 10,
+        "terminals": 9,
+        "timeouts": 0,
+        "discontinuities": 9
+      },
+      "trajectories_in_training_rows": 10,
+      "digest": {
+        "observations": {
+          "sha256": "c4bccb347f7043d973ff69cb313a8d3b315d82c1d9d4b33bd240a421555946eb",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "actions": {
+          "sha256": "1df6af3ef917d05166e34dbb5b092201d7f02e3d6ea3e2eb14bbfff2bf1cc157",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            6
+          ]
+        },
+        "next_observations": {
+          "sha256": "735b92514fa53985bad75557ef81b6bdde32f873eed1a405f8e0c56180977961",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "rewards": {
+          "sha256": "807a64b9bf06dd02a732612df5cae23bb2f4cf2aa885dc734ded67104a7d3db3",
+          "dtype": "float32",
+          "shape": [
+            4999
+          ]
+        },
+        "terminals": {
+          "sha256": "4593a0f9e922815200719750a54bdb13d6831f9eb2b358d1776b5a3887922ec7",
+          "dtype": "bool",
+          "shape": [
+            4999
+          ]
+        },
+        "features_sas": {
+          "sha256": "27f56a49b4182788441453d8870b71aa4caee1d9c8f95a7ac1d3c866c6d19fd8",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            40
+          ]
+        },
+        "rows": 4999
+      },
+      "npy": "ot_inputs/target_walkg20.npy"
+    },
+    "walker2d-morph-leg-hard": {
+      "file": "~/odrl_target_extra_20261121/raw/walker2d_morph_leg_hard_medium.hdf5",
+      "sha256": "edf18ced80b3dbd137108f1ce7297a2e46aae81315349aaf1c949fac3d8ecd09",
+      "raw_rows": 5000,
+      "segments": {
+        "rows": 5000,
+        "segments": 5,
+        "terminals": 0,
+        "timeouts": 0,
+        "discontinuities": 4
+      },
+      "trajectories_in_training_rows": 5,
+      "digest": {
+        "observations": {
+          "sha256": "acb1692de71eb717639adc5dbacade4c2c579965a72842431369af7ff256e684",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "actions": {
+          "sha256": "b44619efc2eb50884b733098cca556abc9ce50fdbeeac43d37a718f6535722af",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            6
+          ]
+        },
+        "next_observations": {
+          "sha256": "6e41d9009507b5d8248d5d343ec1ebd903215025f628557e14ada15a8bd1f26c",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "rewards": {
+          "sha256": "de05f92f55a9072aa2cd3fdc47238bfb86a185cd72b24af16ef60ca10e3f9c51",
+          "dtype": "float32",
+          "shape": [
+            4999
+          ]
+        },
+        "terminals": {
+          "sha256": "a093eb6afdaa6d047965f3e70498e5ece200848702d3d4404f2b9b07e6beafa2",
+          "dtype": "bool",
+          "shape": [
+            4999
+          ]
+        },
+        "features_sas": {
+          "sha256": "24bf1aad5004f0d2d45e3d91b5a49eae3969c4705a505561359b42a43da5b3f7",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            40
+          ]
+        },
+        "rows": 4999
+      },
+      "npy": "ot_inputs/target_walklegh.npy"
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "file": "data/hopper_kinematic_legjnt_medium_medium.hdf5",
+      "sha256": "82f4414e6acb88523ed809b60b56838b6b68da603d75ee72eb79362515cf00d0",
+      "raw_rows": 5000,
+      "segments": {
+        "rows": 5000,
+        "segments": 13,
+        "terminals": 12,
+        "timeouts": 0,
+        "discontinuities": 12
+      },
+      "trajectories_in_training_rows": 13,
+      "digest": {
+        "observations": {
+          "sha256": "bcc8329464ce3f66724ccef4303be0939d51c18810ff8392e246781e93df7188",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            11
+          ]
+        },
+        "actions": {
+          "sha256": "a53c26a9c85345af38201c8f486b16d596dfbdab9212604a2e997d14453c6cbc",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            3
+          ]
+        },
+        "next_observations": {
+          "sha256": "0a831feed354a527475f4df3bea58577af135902991b4ff59f02875ae7c5eb94",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            11
+          ]
+        },
+        "rewards": {
+          "sha256": "a880de2435e63961d8565681aca45857516ef4cd9065b8429f080548df0086a6",
+          "dtype": "float32",
+          "shape": [
+            4999
+          ]
+        },
+        "terminals": {
+          "sha256": "cb30e59f56247c4d5a723c42ebd6e7dc4a86f6bcceaa59f3ee53384ece6ec787",
+          "dtype": "bool",
+          "shape": [
+            4999
+          ]
+        },
+        "features_sas": {
+          "sha256": "e386268ca7f1df7369381a328e590da8e4a2fea3f3957ce240367c5c5072de98",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            25
+          ]
+        },
+        "rows": 4999
+      },
+      "npy": "ot_inputs/target_hoplegm.npy"
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "file": "data/walker2d_kinematic_thighjnt_hard_medium.hdf5",
+      "sha256": "16b792230e8018a1028ba636d79a47797448e41aa6c60af5159acef5cebe0c58",
+      "raw_rows": 5000,
+      "segments": {
+        "rows": 5000,
+        "segments": 5,
+        "terminals": 0,
+        "timeouts": 0,
+        "discontinuities": 4
+      },
+      "trajectories_in_training_rows": 5,
+      "digest": {
+        "observations": {
+          "sha256": "103eef8d307879e5f05012d2c8c0a9580f976bcaed40ccfa4104e21925b3ce1e",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "actions": {
+          "sha256": "f3762c58528f1518653a23a00a8a564622410888c8dbdc039b4df6e05aaa60ba",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            6
+          ]
+        },
+        "next_observations": {
+          "sha256": "26a2fd87f9489e07b17e095a8c21d39781566fe8764861479f391611523bfaf2",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "rewards": {
+          "sha256": "03aaf3b9cfe5990e3fa026cb726b7af8195226117e9208565bf3b1cb102a1a13",
+          "dtype": "float32",
+          "shape": [
+            4999
+          ]
+        },
+        "terminals": {
+          "sha256": "a093eb6afdaa6d047965f3e70498e5ece200848702d3d4404f2b9b07e6beafa2",
+          "dtype": "bool",
+          "shape": [
+            4999
+          ]
+        },
+        "features_sas": {
+          "sha256": "c7c6053ad299a76428dbaa0b928e364cd5cd12069829407427d48fd02ed9c082",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            40
+          ]
+        },
+        "rows": 4999
+      },
+      "npy": "ot_inputs/target_walkthih.npy"
+    },
+    "walker2d-gravity-0.5": {
+      "file": "~/odrl_target_extra_20261121/raw/walker2d_gravity_0.5_medium.hdf5",
+      "sha256": "46be0e8f4fac6c4634da2b32c2dcdb57afb57f0d488104ce3bf4610980948dd0",
+      "raw_rows": 5000,
+      "segments": {
+        "rows": 5000,
+        "segments": 7,
+        "terminals": 6,
+        "timeouts": 0,
+        "discontinuities": 6
+      },
+      "trajectories_in_training_rows": 7,
+      "digest": {
+        "observations": {
+          "sha256": "2b022c299e09e28bc4548c6ee578cf156ab186b6f0242ee603f4a41e426bc9e5",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "actions": {
+          "sha256": "01da428e55b34823e9d85d67abd68479127594aec0e077374c0fe9e8ce96bfd7",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            6
+          ]
+        },
+        "next_observations": {
+          "sha256": "37929b7c68c96fb2d5f261b42a8b233b48c3c86d85a0255edde1396d0a7a867b",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            17
+          ]
+        },
+        "rewards": {
+          "sha256": "38831b40d474f4ccd09809feb174829c374bc54854b818bf99890d0d2a4124f4",
+          "dtype": "float32",
+          "shape": [
+            4999
+          ]
+        },
+        "terminals": {
+          "sha256": "5a59ea29b7ba9a9720088db497a639d32c5fd52b80b7b48a488463a8043faaf9",
+          "dtype": "bool",
+          "shape": [
+            4999
+          ]
+        },
+        "features_sas": {
+          "sha256": "b4a960361d6fe502121cc0fc47708dd9d2c8d52a7f5a46987b72a4de9b970fdf",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            40
+          ]
+        },
+        "rows": 4999
+      },
+      "npy": "ot_inputs/target_walkg05.npy"
+    },
+    "hopper-morph": {
+      "file": "otdf_official/datasets/hopper_morph_medium.hdf5",
+      "sha256": "135d69d7ae3d20d179219b0ae4f489d77e29b651375a7e66f4a3f1b5d85cd7bb",
+      "raw_rows": 5000,
+      "segments": {
+        "rows": 5000,
+        "segments": 8,
+        "terminals": 7,
+        "timeouts": 0,
+        "discontinuities": 7
+      },
+      "trajectories_in_training_rows": 8,
+      "digest": {
+        "observations": {
+          "sha256": "869cac2e8bdd0da74c520c6db87f7ac6c3c772f9090209e69ea147193504b628",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            11
+          ]
+        },
+        "actions": {
+          "sha256": "93cc8871befa5be74f737685179ec4257c780ee9a3f3304a15c40270d02350ae",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            3
+          ]
+        },
+        "next_observations": {
+          "sha256": "99760c63a9b0a542bea0795f88d0f93a2e20380d990d67c10b654aeea5e0dffa",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            11
+          ]
+        },
+        "rewards": {
+          "sha256": "efe3c8244a0cac08afbe1905d5505555086125f0c528cf6285d08c8e1b1a7eb4",
+          "dtype": "float32",
+          "shape": [
+            4999
+          ]
+        },
+        "terminals": {
+          "sha256": "e20e425c7c22c504c34118856e413be30334ec200edbe9bf03b888bc1f7aecd8",
+          "dtype": "bool",
+          "shape": [
+            4999
+          ]
+        },
+        "features_sas": {
+          "sha256": "f288061bdb2a4d6bca3a68b6fa4a6384e85ceed9480b8fba1289a48c69f7479f",
+          "dtype": "float32",
+          "shape": [
+            4999,
+            25
+          ]
+        },
+        "rows": 4999
+      },
+      "npy": "ot_inputs/target_hopmorph.npy"
+    }
+  }
+}

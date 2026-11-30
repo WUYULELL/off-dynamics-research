@@ -1,0 +1,253 @@
+{
+  "tasks": {
+    "hopper-kinematic-footjnt-medium": {
+      "cost_relpath": "costlogs/hopper-kinematic-footjnt-medium-srcdatatype-medium-tardatatype-medium.hdf5",
+      "cost_sha256": "176d8e2926eda00a3ecd4a242d1d089e910df0cecd93295424282c1abf48e942",
+      "cost_bytes": 4170493,
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "source_sas_sha256": "8aee1988f0efa98f428c1c0585a1ff56be2c80668bf73960506213da0ef0f583",
+      "target_sas_sha256": "e5a124ce4be179ca988399f42843e6cceee96373a641b7e2cbdacc5cfb8b34e7",
+      "elapsed_seconds": 2633.4747273139656,
+      "packages": {
+        "jax": "0.4.20",
+        "jaxlib": "0.4.20",
+        "ott-jax": "0.4.5",
+        "jaxopt": "0.8.3",
+        "numpy": "1.26.4",
+        "scipy": "1.11.4",
+        "h5py": "3.11.0"
+      },
+      "python": "3.10.22",
+      "backend": "cpu",
+      "settings": {
+        "dtype": "float16",
+        "cost": "cosine",
+        "scale_cost": "max_cost",
+        "threshold": 1e-09,
+        "max_iterations": 100,
+        "chunk": 10000
+      },
+      "deviations": [
+        "the empty final chunk is not submitted when the row count is a multiple of 10000 (official: range(src_num // 10000 + 1)); every non-empty chunk and the target set are unchanged",
+        "solve_ot taken from the official file by AST (no unrelated torch / gym / d4rl imports)"
+      ],
+      "cost_min": -6.631542055401951e-05,
+      "cost_max": -3.523833356666728e-06
+    },
+    "walker2d-gravity-2.0": {
+      "cost_relpath": "costlogs/walker2d-gravity-2.0-srcdatatype-medium-tardatatype-medium.hdf5",
+      "cost_sha256": "cac0bf9a3e60b3c8f91521f678bd404444a15c7def91ccaa7b00180b84c638b5",
+      "cost_bytes": 4116911,
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "source_sas_sha256": "9929c913088a1b07722caa54ca98d1aba2b01bb82ba526ffff245bc8097f02a3",
+      "target_sas_sha256": "27f56a49b4182788441453d8870b71aa4caee1d9c8f95a7ac1d3c866c6d19fd8",
+      "elapsed_seconds": 2503.0505171610275,
+      "packages": {
+        "jax": "0.4.20",
+        "jaxlib": "0.4.20",
+        "ott-jax": "0.4.5",
+        "jaxopt": "0.8.3",
+        "numpy": "1.26.4",
+        "scipy": "1.11.4",
+        "h5py": "3.11.0"
+      },
+      "python": "3.10.22",
+      "backend": "cpu",
+      "settings": {
+        "dtype": "float16",
+        "cost": "cosine",
+        "scale_cost": "max_cost",
+        "threshold": 1e-09,
+        "max_iterations": 100,
+        "chunk": 10000
+      },
+      "deviations": [
+        "the empty final chunk is not submitted when the row count is a multiple of 10000 (official: range(src_num // 10000 + 1)); every non-empty chunk and the target set are unchanged",
+        "solve_ot taken from the official file by AST (no unrelated torch / gym / d4rl imports)"
+      ],
+      "cost_min": -9.44987841648981e-05,
+      "cost_max": -4.728809471998829e-06
+    },
+    "walker2d-morph-leg-hard": {
+      "cost_relpath": "costlogs/walker2d-morph-leg-hard-srcdatatype-medium-tardatatype-medium.hdf5",
+      "cost_sha256": "79bc585e8a20e9da2b227a53be006ee369ee1686b18452aa23c856842c252ab5",
+      "cost_bytes": 4166858,
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "source_sas_sha256": "9929c913088a1b07722caa54ca98d1aba2b01bb82ba526ffff245bc8097f02a3",
+      "target_sas_sha256": "24bf1aad5004f0d2d45e3d91b5a49eae3969c4705a505561359b42a43da5b3f7",
+      "elapsed_seconds": 2619.3084301479976,
+      "packages": {
+        "jax": "0.4.20",
+        "jaxlib": "0.4.20",
+        "ott-jax": "0.4.5",
+        "jaxopt": "0.8.3",
+        "numpy": "1.26.4",
+        "scipy": "1.11.4",
+        "h5py": "3.11.0"
+      },
+      "python": "3.10.22",
+      "backend": "cpu",
+      "settings": {
+        "dtype": "float16",
+        "cost": "cosine",
+        "scale_cost": "max_cost",
+        "threshold": 1e-09,
+        "max_iterations": 100,
+        "chunk": 10000
+      },
+      "deviations": [
+        "the empty final chunk is not submitted when the row count is a multiple of 10000 (official: range(src_num // 10000 + 1)); every non-empty chunk and the target set are unchanged",
+        "solve_ot taken from the official file by AST (no unrelated torch / gym / d4rl imports)"
+      ],
+      "cost_min": -9.687816782388836e-05,
+      "cost_max": -2.9892307793488726e-06
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "cost_relpath": "costlogs/hopper-kinematic-legjnt-medium-srcdatatype-medium-tardatatype-medium.hdf5",
+      "cost_sha256": "73df3023d30258ea55e22a43f493b519e5dff6b02fe6a59d58e38acb625b99e9",
+      "cost_bytes": 4260890,
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "source_sas_sha256": "8aee1988f0efa98f428c1c0585a1ff56be2c80668bf73960506213da0ef0f583",
+      "target_sas_sha256": "e386268ca7f1df7369381a328e590da8e4a2fea3f3957ce240367c5c5072de98",
+      "elapsed_seconds": 2624.7589916390134,
+      "packages": {
+        "jax": "0.4.20",
+        "jaxlib": "0.4.20",
+        "ott-jax": "0.4.5",
+        "jaxopt": "0.8.3",
+        "numpy": "1.26.4",
+        "scipy": "1.11.4",
+        "h5py": "3.11.0"
+      },
+      "python": "3.10.22",
+      "backend": "cpu",
+      "settings": {
+        "dtype": "float16",
+        "cost": "cosine",
+        "scale_cost": "max_cost",
+        "threshold": 1e-09,
+        "max_iterations": 100,
+        "chunk": 10000
+      },
+      "deviations": [
+        "the empty final chunk is not submitted when the row count is a multiple of 10000 (official: range(src_num // 10000 + 1)); every non-empty chunk and the target set are unchanged",
+        "solve_ot taken from the official file by AST (no unrelated torch / gym / d4rl imports)"
+      ],
+      "cost_min": -8.210857777157798e-05,
+      "cost_max": -1.609423406989663e-06
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "cost_relpath": "costlogs/walker2d-kinematic-thighjnt-hard-srcdatatype-medium-tardatatype-medium.hdf5",
+      "cost_sha256": "bfd04f72db9f0d786eac13282079b110f479886f2c2ca915184903c1311e6937",
+      "cost_bytes": 4151592,
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "source_sas_sha256": "9929c913088a1b07722caa54ca98d1aba2b01bb82ba526ffff245bc8097f02a3",
+      "target_sas_sha256": "c7c6053ad299a76428dbaa0b928e364cd5cd12069829407427d48fd02ed9c082",
+      "elapsed_seconds": 2524.2098797219805,
+      "packages": {
+        "jax": "0.4.20",
+        "jaxlib": "0.4.20",
+        "ott-jax": "0.4.5",
+        "jaxopt": "0.8.3",
+        "numpy": "1.26.4",
+        "scipy": "1.11.4",
+        "h5py": "3.11.0"
+      },
+      "python": "3.10.22",
+      "backend": "cpu",
+      "settings": {
+        "dtype": "float16",
+        "cost": "cosine",
+        "scale_cost": "max_cost",
+        "threshold": 1e-09,
+        "max_iterations": 100,
+        "chunk": 10000
+      },
+      "deviations": [
+        "the empty final chunk is not submitted when the row count is a multiple of 10000 (official: range(src_num // 10000 + 1)); every non-empty chunk and the target set are unchanged",
+        "solve_ot taken from the official file by AST (no unrelated torch / gym / d4rl imports)"
+      ],
+      "cost_min": -9.582651546224952e-05,
+      "cost_max": -2.4696082618902437e-06
+    },
+    "walker2d-gravity-0.5": {
+      "cost_relpath": "costlogs/walker2d-gravity-0.5-srcdatatype-medium-tardatatype-medium.hdf5",
+      "cost_sha256": "a8871ff05abfeacaaf4acf82ecfdbcb01ebb62cf6aa97c92425c8fe13df23fb1",
+      "cost_bytes": 4157066,
+      "source_rows": 999322,
+      "target_rows": 4999,
+      "source_sas_sha256": "9929c913088a1b07722caa54ca98d1aba2b01bb82ba526ffff245bc8097f02a3",
+      "target_sas_sha256": "b4a960361d6fe502121cc0fc47708dd9d2c8d52a7f5a46987b72a4de9b970fdf",
+      "elapsed_seconds": 2558.395313224988,
+      "packages": {
+        "jax": "0.4.20",
+        "jaxlib": "0.4.20",
+        "ott-jax": "0.4.5",
+        "jaxopt": "0.8.3",
+        "numpy": "1.26.4",
+        "scipy": "1.11.4",
+        "h5py": "3.11.0"
+      },
+      "python": "3.10.22",
+      "backend": "cpu",
+      "settings": {
+        "dtype": "float16",
+        "cost": "cosine",
+        "scale_cost": "max_cost",
+        "threshold": 1e-09,
+        "max_iterations": 100,
+        "chunk": 10000
+      },
+      "deviations": [
+        "the empty final chunk is not submitted when the row count is a multiple of 10000 (official: range(src_num // 10000 + 1)); every non-empty chunk and the target set are unchanged",
+        "solve_ot taken from the official file by AST (no unrelated torch / gym / d4rl imports)"
+      ],
+      "cost_min": -9.288293949794024e-05,
+      "cost_max": -2.885625008275383e-06
+    },
+    "hopper-morph": {
+      "cost_relpath": "costlogs/hopper-morph-srcdatatype-medium-tardatatype-medium.hdf5",
+      "cost_sha256": "c331ed8bf2c659b8f2aecb18a013b558e0dd70a1898b1e4484bcdb69dabfcea5",
+      "cost_bytes": 4158026,
+      "source_rows": 999998,
+      "target_rows": 4999,
+      "source_sas_sha256": "8aee1988f0efa98f428c1c0585a1ff56be2c80668bf73960506213da0ef0f583",
+      "target_sas_sha256": "f288061bdb2a4d6bca3a68b6fa4a6384e85ceed9480b8fba1289a48c69f7479f",
+      "elapsed_seconds": 2620.341248085024,
+      "packages": {
+        "jax": "0.4.20",
+        "jaxlib": "0.4.20",
+        "ott-jax": "0.4.5",
+        "jaxopt": "0.8.3",
+        "numpy": "1.26.4",
+        "scipy": "1.11.4",
+        "h5py": "3.11.0"
+      },
+      "python": "3.10.22",
+      "backend": "cpu",
+      "settings": {
+        "dtype": "float16",
+        "cost": "cosine",
+        "scale_cost": "max_cost",
+        "threshold": 1e-09,
+        "max_iterations": 100,
+        "chunk": 10000
+      },
+      "deviations": [
+        "the empty final chunk is not submitted when the row count is a multiple of 10000 (official: range(src_num // 10000 + 1)); every non-empty chunk and the target set are unchanged",
+        "solve_ot taken from the official file by AST (no unrelated torch / gym / d4rl imports)"
+      ],
+      "cost_min": -6.951222167117521e-05,
+      "cost_max": -8.413222190029046e-07
+    }
+  },
+  "note": "official solve_ot (AST), float16 / cosine / max_cost / Sinkhorn(1e-9, 100), chunks of 10000; only the empty tail chunk is skipped",
+  "total_bytes": 29181836,
+  "ot_python": "~/conda-envs/otdf_ot/bin/python3.10",
+  "computed_on": "server (j013), CPU"
+}

@@ -1,0 +1,283 @@
+[auto_runner] start 2026-11-30T15:19:54+08:00 host=<HOSTNAME> attempt=1 CUDA_VISIBLE_DEVICES=0 maxsec=28800
+[auto_runner] python=~/conda-envs/offdynamics38/bin/python
+[asrc] job=j013c_adapt_preflight CUDA_VISIBLE_DEVICES=0
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 483.05it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1217.45it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1224.41it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1713.66it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1220.24it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1214.13it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1658.20it/s]
+[j013c_adapt_preflight 2026-11-30T07:32:45Z] tests_abc pending 10 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T07:33:45Z] tests_abc pending 10 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T07:34:46Z] tests_abc pending 10 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T07:35:46Z] tests_abc pending 10 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T07:36:46Z] tests_abc pending 10 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T07:37:46Z] tests_abc pending 9 running 6 done 1 failed 0
+[j013c_adapt_preflight 2026-11-30T07:39:37Z] tests_abc pending 5 running 6 done 5 failed 0
+[j013c_adapt_preflight 2026-11-30T07:40:37Z] tests_abc pending 4 running 6 done 6 failed 0
+[j013c_adapt_preflight 2026-11-30T07:41:37Z] tests_abc pending 4 running 6 done 6 failed 0
+[j013c_adapt_preflight 2026-11-30T07:42:37Z] tests_abc pending 4 running 6 done 6 failed 0
+[j013c_adapt_preflight 2026-11-30T07:43:37Z] tests_abc pending 3 running 6 done 7 failed 0
+[j013c_adapt_preflight 2026-11-30T07:44:37Z] tests_abc pending 1 running 6 done 9 failed 0
+[j013c_adapt_preflight 2026-11-30T07:45:37Z] tests_abc pending 0 running 4 done 12 failed 0
+[j013c_adapt_preflight 2026-11-30T07:46:38Z] tests_abc pending 0 running 4 done 12 failed 0
+[j013c_adapt_preflight 2026-11-30T07:47:38Z] tests_abc pending 0 running 4 done 12 failed 0
+[j013c_adapt_preflight 2026-11-30T07:48:38Z] tests_abc pending 0 running 3 done 13 failed 0
+[j013c_adapt_preflight 2026-11-30T07:49:38Z] tests_abc pending 0 running 1 done 15 failed 0
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1528.14it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1212.63it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1224.51it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1725.34it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1232.53it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1213.13it/s]
+load datafile:   0%|          | 0/7 [00:00<?, ?it/s]load datafile: 100%|██████████| 7/7 [00:00<00:00, 1627.14it/s]
+[j013c_adapt_preflight 2026-11-30T08:05:39Z] tests_layer pending 0 running 2 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T08:06:39Z] tests_layer pending 0 running 2 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T08:07:39Z] tests_layer pending 0 running 1 done 1 failed 0
+[j013c_adapt_preflight 2026-11-30T08:08:40Z] smoke pending 50 running 1 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T08:09:40Z] smoke pending 50 running 1 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T08:10:40Z] smoke pending 50 running 1 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T08:11:40Z] smoke pending 49 running 1 done 1 failed 0
+[j013c_adapt_preflight 2026-11-30T08:12:41Z] smoke pending 49 running 1 done 1 failed 0
+[j013c_adapt_preflight 2026-11-30T08:13:41Z] smoke pending 48 running 1 done 2 failed 0
+[j013c_adapt_preflight 2026-11-30T08:14:42Z] smoke pending 48 running 1 done 2 failed 0
+[j013c_adapt_preflight 2026-11-30T08:15:44Z] smoke pending 48 running 1 done 2 failed 0
+[j013c_adapt_preflight 2026-11-30T08:16:49Z] smoke pending 47 running 1 done 3 failed 0
+[j013c_adapt_preflight 2026-11-30T08:17:49Z] smoke pending 47 running 1 done 3 failed 0
+[j013c_adapt_preflight 2026-11-30T08:18:49Z] smoke pending 46 running 1 done 4 failed 0
+[j013c_adapt_preflight 2026-11-30T08:19:49Z] smoke pending 46 running 1 done 4 failed 0
+[j013c_adapt_preflight 2026-11-30T08:20:49Z] smoke pending 46 running 1 done 4 failed 0
+[j013c_adapt_preflight 2026-11-30T08:21:50Z] smoke pending 45 running 1 done 5 failed 0
+[j013c_adapt_preflight 2026-11-30T08:22:50Z] smoke pending 45 running 1 done 5 failed 0
+[j013c_adapt_preflight 2026-11-30T08:23:51Z] smoke pending 44 running 1 done 6 failed 0
+[j013c_adapt_preflight 2026-11-30T08:24:52Z] smoke pending 43 running 1 done 7 failed 0
+[j013c_adapt_preflight 2026-11-30T08:25:52Z] smoke pending 42 running 1 done 8 failed 0
+[j013c_adapt_preflight 2026-11-30T08:26:52Z] smoke pending 42 running 1 done 8 failed 0
+[j013c_adapt_preflight 2026-11-30T08:27:53Z] smoke pending 41 running 1 done 9 failed 0
+[j013c_adapt_preflight 2026-11-30T08:28:53Z] smoke pending 41 running 1 done 9 failed 0
+[j013c_adapt_preflight 2026-11-30T08:29:53Z] smoke pending 41 running 1 done 9 failed 0
+[j013c_adapt_preflight 2026-11-30T08:30:53Z] smoke pending 40 running 1 done 10 failed 0
+[j013c_adapt_preflight 2026-11-30T08:31:53Z] smoke pending 40 running 1 done 10 failed 0
+[j013c_adapt_preflight 2026-11-30T08:32:54Z] smoke pending 39 running 1 done 11 failed 0
+[j013c_adapt_preflight 2026-11-30T08:33:54Z] smoke pending 39 running 1 done 11 failed 0
+[j013c_adapt_preflight 2026-11-30T08:34:54Z] smoke pending 39 running 1 done 11 failed 0
+[j013c_adapt_preflight 2026-11-30T08:35:54Z] smoke pending 38 running 1 done 12 failed 0
+[j013c_adapt_preflight 2026-11-30T08:36:54Z] smoke pending 38 running 1 done 12 failed 0
+[j013c_adapt_preflight 2026-11-30T08:37:54Z] smoke pending 37 running 1 done 13 failed 0
+[j013c_adapt_preflight 2026-11-30T08:38:55Z] smoke pending 37 running 1 done 13 failed 0
+[j013c_adapt_preflight 2026-11-30T08:39:55Z] smoke pending 37 running 1 done 13 failed 0
+[j013c_adapt_preflight 2026-11-30T08:40:55Z] smoke pending 35 running 1 done 15 failed 0
+[j013c_adapt_preflight 2026-11-30T08:41:55Z] smoke pending 35 running 1 done 15 failed 0
+[j013c_adapt_preflight 2026-11-30T08:42:55Z] smoke pending 35 running 1 done 15 failed 0
+[j013c_adapt_preflight 2026-11-30T08:43:55Z] smoke pending 34 running 1 done 16 failed 0
+[j013c_adapt_preflight 2026-11-30T08:44:55Z] smoke pending 34 running 1 done 16 failed 0
+[j013c_adapt_preflight 2026-11-30T08:45:56Z] smoke pending 33 running 1 done 17 failed 0
+[j013c_adapt_preflight 2026-11-30T08:46:56Z] smoke pending 33 running 1 done 17 failed 0
+[j013c_adapt_preflight 2026-11-30T08:48:16Z] smoke pending 32 running 1 done 18 failed 0
+[j013c_adapt_preflight 2026-11-30T08:49:16Z] smoke pending 32 running 1 done 18 failed 0
+[j013c_adapt_preflight 2026-11-30T08:50:16Z] smoke pending 32 running 1 done 18 failed 0
+[j013c_adapt_preflight 2026-11-30T08:51:16Z] smoke pending 31 running 1 done 19 failed 0
+[j013c_adapt_preflight 2026-11-30T08:52:17Z] smoke pending 31 running 1 done 19 failed 0
+[j013c_adapt_preflight 2026-11-30T08:53:17Z] smoke pending 30 running 1 done 20 failed 0
+[j013c_adapt_preflight 2026-11-30T08:54:17Z] smoke pending 30 running 1 done 20 failed 0
+[j013c_adapt_preflight 2026-11-30T08:55:17Z] smoke pending 30 running 1 done 20 failed 0
+[j013c_adapt_preflight 2026-11-30T08:56:19Z] smoke pending 28 running 1 done 22 failed 0
+[j013c_adapt_preflight 2026-11-30T08:57:19Z] smoke pending 28 running 1 done 22 failed 0
+[j013c_adapt_preflight 2026-11-30T08:58:19Z] smoke pending 28 running 1 done 22 failed 0
+[j013c_adapt_preflight 2026-11-30T08:59:19Z] smoke pending 27 running 1 done 23 failed 0
+[j013c_adapt_preflight 2026-11-30T09:00:19Z] smoke pending 27 running 1 done 23 failed 0
+[j013c_adapt_preflight 2026-11-30T09:01:20Z] smoke pending 26 running 1 done 24 failed 0
+[j013c_adapt_preflight 2026-11-30T09:02:20Z] smoke pending 26 running 1 done 24 failed 0
+[j013c_adapt_preflight 2026-11-30T09:03:31Z] smoke pending 25 running 1 done 25 failed 0
+[j013c_adapt_preflight 2026-11-30T09:04:31Z] smoke pending 25 running 1 done 25 failed 0
+[j013c_adapt_preflight 2026-11-30T09:05:31Z] smoke pending 25 running 1 done 25 failed 0
+[j013c_adapt_preflight 2026-11-30T09:06:32Z] smoke pending 24 running 1 done 26 failed 0
+[j013c_adapt_preflight 2026-11-30T09:07:32Z] smoke pending 24 running 1 done 26 failed 0
+[j013c_adapt_preflight 2026-11-30T09:08:32Z] smoke pending 23 running 1 done 27 failed 0
+[j013c_adapt_preflight 2026-11-30T09:09:33Z] smoke pending 23 running 1 done 27 failed 0
+[j013c_adapt_preflight 2026-11-30T09:10:56Z] smoke pending 22 running 1 done 28 failed 0
+[j013c_adapt_preflight 2026-11-30T09:12:07Z] smoke pending 20 running 1 done 30 failed 0
+[j013c_adapt_preflight 2026-11-30T09:13:07Z] smoke pending 20 running 1 done 30 failed 0
+[j013c_adapt_preflight 2026-11-30T09:14:07Z] smoke pending 20 running 1 done 30 failed 0
+[j013c_adapt_preflight 2026-11-30T09:15:07Z] smoke pending 19 running 1 done 31 failed 0
+[j013c_adapt_preflight 2026-11-30T09:16:10Z] smoke pending 19 running 1 done 31 failed 0
+[j013c_adapt_preflight 2026-11-30T09:17:10Z] smoke pending 18 running 1 done 32 failed 0
+[j013c_adapt_preflight 2026-11-30T09:18:10Z] smoke pending 18 running 1 done 32 failed 0
+[j013c_adapt_preflight 2026-11-30T09:19:10Z] smoke pending 18 running 1 done 32 failed 0
+[j013c_adapt_preflight 2026-11-30T09:20:11Z] smoke pending 17 running 1 done 33 failed 0
+[j013c_adapt_preflight 2026-11-30T09:21:11Z] smoke pending 17 running 1 done 33 failed 0
+[j013c_adapt_preflight 2026-11-30T09:22:11Z] smoke pending 16 running 1 done 34 failed 0
+[j013c_adapt_preflight 2026-11-30T09:23:11Z] smoke pending 16 running 1 done 34 failed 0
+[j013c_adapt_preflight 2026-11-30T09:24:11Z] smoke pending 16 running 1 done 34 failed 0
+[j013c_adapt_preflight 2026-11-30T09:25:12Z] smoke pending 15 running 1 done 35 failed 0
+[j013c_adapt_preflight 2026-11-30T09:26:12Z] smoke pending 15 running 1 done 35 failed 0
+[j013c_adapt_preflight 2026-11-30T09:27:22Z] smoke pending 14 running 1 done 36 failed 0
+[j013c_adapt_preflight 2026-11-30T09:28:23Z] smoke pending 13 running 1 done 37 failed 0
+[j013c_adapt_preflight 2026-11-30T09:29:23Z] smoke pending 13 running 1 done 37 failed 0
+[j013c_adapt_preflight 2026-11-30T09:30:43Z] smoke pending 12 running 1 done 38 failed 0
+[j013c_adapt_preflight 2026-11-30T09:31:43Z] smoke pending 12 running 1 done 38 failed 0
+[j013c_adapt_preflight 2026-11-30T09:32:43Z] smoke pending 12 running 1 done 38 failed 0
+[j013c_adapt_preflight 2026-11-30T09:33:44Z] smoke pending 11 running 1 done 39 failed 0
+[j013c_adapt_preflight 2026-11-30T09:34:44Z] smoke pending 11 running 1 done 39 failed 0
+[j013c_adapt_preflight 2026-11-30T09:35:54Z] smoke pending 10 running 1 done 40 failed 0
+[j013c_adapt_preflight 2026-11-30T09:36:54Z] smoke pending 10 running 1 done 40 failed 0
+[j013c_adapt_preflight 2026-11-30T09:37:54Z] smoke pending 10 running 1 done 40 failed 0
+[j013c_adapt_preflight 2026-11-30T09:38:55Z] smoke pending 9 running 1 done 41 failed 0
+[j013c_adapt_preflight 2026-11-30T09:39:55Z] smoke pending 9 running 1 done 41 failed 0
+[j013c_adapt_preflight 2026-11-30T09:41:05Z] smoke pending 8 running 1 done 42 failed 0
+[j013c_adapt_preflight 2026-11-30T09:42:05Z] smoke pending 8 running 1 done 42 failed 0
+[j013c_adapt_preflight 2026-11-30T09:43:06Z] smoke pending 8 running 1 done 42 failed 0
+[j013c_adapt_preflight 2026-11-30T09:44:16Z] smoke pending 6 running 1 done 44 failed 0
+[j013c_adapt_preflight 2026-11-30T09:45:16Z] smoke pending 6 running 1 done 44 failed 0
+[j013c_adapt_preflight 2026-11-30T09:46:16Z] smoke pending 6 running 1 done 44 failed 0
+[j013c_adapt_preflight 2026-11-30T09:47:16Z] smoke pending 5 running 1 done 45 failed 0
+[j013c_adapt_preflight 2026-11-30T09:48:17Z] smoke pending 5 running 1 done 45 failed 0
+[j013c_adapt_preflight 2026-11-30T09:49:17Z] smoke pending 4 running 1 done 46 failed 0
+[j013c_adapt_preflight 2026-11-30T09:50:17Z] smoke pending 4 running 1 done 46 failed 0
+[j013c_adapt_preflight 2026-11-30T09:51:17Z] smoke pending 4 running 1 done 46 failed 0
+[j013c_adapt_preflight 2026-11-30T09:52:18Z] smoke pending 3 running 1 done 47 failed 0
+[j013c_adapt_preflight 2026-11-30T09:53:18Z] smoke pending 3 running 1 done 47 failed 0
+[j013c_adapt_preflight 2026-11-30T09:54:38Z] smoke pending 2 running 1 done 48 failed 0
+[j013c_adapt_preflight 2026-11-30T09:55:38Z] smoke pending 2 running 1 done 48 failed 0
+[j013c_adapt_preflight 2026-11-30T09:56:39Z] smoke pending 2 running 1 done 48 failed 0
+[j013c_adapt_preflight 2026-11-30T09:57:39Z] smoke pending 1 running 1 done 49 failed 0
+[j013c_adapt_preflight 2026-11-30T09:58:39Z] smoke pending 1 running 1 done 49 failed 0
+[j013c_adapt_preflight 2026-11-30T09:59:39Z] smoke pending 0 running 1 done 50 failed 0
+[j013c_adapt_preflight 2026-11-30T10:00:02Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:01:02Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:02:02Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:03:02Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:04:03Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:05:03Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:06:03Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:07:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:08:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:09:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:10:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:11:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:12:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:13:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:14:04Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:15:05Z] throughput pending 0 running 5 done 1 failed 0
+[j013c_adapt_preflight 2026-11-30T10:16:05Z] throughput pending 0 running 4 done 2 failed 0
+[j013c_adapt_preflight 2026-11-30T10:17:05Z] throughput pending 0 running 0 done 6 failed 0
+[j013c_adapt_preflight 2026-11-30T10:17:16Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:18:16Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:19:16Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:20:17Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:21:17Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:22:17Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:23:17Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:24:17Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:25:17Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:26:18Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:27:18Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:28:18Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:29:18Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:30:18Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:31:18Z] throughput pending 0 running 6 done 0 failed 0
+[j013c_adapt_preflight 2026-11-30T10:32:19Z] throughput pending 0 running 5 done 1 failed 0
+[j013c_adapt_preflight 2026-11-30T10:33:19Z] throughput pending 0 running 4 done 2 failed 0
+# j013_adapt_preflight：数据、OT 代价、单元测试、冒烟与吞吐预检
+
+全部通过：是。冒烟与预检不读取、不报告回报。
+
+## 检查
+
+- frozen_official：见 PREFLIGHT.json
+- xml：见 PREFLIGHT.json
+- data_files：passed
+- arrays_match_ot_manifest：passed
+- cost_length_equals_source_rows：passed
+- unit_tests：passed
+- smoke：passed
+- throughput：passed
+- state_restoration：passed
+
+## OT 代价（服务器端计算）
+
+- 状态：done；OT Python：~/conda-envs/otdf_ot/bin/python3.10；版本：{'jax': '0.4.20', 'jaxlib': '0.4.20', 'ott': '0.4.5', 'jaxopt': '?', 'h5py': '3.11.0', 'numpy': '1.26.4'}
+- 并行进程：7；合计大小：29181836 字节
+
+## 支撑统计（每个任务）
+
+|任务|tau|tau_state|近邻层/全部源（rho=1）|rho=0.2 占源/占D_ret|rho=0.8 占源/占D_ret|OT 值|
+|---|---|---|---|---|---|---|
+|hopper-kinematic-footjnt-medium|0.421|0.316|0.0000|0.0000 / 0.0000|0.0000 / 0.0000|real|
+|walker2d-gravity-2.0|0.918|0.683|0.0000|0.0000 / 0.0000|0.0000 / 0.0000|real|
+|walker2d-morph-leg-hard|1.930|1.534|0.0000|0.0000 / 0.0000|0.0000 / 0.0000|real|
+|hopper-kinematic-legjnt-medium|0.746|0.539|0.0003|0.0000 / 0.0001|0.0003 / 0.0004|real|
+|walker2d-kinematic-thighjnt-hard|1.852|1.507|0.0002|0.0000 / 0.0001|0.0002 / 0.0003|real|
+|walker2d-gravity-0.5|2.414|1.892|0.1072|0.0383 / 0.1916|0.1020 / 0.1276|real|
+|hopper-morph|0.249|0.179|0.0000|0.0000 / 0.0001|0.0000 / 0.0000|real|
+
+## 单元测试
+
+- test_a_hoplegm：通过（OT 值：synthetic）
+- test_a_walkthih：通过（OT 值：synthetic）
+- test_b_hopfootm：通过（OT 值：synthetic）
+- test_b_hoplegm：通过（OT 值：synthetic）
+- test_b_hopmorph：通过（OT 值：synthetic）
+- test_b_walkg05：通过（OT 值：synthetic）
+- test_b_walkg20：通过（OT 值：synthetic）
+- test_b_walklegh：通过（OT 值：synthetic）
+- test_b_walkthih：通过（OT 值：synthetic）
+- test_c_hopfootm：通过（OT 值：synthetic）
+- test_c_hoplegm：通过（OT 值：synthetic）
+- test_c_hopmorph：通过（OT 值：synthetic）
+- test_c_walkg05：通过（OT 值：synthetic）
+- test_c_walkg20：通过（OT 值：synthetic）
+- test_c_walklegh：通过（OT 值：synthetic）
+- test_c_walkthih：通过（OT 值：synthetic）
+- test_d_hopfootm：通过（OT 值：real）
+- test_d_hoplegm：通过（OT 值：real）
+- test_d_hopmorph：通过（OT 值：real）
+- test_d_walkg05：通过（OT 值：real）
+- test_d_walkg20：通过（OT 值：real）
+- test_d_walklegh：通过（OT 值：real）
+- test_d_walkthih：通过（OT 值：real）
+- test_layer_hoplegm：通过（OT 值：real）
+- test_layer_walkthih：通过（OT 值：real）
+
+## 冒烟
+
+共 51 项，通过 51 项。
+
+## 吞吐与 j014 拆分建议
+
+- walker2d-kinematic-thighjnt-hard：6 进程同卡，100 万步 OTDF 估计 13.0 小时（上界，评估按满长回合）/ 12.5 小时（按实测回合长度）；一个 j014 任务估计 13.2 / 12.7 小时
+- hopper-kinematic-legjnt-medium：6 进程同卡，100 万步 OTDF 估计 12.7 小时（上界，评估按满长回合）/ 12.4 小时（按实测回合长度）；一个 j014 任务估计 12.9 / 12.6 小时
+- 建议：no split: one job per (task, seed); max_hours = min(24, ceil(1.3 x 13.2))
+
+## 归一化对照（固定的原始回报网格，非实验回报）
+
+- hopper-kinematic-footjnt-medium：ODRL [-26.336, 3234.3]（ODRL envs/infos.py: hopper-kinematic-footjnt-medium） vs OTDF info.py hopper [-26.336, 2842.73]；主口径：ODRL envs/infos.py (as j012a)
+  原始 -100 → -2.26 / -2.57；原始 0 → 0.81 / 0.92；原始 500 → 16.14 / 18.35；原始 1000 → 31.48 / 35.77；原始 1500 → 46.81 / 53.20；原始 2000 → 62.15 / 70.63；原始 2500 → 77.48 / 88.05；原始 3000 → 92.81 / 105.48；原始 3500 → 108.15 / 122.91；原始 4000 → 123.48 / 140.34；原始 5000 → 154.15 / 175.19
+- walker2d-gravity-2.0：ODRL [10.0795, 5056.44]（ODRL envs/infos.py: walker2d-gravity-2.0） vs OTDF info.py walker2d-gravity [10.0795, 5194.71]；主口径：ODRL envs/infos.py (as j012b)
+  原始 -100 → -2.18 / -2.12；原始 0 → -0.20 / -0.19；原始 500 → 9.71 / 9.45；原始 1000 → 19.62 / 19.09；原始 1500 → 29.52 / 28.74；原始 2000 → 39.43 / 38.38；原始 2500 → 49.34 / 48.03；原始 3000 → 59.25 / 57.67；原始 3500 → 69.16 / 67.31；原始 4000 → 79.07 / 76.96；原始 5000 → 98.88 / 96.24
+- walker2d-morph-leg-hard：ODRL [10.0795, 4592.3]（ODRL envs/infos.py: walker2d-morph-leg-hard） vs OTDF info.py walker2d-morph [10.0795, 4398.43]；主口径：ODRL envs/infos.py (as j012c)
+  原始 -100 → -2.40 / -2.51；原始 0 → -0.22 / -0.23；原始 500 → 10.69 / 11.16；原始 1000 → 21.60 / 22.56；原始 1500 → 32.52 / 33.95；原始 2000 → 43.43 / 45.35；原始 2500 → 54.34 / 56.74；原始 3000 → 65.25 / 68.13；原始 3500 → 76.16 / 79.53；原始 4000 → 87.07 / 90.92；原始 5000 → 108.90 / 113.71
+- hopper-kinematic-legjnt-medium：ODRL [-26.336, 3234.3]（ODRL envs/infos.py: hopper-kinematic-legjnt-medium） vs OTDF info.py hopper [-26.336, 2842.73]；主口径：ODRL envs/infos.py (as j011)
+  原始 -100 → -2.26 / -2.57；原始 0 → 0.81 / 0.92；原始 500 → 16.14 / 18.35；原始 1000 → 31.48 / 35.77；原始 1500 → 46.81 / 53.20；原始 2000 → 62.15 / 70.63；原始 2500 → 77.48 / 88.05；原始 3000 → 92.81 / 105.48；原始 3500 → 108.15 / 122.91；原始 4000 → 123.48 / 140.34；原始 5000 → 154.15 / 175.19
+- walker2d-kinematic-thighjnt-hard：ODRL [10.0795, 4592.3]（ODRL envs/infos.py: walker2d-kinematic-thighjnt-hard） vs OTDF info.py walker2d [10.0795, 3257.51]；主口径：ODRL envs/infos.py (as j011)
+  原始 -100 → -2.40 / -3.39；原始 0 → -0.22 / -0.31；原始 500 → 10.69 / 15.09；原始 1000 → 21.60 / 30.48；原始 1500 → 32.52 / 45.88；原始 2000 → 43.43 / 61.28；原始 2500 → 54.34 / 76.67；原始 3000 → 65.25 / 92.07；原始 3500 → 76.16 / 107.47；原始 4000 → 87.07 / 122.86；原始 5000 → 108.90 / 153.66
+- walker2d-gravity-0.5：ODRL [10.0795, 5194.71]（ODRL envs/infos.py: walker2d-gravity-0.5） vs OTDF info.py walker2d-gravity [10.0795, 5194.71]；主口径：ODRL envs/infos.py (as j012d)
+  原始 -100 → -2.12 / -2.12；原始 0 → -0.19 / -0.19；原始 500 → 9.45 / 9.45；原始 1000 → 19.09 / 19.09；原始 1500 → 28.74 / 28.74；原始 2000 → 38.38 / 38.38；原始 2500 → 48.03 / 48.03；原始 3000 → 57.67 / 57.67；原始 3500 → 67.31 / 67.31；原始 4000 → 76.96 / 76.96；原始 5000 → 96.24 / 96.24
+- hopper-morph：ODRL [-26.336, 3234.3]（ODRL hopper family reference (no hopper-morph entry in ODRL)） vs OTDF info.py hopper-morph [-26.336, 3152.75]；主口径：OTDF info.py ('hopper-morph')
+  原始 -100 → -2.26 / -2.32；原始 0 → 0.81 / 0.83；原始 500 → 16.14 / 16.56；原始 1000 → 31.48 / 32.28；原始 1500 → 46.81 / 48.01；原始 2000 → 62.15 / 63.74；原始 2500 → 77.48 / 79.47；原始 3000 → 92.81 / 95.20；原始 3500 → 108.15 / 110.92；原始 4000 → 123.48 / 126.65；原始 5000 → 154.15 / 158.11
+
+## 仿真器状态恢复检查（j016 前提）
+
+- hopper-kinematic-footjnt-medium：最大误差 0.00e+00，通过
+- walker2d-gravity-2.0：最大误差 0.00e+00，通过
+- walker2d-morph-leg-hard：最大误差 0.00e+00，通过
+- hopper-kinematic-legjnt-medium：最大误差 0.00e+00，通过
+- walker2d-kinematic-thighjnt-hard：最大误差 0.00e+00，通过
+- walker2d-gravity-0.5：最大误差 0.00e+00，通过
+- hopper-morph：最大误差 0.00e+00，通过
+
+总耗时 3.24 小时。
+
+[asrc] exit code 0
+[auto_runner] end 2026-11-30T18:34:19+08:00 rc=0

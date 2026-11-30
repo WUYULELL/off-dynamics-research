@@ -1,9 +1,7 @@
 {
-  "time": "2026-11-30T15:19:53+08:00",
-  "time_epoch": 1796023193,
-  "running": [
-    "j013c_adapt_preflight"
-  ],
+  "time": "2026-11-30T19:11:18+08:00",
+  "time_epoch": 1796037078,
+  "running": [],
   "pending": [
     "j010b_survey_walker"
   ]
