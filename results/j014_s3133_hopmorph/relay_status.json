@@ -1,0 +1,14 @@
+{
+  "job_id": "j014_s3133_hopmorph",
+  "attempts": 0,
+  "history": [
+    {
+      "time": "2026-11-30T20:32:48+08:00",
+      "state": "queued",
+      "note": "并发已满（4），排队中"
+    }
+  ],
+  "state": "queued",
+  "note": "并发已满（4），排队中",
+  "updated_at": "2026-11-30T20:32:48+08:00"
+}
