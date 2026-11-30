@@ -11,13 +11,20 @@
       "time": "2026-11-29T19:11:32+08:00",
       "state": "running",
       "note": "第 1 次运行，GPU=0，上限 16 小时"
+    },
+    {
+      "time": "2026-11-30T08:11:16+08:00",
+      "state": "completed",
+      "note": "取回 9 个文件，2.4 MB，跳过 2 个（大小上限、路径或脱敏检查）"
     }
   ],
-  "state": "running",
-  "note": "第 1 次运行，GPU=0，上限 16 小时",
-  "updated_at": "2026-11-29T19:11:32+08:00",
+  "state": "completed",
+  "note": "取回 9 个文件，2.4 MB，跳过 2 个（大小上限、路径或脱敏检查）",
+  "updated_at": "2026-11-30T08:11:16+08:00",
   "gpus": "0",
   "started_at": "2026-11-29T19:11:32+08:00",
   "max_hours": 16.0,
-  "remote_dir": "~/auto_jobs/j015a2_dyn_models"
+  "remote_dir": "~/auto_jobs/j015a2_dyn_models",
+  "exit_code": 0,
+  "finished_at": "2026-11-30T08:11:16+08:00"
 }
