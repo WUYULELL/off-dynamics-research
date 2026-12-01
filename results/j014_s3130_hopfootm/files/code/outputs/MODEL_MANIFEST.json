@@ -1,0 +1,300 @@
+{
+  "job": "j014_s3130_hopfootm",
+  "note": "paths relative to this job's code/ folder; no returns",
+  "entries": {
+    "hopper-kinematic-footjnt-medium|BC|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "BC",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 180000,
+          "path": "outputs/models/hopfootm_BC_s3130/policy_step_0180000.pt",
+          "sha256": "266e2585473d1ec807b41111c03ae614aaba8ff65019265d321fcff0ab3b2a85",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 185000,
+          "path": "outputs/models/hopfootm_BC_s3130/policy_step_0185000.pt",
+          "sha256": "8d47ed7e79738a70eed9205bee88cf4e11d88bcff921846c661e989ae0c4eab9",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 190000,
+          "path": "outputs/models/hopfootm_BC_s3130/policy_step_0190000.pt",
+          "sha256": "7c0c43ab38bb76e8eb66c6c93e9a6a0553b0bf3a4fcce402c3ad4420778efc47",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 195000,
+          "path": "outputs/models/hopfootm_BC_s3130/policy_step_0195000.pt",
+          "sha256": "f20d241019ecc9921b66136f4131fbb3431dbd0d70f560f03d73fde16eefba7d",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 200000,
+          "path": "outputs/models/hopfootm_BC_s3130/policy_step_0200000.pt",
+          "sha256": "dced3f859620c54e5bc91f94b0ecb8e7cdab3dcd109ebf21332d12e1c7841d0a",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|rho0|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "rho0",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_rho0_s3130/actor_step_0960000.pt",
+          "sha256": "9d471e21d8b04977240f2d58fc9e748f4611ba1ec6215f7740fa504a60c7857a",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_rho0_s3130/actor_step_0970000.pt",
+          "sha256": "3bd1dfb6147c2c01cb89242c3f263de6cd5bd605e707c8d387dd7dd95725f6c2",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_rho0_s3130/actor_step_0980000.pt",
+          "sha256": "a356c5850379597f5e3e530e332c8b43c7b2f7093f811b26a720f8a769164f02",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_rho0_s3130/actor_step_0990000.pt",
+          "sha256": "f5b8d59da580c0085588de226f4004b126a482ece035053b1b01db817b2dfc7b",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_rho0_s3130/actor_step_1000000.pt",
+          "sha256": "8b7ba000c272776fdbb856abcb7ec65b6199e2e8de4b9337c9acbab0a4110a08",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|rho80|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "rho80",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_rho80_s3130/actor_step_0960000.pt",
+          "sha256": "118d2a7a6a5494a6addf23275bf5f9e2ef385fc1a885f0ecb1af8749e19be45b",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_rho80_s3130/actor_step_0970000.pt",
+          "sha256": "62da9ca0a078108efdbb7ff27d22e98ecea8db52e3dc6d67ad07e016ae104055",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_rho80_s3130/actor_step_0980000.pt",
+          "sha256": "76a00eec9ba8c1e49cd5d527c54a415c5f67d884bcac3d52d56a1c81ecf12499",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_rho80_s3130/actor_step_0990000.pt",
+          "sha256": "55c8462fa4191bfce88c3bc792b4af83b2c590f64196173e58d1ee00dc1ed2fa",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_rho80_s3130/actor_step_1000000.pt",
+          "sha256": "a023b04ff9a565be4a9d022591312620d88ac47d019729b7655b33aaf30918ec",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|rho20T|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "rho20T",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_rho20T_s3130/actor_step_0960000.pt",
+          "sha256": "7ceea64ef92f0f1cf389e1dce28a99c5213f293c7029d08c4d58325519943f9b",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_rho20T_s3130/actor_step_0970000.pt",
+          "sha256": "37a50132a0555cf0f5ddf2d0ea27b0e7b815c84eb317bc98070154ccb196a881",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_rho20T_s3130/actor_step_0980000.pt",
+          "sha256": "7d526d04c78423680472705a2591d54f35a2cf46f54ee6371a7dd75342717ae8",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_rho20T_s3130/actor_step_0990000.pt",
+          "sha256": "7e1dfc3c10fd03c6a6a68495edfa5a0705efe079ac8fb4e5c52bfa6e142a2065",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_rho20T_s3130/actor_step_1000000.pt",
+          "sha256": "5ffd3a9ed087abb0873477f670d82407d698d617a6d3b1a2d6645484099b5137",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|rho100T|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "rho100T",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_rho100T_s3130/actor_step_0960000.pt",
+          "sha256": "90bc79fb68c0304489e1dbbae80d93d4dbb84af496aff9834f58ea5ff5d26ab4",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_rho100T_s3130/actor_step_0970000.pt",
+          "sha256": "a21b44b7a57311188326e478a86d2cf518b3eb13ce2ca782790d2f26d799ac42",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_rho100T_s3130/actor_step_0980000.pt",
+          "sha256": "d424bae7d81e2f192fe6f5c1ca091f49b25449249e318eb16151a7dcd0854e39",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_rho100T_s3130/actor_step_0990000.pt",
+          "sha256": "8261c1dc6e20dbc7cb4f2593046a4c501f0f0cd2fe28b9e16be595e83ab347d5",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_rho100T_s3130/actor_step_1000000.pt",
+          "sha256": "e48b2b763e587821197faedcaae49f8740e334922530a3c36978005a585d2e25",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|rho80T|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "rho80T",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_rho80T_s3130/actor_step_0960000.pt",
+          "sha256": "e9ec08378fe20b6800a5486fe8d21699707219dba78c3840859d6a82388555e8",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_rho80T_s3130/actor_step_0970000.pt",
+          "sha256": "6c6551081747a57eb1398a102193baab5e3041da55731b5ff7462b190c721558",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_rho80T_s3130/actor_step_0980000.pt",
+          "sha256": "ef67d0e6648b7303c65a20b4bd9ba9787b071d63142b42b6b8bce9fae8cb39ea",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_rho80T_s3130/actor_step_0990000.pt",
+          "sha256": "55849fab6ab1d97fdde43a18b401ede2dd49ee3b5e02113013c8c57a9fde01e2",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_rho80T_s3130/actor_step_1000000.pt",
+          "sha256": "d078a83bad473cd2b3ac89246ff9c4e4a22fc8aa51c72c71598714e4ceeb7cfd",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|rho80R|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "rho80R",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_rho80R_s3130/actor_step_0960000.pt",
+          "sha256": "643a61f5259685cca46a513e5b8ebf420aa32811a7bbd796f4550db042aeaa4a",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_rho80R_s3130/actor_step_0970000.pt",
+          "sha256": "b8a8c07be8f510f74e616805c1e406688bc88568bc5d62239bb45afd0dc63e85",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_rho80R_s3130/actor_step_0980000.pt",
+          "sha256": "011aec339477386574a505e66c94c88c828035b4e58b1c6ee3f8d78d4935dea8",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_rho80R_s3130/actor_step_0990000.pt",
+          "sha256": "0f732512a0b1db49b7ceb4a5af0eec40d3a9804bac9e957956b307d4e160996d",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_rho80R_s3130/actor_step_1000000.pt",
+          "sha256": "1a31764f9effb2201cc48ac0c79543ec6ace8b6a63de3a77c0c360fbd93dac77",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    }
+  }
+}
