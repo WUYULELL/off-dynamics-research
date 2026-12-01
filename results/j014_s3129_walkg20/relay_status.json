@@ -1,14 +1,23 @@
 {
   "job_id": "j014_s3129_walkg20",
-  "attempts": 0,
+  "attempts": 1,
   "history": [
     {
       "time": "2026-11-30T20:32:48+08:00",
       "state": "queued",
       "note": "并发已满（4），排队中"
+    },
+    {
+      "time": "2026-12-01T08:11:32+08:00",
+      "state": "running",
+      "note": "第 1 次运行，GPU=1，上限 24 小时"
     }
   ],
-  "state": "queued",
-  "note": "并发已满（4），排队中",
-  "updated_at": "2026-11-30T20:32:48+08:00"
+  "state": "running",
+  "note": "第 1 次运行，GPU=1，上限 24 小时",
+  "updated_at": "2026-12-01T08:11:32+08:00",
+  "gpus": "1",
+  "started_at": "2026-12-01T08:11:32+08:00",
+  "max_hours": 24.0,
+  "remote_dir": "~/auto_jobs/j014_s3129_walkg20"
 }

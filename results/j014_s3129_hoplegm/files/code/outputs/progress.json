@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-01T00:04:03Z",
+  "phase": "main",
+  "pending": 0,
+  "running": 1,
+  "done": 6,
+  "failed": 0,
+  "memory_used": 0.06703114386226561,
+  "progress": {
+    "rho80R_hoplegm_s3129": "999000/1000000"
+  }
+}
