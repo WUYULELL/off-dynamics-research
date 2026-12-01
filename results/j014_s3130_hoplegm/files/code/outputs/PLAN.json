@@ -1,0 +1,51 @@
+[
+  {
+    "id": "BC_hoplegm_s3130",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "BC",
+    "seed": 3130,
+    "steps": 200000
+  },
+  {
+    "id": "rho0_hoplegm_s3130",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho0",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80_hoplegm_s3130",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho80",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho20T_hoplegm_s3130",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho20T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho100T_hoplegm_s3130",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho100T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80T_hoplegm_s3130",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho80T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80R_hoplegm_s3130",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho80R",
+    "seed": 3130,
+    "steps": 1000000
+  }
+]
