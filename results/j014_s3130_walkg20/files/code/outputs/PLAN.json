@@ -1,0 +1,51 @@
+[
+  {
+    "id": "BC_walkg20_s3130",
+    "task": "walker2d-gravity-2.0",
+    "group": "BC",
+    "seed": 3130,
+    "steps": 200000
+  },
+  {
+    "id": "rho0_walkg20_s3130",
+    "task": "walker2d-gravity-2.0",
+    "group": "rho0",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80_walkg20_s3130",
+    "task": "walker2d-gravity-2.0",
+    "group": "rho80",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho20T_walkg20_s3130",
+    "task": "walker2d-gravity-2.0",
+    "group": "rho20T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho100T_walkg20_s3130",
+    "task": "walker2d-gravity-2.0",
+    "group": "rho100T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80T_walkg20_s3130",
+    "task": "walker2d-gravity-2.0",
+    "group": "rho80T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80R_walkg20_s3130",
+    "task": "walker2d-gravity-2.0",
+    "group": "rho80R",
+    "seed": 3130,
+    "steps": 1000000
+  }
+]
