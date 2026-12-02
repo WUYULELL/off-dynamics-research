@@ -1,0 +1,15 @@
+{
+  "job_id": "j014_s3131_walkg05_retry_a",
+  "description": "J014 补跑：walker2d-gravity-0.5，种子 3131，组别 BC, rho0；复用原实验参数，每作业最多并发两个训练进程。",
+  "hypothesis": "候选回报矩阵，判定见 research/PLAN.md j014 登记（全部 35 个任务结束后由 analysis_tools/j014_matrix.py 统一判定）。",
+  "gpus": 1,
+  "max_hours": 24.0,
+  "retries": 1,
+  "conda_env": "offdynamics38",
+  "result_dirs": [
+    "outputs"
+  ],
+  "approved_by_user": false,
+  "created_by": "codex",
+  "parent_job": "j014_s3131_walkg05"
+}
