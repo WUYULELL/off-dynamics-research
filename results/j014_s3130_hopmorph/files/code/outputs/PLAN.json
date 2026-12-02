@@ -1,0 +1,51 @@
+[
+  {
+    "id": "BC_hopmorph_s3130",
+    "task": "hopper-morph",
+    "group": "BC",
+    "seed": 3130,
+    "steps": 200000
+  },
+  {
+    "id": "rho0_hopmorph_s3130",
+    "task": "hopper-morph",
+    "group": "rho0",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80_hopmorph_s3130",
+    "task": "hopper-morph",
+    "group": "rho80",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho20T_hopmorph_s3130",
+    "task": "hopper-morph",
+    "group": "rho20T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho100T_hopmorph_s3130",
+    "task": "hopper-morph",
+    "group": "rho100T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80T_hopmorph_s3130",
+    "task": "hopper-morph",
+    "group": "rho80T",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80R_hopmorph_s3130",
+    "task": "hopper-morph",
+    "group": "rho80R",
+    "seed": 3130,
+    "steps": 1000000
+  }
+]
