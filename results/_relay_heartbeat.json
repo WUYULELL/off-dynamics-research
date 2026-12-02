@@ -1,11 +1,10 @@
 {
-  "time": "2026-12-02T08:11:29+08:00",
-  "time_epoch": 1796170289,
+  "time": "2026-12-02T11:12:38+08:00",
+  "time_epoch": 1796181158,
   "running": [
     "j014_s3130_walkg05",
     "j014_s3130_walkg20",
-    "j014_s3130_walklegh",
-    "j014_s3131_walkg05"
+    "j014_s3130_walklegh"
   ],
   "pending": [
     "j010b_survey_walker",

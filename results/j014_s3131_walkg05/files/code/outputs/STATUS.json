@@ -1,0 +1,33 @@
+{
+  "time": "2026-12-02T02:32:59Z",
+  "job": "j014_s3131_walkg05",
+  "phase": "main_failed",
+  "failed": {
+    "BC_walkg05_s3131": {
+      "folder": "runs_20261201_201357/main/BC_walkg05_s3131",
+      "returncode": 1,
+      "attempt": 0
+    },
+    "rho0_walkg05_s3131": {
+      "folder": "runs_20261201_201357/main/rho0_walkg05_s3131",
+      "returncode": 1,
+      "attempt": 0
+    },
+    "rho80_walkg05_s3131": {
+      "folder": "runs_20261201_201357/main/rho80_walkg05_s3131",
+      "returncode": 1,
+      "attempt": 0
+    },
+    "rho100T_walkg05_s3131": {
+      "folder": "runs_20261201_201357/main/rho100T_walkg05_s3131",
+      "returncode": 1,
+      "attempt": 0
+    },
+    "rho80T_walkg05_s3131": {
+      "folder": "runs_20261201_201357/main/rho80T_walkg05_s3131",
+      "returncode": 1,
+      "attempt": 0
+    }
+  },
+  "completed": 1
+}
