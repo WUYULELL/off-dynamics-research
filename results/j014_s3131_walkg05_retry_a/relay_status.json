@@ -1,0 +1,14 @@
+{
+  "job_id": "j014_s3131_walkg05_retry_a",
+  "attempts": 0,
+  "history": [
+    {
+      "time": "2026-12-02T19:11:14+08:00",
+      "state": "queued",
+      "note": "并发已满（4），排队中"
+    }
+  ],
+  "state": "queued",
+  "note": "并发已满（4），排队中",
+  "updated_at": "2026-12-02T19:11:14+08:00"
+}
