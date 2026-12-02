@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-02T20:48:28Z",
+  "job": "j014_s3131_hoplegm",
+  "phase": "main_failed",
+  "failed": {
+    "rho100T_hoplegm_s3131": {
+      "folder": "runs_20261202_211255/main/rho100T_hoplegm_s3131",
+      "returncode": 1,
+      "attempt": 0
+    },
+    "rho80T_hoplegm_s3131": {
+      "folder": "runs_20261202_211255/main/rho80T_hoplegm_s3131",
+      "returncode": 1,
+      "attempt": 0
+    }
+  },
+  "completed": 4
+}
