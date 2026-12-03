@@ -1,0 +1,114 @@
+[
+  {
+    "time": "2026-12-02T16:12:51Z",
+    "event": "start",
+    "job": "BC_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T16:13:11Z",
+    "event": "start",
+    "job": "rho0_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T16:13:31Z",
+    "event": "start",
+    "job": "rho80_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T16:13:52Z",
+    "event": "start",
+    "job": "rho20T_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T16:14:12Z",
+    "event": "start",
+    "job": "rho100T_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T16:14:32Z",
+    "event": "start",
+    "job": "rho80T_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T16:31:34Z",
+    "event": "exit",
+    "job": "BC_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-02T16:31:34Z",
+    "event": "start",
+    "job": "rho80R_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-03T00:38:40Z",
+    "event": "exit",
+    "job": "rho80_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-03T01:01:03Z",
+    "event": "exit",
+    "job": "rho0_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-03T01:49:52Z",
+    "event": "exit",
+    "job": "rho100T_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-03T01:52:43Z",
+    "event": "exit",
+    "job": "rho80T_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-03T01:56:14Z",
+    "event": "exit",
+    "job": "rho20T_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-03T01:56:44Z",
+    "event": "exit",
+    "job": "rho80R_hopmorph_s3131",
+    "gpu": "2",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]
