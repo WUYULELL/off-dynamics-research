@@ -1,0 +1,14 @@
+{
+  "job_id": "j014r_collect",
+  "description": "CPU 收集完整 j014 评估序列，用原函数计算 Last5，按 worker 哈希核验策略并记录来源。",
+  "gpus": 0,
+  "max_hours": 2,
+  "retries": 0,
+  "conda_env": "offdynamics38",
+  "result_dirs": [
+    "outputs"
+  ],
+  "approved_by_user": false,
+  "created_by": "codex",
+  "parent_job": null
+}
