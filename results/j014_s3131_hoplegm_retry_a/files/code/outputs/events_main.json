@@ -1,0 +1,34 @@
+[
+  {
+    "time": "2026-12-03T14:13:32Z",
+    "event": "start",
+    "job": "rho80T_hoplegm_s3131",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-03T14:13:52Z",
+    "event": "start",
+    "job": "rho80R_hoplegm_s3131",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-03T20:43:59Z",
+    "event": "exit",
+    "job": "rho80T_hoplegm_s3131",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-03T20:47:39Z",
+    "event": "exit",
+    "job": "rho80R_hoplegm_s3131",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]
