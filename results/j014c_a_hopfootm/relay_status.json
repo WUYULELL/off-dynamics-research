@@ -1,0 +1,14 @@
+{
+  "job_id": "j014c_a_hopfootm",
+  "attempts": 0,
+  "history": [
+    {
+      "time": "2026-12-03T22:11:49+08:00",
+      "state": "queued",
+      "note": "并发已满（4），排队中"
+    }
+  ],
+  "state": "queued",
+  "note": "并发已满（4），排队中",
+  "updated_at": "2026-12-03T22:11:49+08:00"
+}
