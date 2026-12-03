@@ -1,0 +1,34 @@
+[
+  {
+    "time": "2026-12-02T21:11:56Z",
+    "event": "start",
+    "job": "BC_walkg05_s3131",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T21:12:16Z",
+    "event": "start",
+    "job": "rho0_walkg05_s3131",
+    "gpu": "0",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-02T21:23:27Z",
+    "event": "exit",
+    "job": "BC_walkg05_s3131",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-03T03:27:19Z",
+    "event": "exit",
+    "job": "rho0_walkg05_s3131",
+    "gpu": "0",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]

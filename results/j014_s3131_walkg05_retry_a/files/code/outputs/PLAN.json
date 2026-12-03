@@ -1,0 +1,16 @@
+[
+  {
+    "id": "BC_walkg05_s3131",
+    "task": "walker2d-gravity-0.5",
+    "group": "BC",
+    "seed": 3131,
+    "steps": 200000
+  },
+  {
+    "id": "rho0_walkg05_s3131",
+    "task": "walker2d-gravity-0.5",
+    "group": "rho0",
+    "seed": 3131,
+    "steps": 1000000
+  }
+]

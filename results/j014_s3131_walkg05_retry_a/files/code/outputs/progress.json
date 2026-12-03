@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-03T03:26:39Z",
+  "phase": "main",
+  "pending": 0,
+  "running": 1,
+  "done": 1,
+  "failed": 0,
+  "memory_used": 0.18927677203249216,
+  "progress": {
+    "rho0_walkg05_s3131": "998000/1000000"
+  }
+}

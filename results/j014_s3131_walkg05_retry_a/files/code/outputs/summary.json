@@ -1,0 +1,50 @@
+{
+  "job": "j014_s3131_walkg05_retry_a",
+  "seeds": [
+    3131
+  ],
+  "groups": [
+    "rho0",
+    "BC"
+  ],
+  "tasks": {
+    "walker2d-gravity-0.5": {
+      "rho0": {
+        "per_seed": {
+          "3131": 29.33701322995996
+        },
+        "mean": 29.33701322995996,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3131": 25.04410815630668
+        },
+        "length_mean": 520.2,
+        "fraction_under_200": 0.1
+      },
+      "BC": {
+        "per_seed": {
+          "3131": 31.426510697728588
+        },
+        "mean": 31.426510697728588,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3131": 29.367178831386173
+        },
+        "length_mean": 541.1,
+        "fraction_under_200": 0.14
+      }
+    }
+  },
+  "checks": {
+    "walker2d-gravity-0.5": {
+      "arrays": "match preflight",
+      "cost_sha256": "a8871ff05abfeacaaf4acf82ecfdbcb01ebb62cf6aa97c92425c8fe13df23fb1",
+      "layers": {}
+    }
+  },
+  "preflight": "~/auto_jobs/j013c_adapt_preflight/code",
+  "metric": "Last5 = mean of the last five evaluation points (OTDF: 960k-1M every 10k; BC: 180k-200k every 5k), 10 episodes each, normalised as tasks.json score_min/max",
+  "elapsed_hours": 6.263489548828867
+}
