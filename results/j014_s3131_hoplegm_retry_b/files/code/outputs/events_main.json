@@ -1,0 +1,18 @@
+[
+  {
+    "time": "2026-12-03T16:13:18Z",
+    "event": "start",
+    "job": "rho100T_hoplegm_s3131",
+    "gpu": "1",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-04T00:55:57Z",
+    "event": "exit",
+    "job": "rho100T_hoplegm_s3131",
+    "gpu": "1",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]

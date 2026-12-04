@@ -1,0 +1,2 @@
+task,group,seed,last5,final,best_point,length_mean,length_min,fraction_under_200,last5_raw_mean
+hopper-kinematic-legjnt-medium,rho100T,3131,37.96176358363213,37.67731616867398,50.93969495161969,357.9,321,0.0,1211.458928687552

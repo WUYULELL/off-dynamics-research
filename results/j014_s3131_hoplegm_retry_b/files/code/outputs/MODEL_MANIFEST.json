@@ -1,0 +1,48 @@
+{
+  "job": "j014_s3131_hoplegm_retry_b",
+  "note": "paths relative to this job's code/ folder; no returns",
+  "entries": {
+    "hopper-kinematic-legjnt-medium|rho100T|3131": {
+      "task": "hopper-kinematic-legjnt-medium",
+      "group": "rho100T",
+      "seed": 3131,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hoplegm_rho100T_s3131/actor_step_0960000.pt",
+          "sha256": "c654564b610c29108f6d3057236713fabc7bb72d7b3fbfa3733585865d51c6b6",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hoplegm_rho100T_s3131/actor_step_0970000.pt",
+          "sha256": "de549ce65738bccaad0193c38f0a478c776eef7bda4b38e1d9a0df9b1a69b9ff",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hoplegm_rho100T_s3131/actor_step_0980000.pt",
+          "sha256": "4ceecd02416f3468c33989ec33e127cfaba9d0f942815e9bde9a971d21460071",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hoplegm_rho100T_s3131/actor_step_0990000.pt",
+          "sha256": "a43539ee106ee4b822ce84482e1c2b3f47b89050c182fca9c4f48021d3b99ec6",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hoplegm_rho100T_s3131/actor_step_1000000.pt",
+          "sha256": "81ee8df4eed6b243973771155c13d3825cd0e2370d997c087711784da3153f25",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    }
+  }
+}
