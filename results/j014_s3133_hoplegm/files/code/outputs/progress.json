@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-05T13:48:58Z",
+  "phase": "main",
+  "pending": 0,
+  "running": 0,
+  "done": 5,
+  "failed": 1,
+  "memory_used": 0.27227782951756674,
+  "progress": {}
+}

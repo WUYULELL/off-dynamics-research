@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-05T13:49:08Z",
+  "job": "j014_s3133_hoplegm",
+  "phase": "main_failed",
+  "failed": {
+    "rho80T_hoplegm_s3133": {
+      "folder": "runs_20261205_131053/main/rho80T_hoplegm_s3133",
+      "returncode": 1,
+      "attempt": 0
+    }
+  },
+  "completed": 5
+}
