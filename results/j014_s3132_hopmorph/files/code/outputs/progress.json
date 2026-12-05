@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-05T03:27:38Z",
+  "phase": "main",
+  "pending": 0,
+  "running": 1,
+  "done": 6,
+  "failed": 0,
+  "memory_used": 0.21636427974316297,
+  "progress": {
+    "rho80R_hopmorph_s3132": "999000/1000000"
+  }
+}

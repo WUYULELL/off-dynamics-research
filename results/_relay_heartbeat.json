@@ -1,17 +1,13 @@
 {
-  "time": "2026-12-04T20:56:37+08:00",
-  "time_epoch": 1796388997,
+  "time": "2026-12-05T13:09:57+08:00",
+  "time_epoch": 1796447397,
   "running": [
-    "j014_s3132_hopfootm",
-    "j014_s3132_hopmorph",
-    "j014_s3132_walkg05",
-    "j014_s3132_walklegh"
+    "j014_s3133_hoplegm",
+    "j014_s3133_hopmorph",
+    "j014_s3133_walkg05"
   ],
   "pending": [
     "j010b_survey_walker",
-    "j014_s3133_hoplegm",
-    "j014_s3133_hopmorph",
-    "j014_s3133_walkg05",
     "j014_s3133_walkg20",
     "j014_s3133_walklegh",
     "j014_s3133_walkthih",

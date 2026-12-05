@@ -1,0 +1,125 @@
+{
+  "job": "j014_s3132_walkg05",
+  "seeds": [
+    3132
+  ],
+  "groups": [
+    "rho0",
+    "rho80",
+    "rho20T",
+    "rho100T",
+    "rho80T",
+    "rho80R",
+    "BC"
+  ],
+  "tasks": {
+    "walker2d-gravity-0.5": {
+      "rho0": {
+        "per_seed": {
+          "3132": 40.5127935989008
+        },
+        "mean": 40.5127935989008,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3132": 40.68175258590529
+        },
+        "length_mean": 671.84,
+        "fraction_under_200": 0.02
+      },
+      "rho80": {
+        "per_seed": {
+          "3132": 36.69022698665983
+        },
+        "mean": 36.69022698665983,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3132": 32.15144771829176
+        },
+        "length_mean": 758.64,
+        "fraction_under_200": 0.0
+      },
+      "rho20T": {
+        "per_seed": {
+          "3132": 35.35102502024663
+        },
+        "mean": 35.35102502024663,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3132": 35.486108084792946
+        },
+        "length_mean": 606.86,
+        "fraction_under_200": 0.0
+      },
+      "rho100T": {
+        "per_seed": {
+          "3132": 34.4328339199512
+        },
+        "mean": 34.4328339199512,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3132": 36.08438848860534
+        },
+        "length_mean": 641.4,
+        "fraction_under_200": 0.0
+      },
+      "rho80T": {
+        "per_seed": {
+          "3132": 36.638459477926936
+        },
+        "mean": 36.638459477926936,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3132": 36.86303974132257
+        },
+        "length_mean": 664.08,
+        "fraction_under_200": 0.0
+      },
+      "rho80R": {
+        "per_seed": {
+          "3132": 46.29788870032466
+        },
+        "mean": 46.29788870032466,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3132": 44.07211420527851
+        },
+        "length_mean": 853.8,
+        "fraction_under_200": 0.0
+      },
+      "BC": {
+        "per_seed": {
+          "3132": 29.531352315247084
+        },
+        "mean": 29.531352315247084,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3132": 26.060460636586434
+        },
+        "length_mean": 555.12,
+        "fraction_under_200": 0.06
+      }
+    }
+  },
+  "checks": {
+    "walker2d-gravity-0.5": {
+      "arrays": "match preflight",
+      "cost_sha256": "a8871ff05abfeacaaf4acf82ecfdbcb01ebb62cf6aa97c92425c8fe13df23fb1",
+      "layers": {
+        "rho20T": 38297,
+        "rho100T": 107151,
+        "rho80T": 101973,
+        "rho80R": 101973
+      }
+    }
+  },
+  "preflight": "~/auto_jobs/j013c_adapt_preflight/code",
+  "metric": "Last5 = mean of the last five evaluation points (OTDF: 960k-1M every 10k; BC: 180k-200k every 5k), 10 episodes each, normalised as tasks.json score_min/max",
+  "elapsed_hours": 17.658722406890657
+}
