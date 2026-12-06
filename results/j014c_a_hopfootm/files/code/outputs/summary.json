@@ -1,0 +1,48 @@
+{
+  "job": "j014c_a_hopfootm",
+  "seeds": [
+    3129,
+    3130,
+    3131,
+    3132,
+    3133
+  ],
+  "groups": [
+    "IQLCAL"
+  ],
+  "tasks": {
+    "hopper-kinematic-footjnt-medium": {
+      "IQLCAL": {
+        "per_seed": {
+          "3129": 78.90549052457945,
+          "3130": 79.46410832480834,
+          "3131": 76.90127802134302,
+          "3132": 80.40050130948286,
+          "3133": 78.6998319128448
+        },
+        "mean": 78.87424201861168,
+        "sd": 1.2846587066993573,
+        "se": 0.5745168392133455,
+        "final": {
+          "3129": 78.94118866890905,
+          "3130": 80.72890112370165,
+          "3131": 77.41673279593269,
+          "3132": 81.91260365365875,
+          "3133": 78.54384299186862
+        },
+        "length_mean": 959.1360000000001,
+        "fraction_under_200": 0.0
+      }
+    }
+  },
+  "checks": {
+    "hopper-kinematic-footjnt-medium": {
+      "arrays": "match preflight",
+      "cost_sha256": "176d8e2926eda00a3ecd4a242d1d089e910df0cecd93295424282c1abf48e942",
+      "layers": {}
+    }
+  },
+  "preflight": "~/auto_jobs/j013c_adapt_preflight/code",
+  "metric": "Last5 = mean of the last five evaluation points (OTDF: 960k-1M every 10k; BC: 180k-200k every 5k), 10 episodes each, normalised as tasks.json score_min/max",
+  "elapsed_hours": 6.959668240480953
+}

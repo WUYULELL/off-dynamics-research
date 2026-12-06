@@ -1,0 +1,37 @@
+[
+  {
+    "id": "IQLCAL_hopfootm_s3129",
+    "task": "hopper-kinematic-footjnt-medium",
+    "group": "IQLCAL",
+    "seed": 3129,
+    "steps": 1000000
+  },
+  {
+    "id": "IQLCAL_hopfootm_s3130",
+    "task": "hopper-kinematic-footjnt-medium",
+    "group": "IQLCAL",
+    "seed": 3130,
+    "steps": 1000000
+  },
+  {
+    "id": "IQLCAL_hopfootm_s3131",
+    "task": "hopper-kinematic-footjnt-medium",
+    "group": "IQLCAL",
+    "seed": 3131,
+    "steps": 1000000
+  },
+  {
+    "id": "IQLCAL_hopfootm_s3132",
+    "task": "hopper-kinematic-footjnt-medium",
+    "group": "IQLCAL",
+    "seed": 3132,
+    "steps": 1000000
+  },
+  {
+    "id": "IQLCAL_hopfootm_s3133",
+    "task": "hopper-kinematic-footjnt-medium",
+    "group": "IQLCAL",
+    "seed": 3133,
+    "steps": 1000000
+  }
+]

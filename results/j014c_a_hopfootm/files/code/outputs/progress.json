@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-06T23:08:58Z",
+  "phase": "main",
+  "pending": 0,
+  "running": 1,
+  "done": 4,
+  "failed": 0,
+  "memory_used": 0.5520310537055642,
+  "progress": {
+    "IQLCAL_hopfootm_s3131": "999000/1000000"
+  }
+}

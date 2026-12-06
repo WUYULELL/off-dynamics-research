@@ -1,0 +1,300 @@
+{
+  "job": "j014_s3133_walklegh",
+  "note": "paths relative to this job's code/ folder; no returns",
+  "entries": {
+    "walker2d-morph-leg-hard|BC|3133": {
+      "task": "walker2d-morph-leg-hard",
+      "group": "BC",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 180000,
+          "path": "outputs/models/walklegh_BC_s3133/policy_step_0180000.pt",
+          "sha256": "4727ee3734e4796821260da1e80159896c5777051163604b7711d451c93a6080",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 185000,
+          "path": "outputs/models/walklegh_BC_s3133/policy_step_0185000.pt",
+          "sha256": "0e501e5af6d08545f4961260a525d28838c5d9a09d9ba10fc95c402105ef9537",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 190000,
+          "path": "outputs/models/walklegh_BC_s3133/policy_step_0190000.pt",
+          "sha256": "79601b54634ca9133aabbd4a77776fc71f8f7c037d692459d26190c015f2800d",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 195000,
+          "path": "outputs/models/walklegh_BC_s3133/policy_step_0195000.pt",
+          "sha256": "7528a05a25a31a122f78a18344beacb48efe31aeb53214f1b2d8fc77308748fb",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 200000,
+          "path": "outputs/models/walklegh_BC_s3133/policy_step_0200000.pt",
+          "sha256": "7435a27ccbed4764b9318c2f11fd520fae6a3e3f0c91696b2511bda8d546762f",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        }
+      ]
+    },
+    "walker2d-morph-leg-hard|rho0|3133": {
+      "task": "walker2d-morph-leg-hard",
+      "group": "rho0",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walklegh_rho0_s3133/actor_step_0960000.pt",
+          "sha256": "685a4552bb46cff9c58505c08d7000a3eaab3421ed6e99df71245ec8b3b431ce",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walklegh_rho0_s3133/actor_step_0970000.pt",
+          "sha256": "d8d599d98e7b0af183623dd5235c7d604d1e16cced4499cd8ea12d2dd0f56ecf",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walklegh_rho0_s3133/actor_step_0980000.pt",
+          "sha256": "d3f9e3e6634d3e932058d614b95ab9b7cd524b43dd83507d15377532bc3eced3",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walklegh_rho0_s3133/actor_step_0990000.pt",
+          "sha256": "1aebad35290169726136ed659f1d527b24803166501153510b211c85bb64c519",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walklegh_rho0_s3133/actor_step_1000000.pt",
+          "sha256": "dda40c92e86676a2f8c0112515b3879e920c02d0e7a1c0a092806762c2a7c32c",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-morph-leg-hard|rho80|3133": {
+      "task": "walker2d-morph-leg-hard",
+      "group": "rho80",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walklegh_rho80_s3133/actor_step_0960000.pt",
+          "sha256": "f2864b511dba904f17cb4320091bcc8f7fded7ea8b9917c8cc214c0b00cd5d24",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walklegh_rho80_s3133/actor_step_0970000.pt",
+          "sha256": "0f37b0f6ffa34ef920e781a137951d5a0829976ce44c027c1ec50bd3947205f7",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walklegh_rho80_s3133/actor_step_0980000.pt",
+          "sha256": "a22577f6c25146c74138ba5c45b442b30aaec525c1c91c7489d20240b8e419fb",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walklegh_rho80_s3133/actor_step_0990000.pt",
+          "sha256": "598e82a729af1cdbb488bfb2169d9a994e8e04982d7e10e60aada85fcc15ead2",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walklegh_rho80_s3133/actor_step_1000000.pt",
+          "sha256": "bcc86bce328220af755925b7bb2ffac43d392bafe956165b5095a93f868765df",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-morph-leg-hard|rho20T|3133": {
+      "task": "walker2d-morph-leg-hard",
+      "group": "rho20T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walklegh_rho20T_s3133/actor_step_0960000.pt",
+          "sha256": "b2387daa09a1a5dd597d0975d8d71b1b0581cd1785e0fca5d270d4b39bd103dd",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walklegh_rho20T_s3133/actor_step_0970000.pt",
+          "sha256": "896d7384ea9f4c29244b427dc46d0fd1c6c654499d150a485498cb0959bfc2ef",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walklegh_rho20T_s3133/actor_step_0980000.pt",
+          "sha256": "621da2f6dda8083d560a95c8bd0e1fb5366785af9da7302ca5db4c7f21393141",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walklegh_rho20T_s3133/actor_step_0990000.pt",
+          "sha256": "38521b5238f44fb9e2ac59a2783540d8b80f1fbcf88df54dac96d88691e8b94f",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walklegh_rho20T_s3133/actor_step_1000000.pt",
+          "sha256": "9bba50a8014b04a2690178cb34f52a3f5a5cf3cdf3780f8899c450f2a6042cc6",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-morph-leg-hard|rho100T|3133": {
+      "task": "walker2d-morph-leg-hard",
+      "group": "rho100T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walklegh_rho100T_s3133/actor_step_0960000.pt",
+          "sha256": "a67ca2c6bb47ab8f3be838e58322ca88febd940901dfead5ca80bff7f7b1de8a",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walklegh_rho100T_s3133/actor_step_0970000.pt",
+          "sha256": "05a1c2a792464c169a68b4ec6cdf78e71243715444e0f09ae44b67651d5f42e5",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walklegh_rho100T_s3133/actor_step_0980000.pt",
+          "sha256": "c12f0d969b0c01971b3ca97b932f4901ebc3e254650e477aa2b7ff38ead71df9",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walklegh_rho100T_s3133/actor_step_0990000.pt",
+          "sha256": "8ad337d4647e90ff2c8608e8a187f06fd18045e70026b51484ca99ce91a60ddc",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walklegh_rho100T_s3133/actor_step_1000000.pt",
+          "sha256": "731b8d0c066ad5eb8976af22e15a35ef44e246a15b6235194bdc49003a01856b",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-morph-leg-hard|rho80T|3133": {
+      "task": "walker2d-morph-leg-hard",
+      "group": "rho80T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walklegh_rho80T_s3133/actor_step_0960000.pt",
+          "sha256": "bdfd65571df1c6ab6469e0d8d9a1a41289189d109398723224f4f1c58f5704d1",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walklegh_rho80T_s3133/actor_step_0970000.pt",
+          "sha256": "fe27b1910ece9c2d08d439c8cde1d59bc7c2e3fd293b24abf93a688065d16de1",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walklegh_rho80T_s3133/actor_step_0980000.pt",
+          "sha256": "ebcff6236850ea843da31cc0b1ba649f9dcafe1d92677481f4e158bccc21e841",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walklegh_rho80T_s3133/actor_step_0990000.pt",
+          "sha256": "1f3157c7e037958d28966157a9bc7a17f9cf9bf60025b912b95fb8c06a2700b9",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walklegh_rho80T_s3133/actor_step_1000000.pt",
+          "sha256": "bb38d85154a84319a6c8b8a434bf45c2240f4dd16deb2c8073768bb5a580b197",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-morph-leg-hard|rho80R|3133": {
+      "task": "walker2d-morph-leg-hard",
+      "group": "rho80R",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walklegh_rho80R_s3133/actor_step_0960000.pt",
+          "sha256": "e5a3577cbfb952e9a9482a38844183ec5d808a9b7fd1ac8589a02726b2c31b63",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walklegh_rho80R_s3133/actor_step_0970000.pt",
+          "sha256": "ab2a452fcc2b95c2753125f5b9d73a0b6c6f60f5f2bd9c039fbf4bbc884e1bb1",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walklegh_rho80R_s3133/actor_step_0980000.pt",
+          "sha256": "9e4f8dbb632afaa9d08b820075463ac5979f27d00dbda64bb46cc7fcc7feccbe",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walklegh_rho80R_s3133/actor_step_0990000.pt",
+          "sha256": "feda17f2c5a05be2f2d7ab719da620bde31d9846a90fe3894fb64d39d4c45c78",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walklegh_rho80R_s3133/actor_step_1000000.pt",
+          "sha256": "5cced2d3295272ed82440b3fd5245e20b088cc590b3ca93f86d746fa5ffc14c0",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    }
+  }
+}

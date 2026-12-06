@@ -1,0 +1,216 @@
+{
+  "job": "j014c_a_hopfootm",
+  "note": "paths relative to this job's code/ folder; no returns",
+  "entries": {
+    "hopper-kinematic-footjnt-medium|IQLCAL|3129": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "IQLCAL",
+      "seed": 3129,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3129/actor_step_0960000.pt",
+          "sha256": "1f88680203a18740c558d4f7b755c7a703221216a94c0ff185fd23efbb3b4173",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3129/actor_step_0970000.pt",
+          "sha256": "264239be6019ecfbb4148c94ac09bc1aad42f5591a23d3645419b9d93e719989",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3129/actor_step_0980000.pt",
+          "sha256": "278aeaa3ab50955154842d0c790ad127ceba44cbab95290d33a3052e46802dae",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3129/actor_step_0990000.pt",
+          "sha256": "4408d68cdd9dbace04956eb84501f3598dfbdf1c6951a32d40b37f3c4f8dda34",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3129/actor_step_1000000.pt",
+          "sha256": "40d1d149d3757e9f6d4fbb6f1b1336fd0bfea3678987e8d41271c19e1bc7c233",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|IQLCAL|3130": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "IQLCAL",
+      "seed": 3130,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3130/actor_step_0960000.pt",
+          "sha256": "41b7865e34ace6639d71071c05ef1c5e84ee7b8ef7338bb2b35acfedd7fef29f",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3130/actor_step_0970000.pt",
+          "sha256": "f084dd6b9f9caf07ad7ee193e2758a4d4826b52878d38b1177e84b71da8e4110",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3130/actor_step_0980000.pt",
+          "sha256": "715c07ef0f7b109590dec5da6fd40b3ebb35b6ffa0dfe4a4e42fee8077e1f175",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3130/actor_step_0990000.pt",
+          "sha256": "d4c7918e6413de25b9fb00898dc6b1ca87809dd7226611e39ff6ad63812697c0",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3130/actor_step_1000000.pt",
+          "sha256": "0a9db046143bff7e7e5c98380cca7512d3957188a8b003343077d82e3f3b3788",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|IQLCAL|3131": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "IQLCAL",
+      "seed": 3131,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3131/actor_step_0960000.pt",
+          "sha256": "5ea3f7c74eb1a215118f3ad69449d13bd8455f0c9548f533173da614af1fe6c9",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3131/actor_step_0970000.pt",
+          "sha256": "7e6ab9d7b4c11196c6365e483c4cd21dd11d1e9e4eea1773c4fcb882faaa849e",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3131/actor_step_0980000.pt",
+          "sha256": "477a5e134faa19790a4f6492e6227e7a8d2d35fa8c6cc6f2e08c5da4c01de9da",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3131/actor_step_0990000.pt",
+          "sha256": "2f6dd2de721f6b971666be0ca06d3a31ed09cffc51cbfe4c1131758d3fbd4dc8",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3131/actor_step_1000000.pt",
+          "sha256": "4d90cfe500c3f5ac69a960638e7b557d9af0607eb40f44a22d69f84ddaefdd9a",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|IQLCAL|3132": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "IQLCAL",
+      "seed": 3132,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3132/actor_step_0960000.pt",
+          "sha256": "66506d76e77462794de12d6b13212570c9ce553101a77e8efb250c89bf36eb5a",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3132/actor_step_0970000.pt",
+          "sha256": "77fcad4f748630cb40d64c238bf8c5d433c1bf0a052ca23d62f9a354f7e688e8",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3132/actor_step_0980000.pt",
+          "sha256": "9303649b3751a2aedd11f087a102ae574b6cd27b8fb4cf7f94439694de59bf4a",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3132/actor_step_0990000.pt",
+          "sha256": "3b79f3512cb40dcdace0d4c73ab52d62fc5579dc75cb089ec35ae053094e9a56",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3132/actor_step_1000000.pt",
+          "sha256": "0609752a872bc8522b7ea2e1734f54fab71c17b12302f3de7a4f673b81b15feb",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-kinematic-footjnt-medium|IQLCAL|3133": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "group": "IQLCAL",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3133/actor_step_0960000.pt",
+          "sha256": "0d0746ea9330a639ae81a243255fd9aa3f469966598cd266d8c1996b02505932",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3133/actor_step_0970000.pt",
+          "sha256": "a9b132dcc750ba1bb22c4bbb9c26a4cc55f38c2c7a5d87f43a8f57e06e4c79e6",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3133/actor_step_0980000.pt",
+          "sha256": "8d2573bd9bdae463ced4b96967c94334042c6a4c785e5d32db217fa61ce6155d",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3133/actor_step_0990000.pt",
+          "sha256": "7a24226336e57d24cce00ef34e38747a5a8f5b4275eece82d05ba915713427bd",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopfootm_IQLCAL_s3133/actor_step_1000000.pt",
+          "sha256": "99adcb62eaa3b769abc775eb5bdbbb6caa6df55d4cd4504302124199ba2cc536",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    }
+  }
+}

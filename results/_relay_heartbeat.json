@@ -1,10 +1,7 @@
 {
-  "time": "2026-12-07T00:11:41+08:00",
-  "time_epoch": 1796573501,
-  "running": [
-    "j014_s3133_walklegh",
-    "j014c_a_hopfootm"
-  ],
+  "time": "2026-12-07T07:11:19+08:00",
+  "time_epoch": 1796598679,
+  "running": [],
   "pending": [
     "j010b_survey_walker"
   ]
