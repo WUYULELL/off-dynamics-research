@@ -1,6 +1,6 @@
 {
   "job_id": "j014c_b_hoplegm",
-  "attempts": 0,
+  "attempts": 1,
   "history": [
     {
       "time": "2026-12-03T22:11:49+08:00",
@@ -16,9 +16,18 @@
       "time": "2026-12-05T22:11:59+08:00",
       "state": "queued",
       "note": "并发已满（4），排队中"
+    },
+    {
+      "time": "2026-12-06T15:32:35+08:00",
+      "state": "running",
+      "note": "第 1 次运行，GPU=1，上限 24 小时"
     }
   ],
-  "state": "queued",
-  "note": "并发已满（4），排队中",
-  "updated_at": "2026-12-05T22:11:59+08:00"
+  "state": "running",
+  "note": "第 1 次运行，GPU=1，上限 24 小时",
+  "updated_at": "2026-12-06T15:32:35+08:00",
+  "gpus": "1",
+  "started_at": "2026-12-06T15:32:35+08:00",
+  "max_hours": 24.0,
+  "remote_dir": "~/auto_jobs/j014c_b_hoplegm"
 }

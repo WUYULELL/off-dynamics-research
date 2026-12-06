@@ -1,0 +1,300 @@
+{
+  "job": "j014_s3133_hopmorph",
+  "note": "paths relative to this job's code/ folder; no returns",
+  "entries": {
+    "hopper-morph|BC|3133": {
+      "task": "hopper-morph",
+      "group": "BC",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 180000,
+          "path": "outputs/models/hopmorph_BC_s3133/policy_step_0180000.pt",
+          "sha256": "ef3e74114333da461f94739add17a0951cde3871737b229a979bea9343902d58",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 185000,
+          "path": "outputs/models/hopmorph_BC_s3133/policy_step_0185000.pt",
+          "sha256": "63ac95b098089fab3f6dfe35be0d7f8a9b20cc7c87c65017bfab168d207bef84",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 190000,
+          "path": "outputs/models/hopmorph_BC_s3133/policy_step_0190000.pt",
+          "sha256": "d2f7f63888f69e5e5b09952412366310725749f3d0c19e03c9297838e76a7103",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 195000,
+          "path": "outputs/models/hopmorph_BC_s3133/policy_step_0195000.pt",
+          "sha256": "28fd33fbef735ef6b2d1f34d438163c6fc08c0b1e3bf08766c13c9f8c2c89b28",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 200000,
+          "path": "outputs/models/hopmorph_BC_s3133/policy_step_0200000.pt",
+          "sha256": "e78464d1ddb0b717687d87a45903759eb8505ba0f2fbf523846cdc5e64936d89",
+          "bytes": 283735,
+          "kind": "bc_policy"
+        }
+      ]
+    },
+    "hopper-morph|rho0|3133": {
+      "task": "hopper-morph",
+      "group": "rho0",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopmorph_rho0_s3133/actor_step_0960000.pt",
+          "sha256": "b0d17aab1c97fd2c4adf2c0de3a8cf5572e6b08be3c60fe00c6fc62e4d49c4c2",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopmorph_rho0_s3133/actor_step_0970000.pt",
+          "sha256": "3fd05ab57807ed9324c20786082c9c2bd85d77b37f2f8ec3527987ef201f0f72",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopmorph_rho0_s3133/actor_step_0980000.pt",
+          "sha256": "67a08e9599521c17ed78cd7b48d08d0df72207909fb256b5e1fde9eeb0f2e982",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopmorph_rho0_s3133/actor_step_0990000.pt",
+          "sha256": "8b8790afb8d83d49f9eb0763d4c0243ffbd4c9e23cb6b04ab37b61dc8d43ab17",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopmorph_rho0_s3133/actor_step_1000000.pt",
+          "sha256": "f47b6e1aab2913c9109ad542b19e33f1fa771af2ac941836246474021f0103a1",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-morph|rho80|3133": {
+      "task": "hopper-morph",
+      "group": "rho80",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopmorph_rho80_s3133/actor_step_0960000.pt",
+          "sha256": "2a04baa42f161414ae6c2b39d86ed722d7c655b7b9f5587c19f6bb6b147867f2",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopmorph_rho80_s3133/actor_step_0970000.pt",
+          "sha256": "d600287a5e55c78d2ce118c7b8bdc538d1d6bd6e47f4d7c599a3daebb9864cd5",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopmorph_rho80_s3133/actor_step_0980000.pt",
+          "sha256": "eef10e5f86b88b9292c7aeeb159d238302074f4765edfe4a4dcc0ef47e61323d",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopmorph_rho80_s3133/actor_step_0990000.pt",
+          "sha256": "d6e713f22a45214a2455105a22f02d411b1e3da4cd7296c5f179701b5851be97",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopmorph_rho80_s3133/actor_step_1000000.pt",
+          "sha256": "c48dee8afdd37b11da0b7463306198cf8fc560bf0f1c3190b47378c286a97f21",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-morph|rho20T|3133": {
+      "task": "hopper-morph",
+      "group": "rho20T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopmorph_rho20T_s3133/actor_step_0960000.pt",
+          "sha256": "9a50c224766732a7f901a4f79553023e184257901a81b8ab62a0e079e6639f39",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopmorph_rho20T_s3133/actor_step_0970000.pt",
+          "sha256": "34e757a574ac4cef3dff41babe6ad65c7a3be6538c3f0e8bb7a03cc9915be4fe",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopmorph_rho20T_s3133/actor_step_0980000.pt",
+          "sha256": "80defb7fc74abd4037f1698ec4b2e992850678bc011339a212ce1659c4bf05f9",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopmorph_rho20T_s3133/actor_step_0990000.pt",
+          "sha256": "f9f1209d5de08ae9082e748a9c3c953405976859834a07f2bd48b2ba62cb8a20",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopmorph_rho20T_s3133/actor_step_1000000.pt",
+          "sha256": "6dc71329b30e9d27d423c784774f3f72d61d9e04a28d1d0f35f4c5fb5eaab732",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-morph|rho100T|3133": {
+      "task": "hopper-morph",
+      "group": "rho100T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopmorph_rho100T_s3133/actor_step_0960000.pt",
+          "sha256": "3e1c5d562bbdfacc9dc630baf6087bdd2910e0d7a8e3465ac5a2c0189408fda8",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopmorph_rho100T_s3133/actor_step_0970000.pt",
+          "sha256": "3da5c8bd6bf640b8270ea3e88b10b3349572f9165a83d04807f7c96e9042ec75",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopmorph_rho100T_s3133/actor_step_0980000.pt",
+          "sha256": "18adaafa67bd7bf69a0b29edf1e77f2992040449ad479dee1f801f52a50dbdd7",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopmorph_rho100T_s3133/actor_step_0990000.pt",
+          "sha256": "fe7719909285fbc2f7e192db98430ba99bf92fe1006e494c8e9339d83c2bbff1",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopmorph_rho100T_s3133/actor_step_1000000.pt",
+          "sha256": "f68b0121cb348f599071657a2adad64005aeb0f4b784021b840d548b3b93326c",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-morph|rho80T|3133": {
+      "task": "hopper-morph",
+      "group": "rho80T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopmorph_rho80T_s3133/actor_step_0960000.pt",
+          "sha256": "70f0f4086f2e8d764f1a82c73cf9cd104bd1ff40f36b2f75eb63d8027dd01f24",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopmorph_rho80T_s3133/actor_step_0970000.pt",
+          "sha256": "1ab856087a5ec9b73aa43361ffe8fa9e759b6f36e039a247f761fffdf628fa91",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopmorph_rho80T_s3133/actor_step_0980000.pt",
+          "sha256": "21b7c6e1c0f5dac4b4a17115601e8700da4d95179a5308cb924ac5fc058acd0a",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopmorph_rho80T_s3133/actor_step_0990000.pt",
+          "sha256": "6e9b1c0e152d474783961b9b7da4aa125706408c820c83ec1710d35fd15be191",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopmorph_rho80T_s3133/actor_step_1000000.pt",
+          "sha256": "c10b40ecdd0e889cf4e8a173fe4351e9692aa71851eb81381c29bc5a5b6d2300",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "hopper-morph|rho80R|3133": {
+      "task": "hopper-morph",
+      "group": "rho80R",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/hopmorph_rho80R_s3133/actor_step_0960000.pt",
+          "sha256": "074f87621260340afd82c4ea9db2cba60628434c392b2f9782e055b6bee05e54",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/hopmorph_rho80R_s3133/actor_step_0970000.pt",
+          "sha256": "677ffd8c8d8e84f706e9a2f18f04c4d601c40c6c16333a15b7bd88b9f2e0f12d",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/hopmorph_rho80R_s3133/actor_step_0980000.pt",
+          "sha256": "4571b6ebbe45198eec7193082acff7e87047caf5282b4cf4df6918c8d7a6309c",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/hopmorph_rho80R_s3133/actor_step_0990000.pt",
+          "sha256": "cb270cdce282c2070bda975faf407900124273f8bd6d2cce7da178677f2b630a",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/hopmorph_rho80R_s3133/actor_step_1000000.pt",
+          "sha256": "69412c879018a605c2da31d5a028cc8a7db7acc042f85fcfe0a9aa8e1b561701",
+          "bytes": 283735,
+          "kind": "otdf_actor"
+        }
+      ]
+    }
+  }
+}

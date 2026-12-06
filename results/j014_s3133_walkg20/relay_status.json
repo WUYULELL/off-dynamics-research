@@ -26,13 +26,20 @@
       "time": "2026-12-05T22:11:38+08:00",
       "state": "running",
       "note": "第 1 次运行，GPU=3，上限 24 小时"
+    },
+    {
+      "time": "2026-12-06T15:31:40+08:00",
+      "state": "completed",
+      "note": "取回 9 个文件，0.0 MB，跳过 2 个（大小上限、路径或脱敏检查）"
     }
   ],
-  "state": "running",
-  "note": "第 1 次运行，GPU=3，上限 24 小时",
-  "updated_at": "2026-12-05T22:11:38+08:00",
+  "state": "completed",
+  "note": "取回 9 个文件，0.0 MB，跳过 2 个（大小上限、路径或脱敏检查）",
+  "updated_at": "2026-12-06T15:31:40+08:00",
   "gpus": "3",
   "started_at": "2026-12-05T22:11:38+08:00",
   "max_hours": 24.0,
-  "remote_dir": "~/auto_jobs/j014_s3133_walkg20"
+  "remote_dir": "~/auto_jobs/j014_s3133_walkg20",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T15:31:40+08:00"
 }

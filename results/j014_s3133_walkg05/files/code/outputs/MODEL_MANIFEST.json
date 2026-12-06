@@ -1,0 +1,300 @@
+{
+  "job": "j014_s3133_walkg05",
+  "note": "paths relative to this job's code/ folder; no returns",
+  "entries": {
+    "walker2d-gravity-0.5|BC|3133": {
+      "task": "walker2d-gravity-0.5",
+      "group": "BC",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 180000,
+          "path": "outputs/models/walkg05_BC_s3133/policy_step_0180000.pt",
+          "sha256": "b227d5df2281f7efbe5ea114a974d88328a298dc0a2e21fc7df749d88cfbc4bf",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 185000,
+          "path": "outputs/models/walkg05_BC_s3133/policy_step_0185000.pt",
+          "sha256": "ed4e005e29de671e6163264184c5ff17a59c1c382f52c45e3a8b9b7e6f884cca",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 190000,
+          "path": "outputs/models/walkg05_BC_s3133/policy_step_0190000.pt",
+          "sha256": "75d7355d7df76850ff4cbe760cbfeb724723dfb8b02a8b9b501fc49d7c02c5e7",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 195000,
+          "path": "outputs/models/walkg05_BC_s3133/policy_step_0195000.pt",
+          "sha256": "0f261d5718950f0bce80d1a0d72664292ee2a1699e9574438f0c16b90b6b5934",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        },
+        {
+          "step": 200000,
+          "path": "outputs/models/walkg05_BC_s3133/policy_step_0200000.pt",
+          "sha256": "592a65f38a4599ba40579c3a680d9c269afe4f274ce1a30ffe1947fb0edafa74",
+          "bytes": 296023,
+          "kind": "bc_policy"
+        }
+      ]
+    },
+    "walker2d-gravity-0.5|rho0|3133": {
+      "task": "walker2d-gravity-0.5",
+      "group": "rho0",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walkg05_rho0_s3133/actor_step_0960000.pt",
+          "sha256": "3010f5a5d1da52e91393d13aeab2cbfc453087b0be0da68f8ce5a96dccd3b924",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walkg05_rho0_s3133/actor_step_0970000.pt",
+          "sha256": "747de2244bf98af9e38c9ba45e5f69aae70576059871b01b4367970d02f90227",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walkg05_rho0_s3133/actor_step_0980000.pt",
+          "sha256": "b6d5a1f2f69225bc06ca94b89720d31127eaac8e4d273a454cb3444e38a61afc",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walkg05_rho0_s3133/actor_step_0990000.pt",
+          "sha256": "1c3a207981532866f282daff687b3c83aacc621a28afa2ae4b9d5ac6402d68fa",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walkg05_rho0_s3133/actor_step_1000000.pt",
+          "sha256": "edfa9336f37b7130bc5df054d492c05969f354903a8517f6fd078222e7a6b98d",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-gravity-0.5|rho80|3133": {
+      "task": "walker2d-gravity-0.5",
+      "group": "rho80",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walkg05_rho80_s3133/actor_step_0960000.pt",
+          "sha256": "5cd01774849078c9d6f7c7914a63f766257f14990fe75eb59329ee99944533be",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walkg05_rho80_s3133/actor_step_0970000.pt",
+          "sha256": "55f38279c014311e69aae6182cfb8f31462d84e949d7f03c8cb44c98b23d0064",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walkg05_rho80_s3133/actor_step_0980000.pt",
+          "sha256": "e138523661a9566039a48084ba42bc9fee534c4526cb85eb7dc7b3f940bcf294",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walkg05_rho80_s3133/actor_step_0990000.pt",
+          "sha256": "ecb78a31f95ebd428cb6032f108c458429f86374bb079943e2a106c6d0071555",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walkg05_rho80_s3133/actor_step_1000000.pt",
+          "sha256": "7fc1bf78344255d8e9bb5ab070465e4637142e857b35bc0e860848334f8a0641",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-gravity-0.5|rho20T|3133": {
+      "task": "walker2d-gravity-0.5",
+      "group": "rho20T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walkg05_rho20T_s3133/actor_step_0960000.pt",
+          "sha256": "a7669e4b7de131ff9f67d9c3fbcfe29ee1739c0db8ffadb70358c99d2a6ccd08",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walkg05_rho20T_s3133/actor_step_0970000.pt",
+          "sha256": "0c4e48064d0946a757554cd7048949fc5f5dc68a2240d87964d2a865fb485686",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walkg05_rho20T_s3133/actor_step_0980000.pt",
+          "sha256": "f6981fc7aa591066ff4a5cb5973e394a6ee42d4a36c3065f1eeb84ee93755ef7",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walkg05_rho20T_s3133/actor_step_0990000.pt",
+          "sha256": "b6d122d93ff5e25cdfd78a9ca5d66430c9b4ddfb02a348a890f3ec14bd4c846c",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walkg05_rho20T_s3133/actor_step_1000000.pt",
+          "sha256": "ac9b90222fd6ce6e154ca3da8a5ce59af6824fe2d628c9f32a3a5660bd13ad19",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-gravity-0.5|rho100T|3133": {
+      "task": "walker2d-gravity-0.5",
+      "group": "rho100T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walkg05_rho100T_s3133/actor_step_0960000.pt",
+          "sha256": "bee8ae9b2ff0d03dad8f3a7594d80cf5d6fc402cbb6c6591300cb3d7c3666bf3",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walkg05_rho100T_s3133/actor_step_0970000.pt",
+          "sha256": "d85be765dda5a0061d9e4fddf0b1f3d1cd2480aca9264361c88541ffb94787b6",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walkg05_rho100T_s3133/actor_step_0980000.pt",
+          "sha256": "afd1f5889ed5226065d3c01be55c4232bca15bc388d9556a7977eb201228faa0",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walkg05_rho100T_s3133/actor_step_0990000.pt",
+          "sha256": "cba163ac98e6046302d8de4581927bf3ec1966c84b44c187f8eda4dc670be6d4",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walkg05_rho100T_s3133/actor_step_1000000.pt",
+          "sha256": "171a31acec54fec4fa8f7e82c25e764802b4ffbbfc7de5c34c5a0d21109e72da",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-gravity-0.5|rho80T|3133": {
+      "task": "walker2d-gravity-0.5",
+      "group": "rho80T",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walkg05_rho80T_s3133/actor_step_0960000.pt",
+          "sha256": "1d2426e788d89326ff9e834e7beb8c879c1e186a0cb2debf63c40a4af7816517",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walkg05_rho80T_s3133/actor_step_0970000.pt",
+          "sha256": "c2b51e047e88201337d260602177d0edaf7c497c86520c8c709e36d941fdab37",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walkg05_rho80T_s3133/actor_step_0980000.pt",
+          "sha256": "1c06e371f4e142629966c115c8ba160967aad12148d0097969bbc07c44c53f14",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walkg05_rho80T_s3133/actor_step_0990000.pt",
+          "sha256": "27287a3e58223c06e047ecf4e7f59284a51a302424374a7dd790e5b980c16089",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walkg05_rho80T_s3133/actor_step_1000000.pt",
+          "sha256": "a9cbd2cb417ed6937fdbab021af8e47d2b9d86021c70b80d2be4782e1a815b57",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    },
+    "walker2d-gravity-0.5|rho80R|3133": {
+      "task": "walker2d-gravity-0.5",
+      "group": "rho80R",
+      "seed": 3133,
+      "models": [
+        {
+          "step": 960000,
+          "path": "outputs/models/walkg05_rho80R_s3133/actor_step_0960000.pt",
+          "sha256": "8af1d4ead08da2081070e010223fa3077864fbbe423d8d44f2869ca04f3bebac",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 970000,
+          "path": "outputs/models/walkg05_rho80R_s3133/actor_step_0970000.pt",
+          "sha256": "1d8ed9fc651addac27c88ffa6cabc3fbab245b043a6dc88678d2cc8beed9c5aa",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 980000,
+          "path": "outputs/models/walkg05_rho80R_s3133/actor_step_0980000.pt",
+          "sha256": "6b652f361b2f0d5283efe3600fdbd5484cf3a41cab1092d8c62e7b33c0c2c137",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 990000,
+          "path": "outputs/models/walkg05_rho80R_s3133/actor_step_0990000.pt",
+          "sha256": "a9f11943822efb501a98671b1c7a5326b0f8b7c0acf8f4a9c634c284e6f3e526",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        },
+        {
+          "step": 1000000,
+          "path": "outputs/models/walkg05_rho80R_s3133/actor_step_1000000.pt",
+          "sha256": "7f0fc0aa4c8c34a667af03018f2a569a82af9d8f9be7f3eb5b371c2d349ac2d9",
+          "bytes": 296023,
+          "kind": "otdf_actor"
+        }
+      ]
+    }
+  }
+}
