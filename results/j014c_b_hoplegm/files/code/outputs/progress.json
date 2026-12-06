@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-06T14:37:35Z",
+  "phase": "main",
+  "pending": 0,
+  "running": 1,
+  "done": 4,
+  "failed": 0,
+  "memory_used": 0.6468196630099075,
+  "progress": {
+    "IQLCAL_hoplegm_s3133": "996000/1000000"
+  }
+}

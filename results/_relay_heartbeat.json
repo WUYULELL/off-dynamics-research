@@ -1,13 +1,11 @@
 {
-  "time": "2026-12-06T15:32:35+08:00",
-  "time_epoch": 1796542355,
+  "time": "2026-12-07T00:11:41+08:00",
+  "time_epoch": 1796573501,
   "running": [
-    "j014_s3133_hoplegm_retry_a",
     "j014_s3133_walklegh",
-    "j014c_b_hoplegm"
+    "j014c_a_hopfootm"
   ],
   "pending": [
-    "j010b_survey_walker",
-    "j014c_a_hopfootm"
+    "j010b_survey_walker"
   ]
 }

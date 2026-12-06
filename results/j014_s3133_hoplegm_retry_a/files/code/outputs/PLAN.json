@@ -1,0 +1,16 @@
+[
+  {
+    "id": "rho80T_hoplegm_s3133",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho80T",
+    "seed": 3133,
+    "steps": 1000000
+  },
+  {
+    "id": "rho80R_hoplegm_s3133",
+    "task": "hopper-kinematic-legjnt-medium",
+    "group": "rho80R",
+    "seed": 3133,
+    "steps": 1000000
+  }
+]

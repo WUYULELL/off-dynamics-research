@@ -1,0 +1,82 @@
+[
+  {
+    "time": "2026-12-06T07:32:56Z",
+    "event": "start",
+    "job": "IQLCAL_hoplegm_s3129",
+    "gpu": "1",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-06T07:33:16Z",
+    "event": "start",
+    "job": "IQLCAL_hoplegm_s3130",
+    "gpu": "1",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-06T07:33:36Z",
+    "event": "start",
+    "job": "IQLCAL_hoplegm_s3131",
+    "gpu": "1",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-06T07:33:57Z",
+    "event": "start",
+    "job": "IQLCAL_hoplegm_s3132",
+    "gpu": "1",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-06T07:34:17Z",
+    "event": "start",
+    "job": "IQLCAL_hoplegm_s3133",
+    "gpu": "1",
+    "attempt": 0
+  },
+  {
+    "time": "2026-12-06T14:36:05Z",
+    "event": "exit",
+    "job": "IQLCAL_hoplegm_s3131",
+    "gpu": "1",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-06T14:36:25Z",
+    "event": "exit",
+    "job": "IQLCAL_hoplegm_s3130",
+    "gpu": "1",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-06T14:37:35Z",
+    "event": "exit",
+    "job": "IQLCAL_hoplegm_s3129",
+    "gpu": "1",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-06T14:37:35Z",
+    "event": "exit",
+    "job": "IQLCAL_hoplegm_s3132",
+    "gpu": "1",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  },
+  {
+    "time": "2026-12-06T14:38:15Z",
+    "event": "exit",
+    "job": "IQLCAL_hoplegm_s3133",
+    "gpu": "1",
+    "attempt": 0,
+    "returncode": 0,
+    "completed": true
+  }
+]
