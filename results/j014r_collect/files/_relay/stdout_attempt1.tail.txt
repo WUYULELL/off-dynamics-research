@@ -1,0 +1,3 @@
+[auto_runner] start 2026-12-07T21:54:57+08:00 host=<HOSTNAME> attempt=1 CUDA_VISIBLE_DEVICES= maxsec=7200
+[auto_runner] python=~/conda-envs/offdynamics38/bin/python
+[auto_runner] end 2026-12-07T21:55:49+08:00 rc=0

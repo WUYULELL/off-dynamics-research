@@ -1,0 +1,158 @@
+{
+  "job": "j014r_collect",
+  "tasks": {
+    "hopper-kinematic-legjnt-medium": {
+      "BC": {
+        "per_seed": {
+          "3131": 38.05807167584969,
+          "3133": 46.13361655473343
+        },
+        "mean": 42.095844115291555,
+        "sd": 5.710272545634989,
+        "se": 4.03777243944187,
+        "final": {
+          "3131": 37.07015631990664,
+          "3133": 43.17788501668264
+        },
+        "length_mean": 392.82,
+        "fraction_under_200": 0.0
+      },
+      "rho0": {
+        "per_seed": {
+          "3131": 46.255853237200554,
+          "3133": 44.08663778200078
+        },
+        "mean": 45.171245509600666,
+        "sd": 1.533866958226425,
+        "se": 1.084607727599888,
+        "final": {
+          "3131": 52.41922194983569,
+          "3133": 45.71450355863862
+        },
+        "length_mean": 424.95000000000005,
+        "fraction_under_200": 0.0
+      },
+      "rho20T": {
+        "per_seed": {
+          "3131": 47.84070074572993,
+          "3133": 47.64259503618987
+        },
+        "mean": 47.7416478909599,
+        "sd": 0.14008189060755305,
+        "se": 0.0990528547700329,
+        "final": {
+          "3131": 50.594898911936994,
+          "3133": 48.90598327663527
+        },
+        "length_mean": 447.82,
+        "fraction_under_200": 0.0
+      },
+      "rho80": {
+        "per_seed": {
+          "3131": 46.093035809046945,
+          "3133": 47.67113672943281
+        },
+        "mean": 46.88208626923988,
+        "sd": 1.1158858622015768,
+        "se": 0.7890504601929322,
+        "final": {
+          "3131": 43.315113159747774,
+          "3133": 47.83751485860231
+        },
+        "length_mean": 440.85,
+        "fraction_under_200": 0.0
+      },
+      "rho100T": {
+        "per_seed": {
+          "3133": 37.59408175157212
+        },
+        "mean": 37.59408175157212,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3133": 36.61943633894764
+        },
+        "length_mean": 352.6,
+        "fraction_under_200": 0.0
+      }
+    },
+    "walker2d-gravity-0.5": {
+      "rho20T": {
+        "per_seed": {
+          "3131": 35.1485637480683
+        },
+        "mean": 35.1485637480683,
+        "sd": 0.0,
+        "se": 0.0,
+        "final": {
+          "3131": 31.012486312708262
+        },
+        "length_mean": 606.1,
+        "fraction_under_200": 0.0
+      }
+    }
+  },
+  "seeds": [
+    3131,
+    3133
+  ],
+  "groups": [
+    "BC",
+    "rho0",
+    "rho100T",
+    "rho20T",
+    "rho80"
+  ],
+  "sources": {
+    "hopper-kinematic-legjnt-medium|BC|3131": {
+      "source_job": "j014_s3131_hoplegm",
+      "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/BC_hoplegm_s3131"
+    },
+    "hopper-kinematic-legjnt-medium|rho0|3131": {
+      "source_job": "j014_s3131_hoplegm",
+      "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/rho0_hoplegm_s3131"
+    },
+    "hopper-kinematic-legjnt-medium|rho20T|3131": {
+      "source_job": "j014_s3131_hoplegm",
+      "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/rho20T_hoplegm_s3131"
+    },
+    "hopper-kinematic-legjnt-medium|rho80|3131": {
+      "source_job": "j014_s3131_hoplegm",
+      "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/rho80_hoplegm_s3131"
+    },
+    "walker2d-gravity-0.5|rho20T|3131": {
+      "source_job": "j014_s3131_walkg05",
+      "source_dir": "j014_s3131_walkg05/code/runs_20261201_201357/main/rho20T_walkg05_s3131"
+    },
+    "hopper-kinematic-legjnt-medium|BC|3133": {
+      "source_job": "j014_s3133_hoplegm",
+      "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/BC_hoplegm_s3133"
+    },
+    "hopper-kinematic-legjnt-medium|rho0|3133": {
+      "source_job": "j014_s3133_hoplegm",
+      "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho0_hoplegm_s3133"
+    },
+    "hopper-kinematic-legjnt-medium|rho100T|3133": {
+      "source_job": "j014_s3133_hoplegm",
+      "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho100T_hoplegm_s3133"
+    },
+    "hopper-kinematic-legjnt-medium|rho20T|3133": {
+      "source_job": "j014_s3133_hoplegm",
+      "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho20T_hoplegm_s3133"
+    },
+    "hopper-kinematic-legjnt-medium|rho80|3133": {
+      "source_job": "j014_s3133_hoplegm",
+      "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho80_hoplegm_s3133"
+    }
+  },
+  "metric": "Last5 = mean of the last five normalized evaluation means (10 episodes each)",
+  "preflight": [
+    ""
+  ],
+  "checks": {
+    "plan": true,
+    "evaluation_series": true,
+    "checkpoint_hashes": true
+  },
+  "elapsed_hours": 0.0072965794605746245
+}
