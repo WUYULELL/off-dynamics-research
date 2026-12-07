@@ -14,7 +14,7 @@
     "assets/walker2d_kinematic_thighjnt_hard.xml": "cabadec6f494e02ae4d9ff3bc37d4f81401f8cb87a8d54a8fdca177f91724458",
     "assets/walker2d_morph_leg_hard.xml": "ef5c6f10e3d5602be00250b8897e12fea21d6d4a640f3ff671856e5f7fcbd491",
     "bc_worker.py": "75dada987523a6d766af6b9e1aa371afef6acb5dfb919a0c7ee06387db993941",
-    "config.json": "2789866293473ea23517feb151f5b462a01f05a81a8866ea23b2c7c6abbc17cd",
+    "config.json": "3187fbc76c4198f5bd90f096f119ec740816fa40f8f59f90f686be7b3860dd6a",
     "controller.py": "31f1a2a84ae4b835501c101baab32db2efc57d388f37c05844d32ced883ba45a",
     "ctl_dyn.py": "7b996e6c298b8f8bb9ae7965ea4ce18a0f9f75820657c865f0d5433aad1c5a16",
     "ctl_preflight.py": "df4e942da2e9b6b0cdec76e63119f83d8619c9395f3e24cf1b2e62383672bfa3",

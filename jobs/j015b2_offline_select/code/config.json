@@ -1,6 +1,6 @@
 {
-  "job": "j016b_sim_check",
-  "kind": "simcheck",
+  "job": "j015b2_offline_select",
+  "kind": "select",
   "tasks": [
     "hopper-kinematic-footjnt-medium",
     "walker2d-gravity-2.0",
@@ -24,12 +24,25 @@
     "rho100T",
     "BC"
   ],
+  "default": "rho80",
+  "kappas": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    3
+  ],
   "fixed_horizons": [
     50,
     100,
     200,
     1000
   ],
+  "starts": {
+    "trajectory": 50,
+    "uniform": 50
+  },
   "j014_layout": {
     "hopfootm": {
       "3129": {
@@ -210,13 +223,13 @@
         "rho80R": "j014_s3132_hoplegm"
       },
       "3133": {
-        "rho0": "j014_s3133_hoplegm",
-        "rho20T": "j014_s3133_hoplegm",
-        "rho80": "j014_s3133_hoplegm",
-        "rho100T": "j014_s3133_hoplegm",
-        "BC": "j014_s3133_hoplegm",
-        "rho80T": "j014_s3133_hoplegm",
-        "rho80R": "j014_s3133_hoplegm"
+        "rho0": "j014r_collect",
+        "rho20T": "j014r_collect",
+        "rho80": "j014r_collect",
+        "rho100T": "j014r_collect",
+        "BC": "j014r_collect",
+        "rho80T": "j014_s3133_hoplegm_retry_a",
+        "rho80R": "j014_s3133_hoplegm_retry_a"
       }
     },
     "walkthih": {
@@ -366,15 +379,11 @@
     "j015a2_dyn_models",
     "j015a3_dyn_models"
   ],
-  "select_candidates": [
-    "j015b2_offline_select"
-  ],
   "preflight_candidates": [
     "j013_adapt_preflight",
     "j013b_adapt_preflight",
     "j013c_adapt_preflight"
   ],
-  "wait_hours": 10,
   "max_per_gpu": 6,
   "mem_limit": 0.75,
   "external_retry_max": 3,
