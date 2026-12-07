@@ -1,7 +1,9 @@
 {
-  "time": "2026-12-07T21:11:08+08:00",
-  "time_epoch": 1796649068,
-  "running": [],
+  "time": "2026-12-07T21:54:57+08:00",
+  "time_epoch": 1796651697,
+  "running": [
+    "j014r_collect"
+  ],
   "pending": [
     "j010b_survey_walker"
   ]
