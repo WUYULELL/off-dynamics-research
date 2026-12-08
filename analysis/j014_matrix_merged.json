@@ -1,0 +1,2760 @@
+{
+  "matrix": {
+    "hopper-kinematic-footjnt-medium": {
+      "rho0": {
+        "3129": {
+          "last5": 77.57925130978943,
+          "summary_job": "j014_s3129_hopfootm",
+          "source_job": "j014_s3129_hopfootm"
+        },
+        "3130": {
+          "last5": 72.96568496604648,
+          "summary_job": "j014_s3130_hopfootm",
+          "source_job": "j014_s3130_hopfootm"
+        },
+        "3131": {
+          "last5": 76.8967066230293,
+          "summary_job": "j014_s3131_hopfootm",
+          "source_job": "j014_s3131_hopfootm"
+        },
+        "3132": {
+          "last5": 73.79083397051109,
+          "summary_job": "j014_s3132_hopfootm",
+          "source_job": "j014_s3132_hopfootm"
+        },
+        "3133": {
+          "last5": 76.03196682903976,
+          "summary_job": "j014_s3133_hopfootm",
+          "source_job": "j014_s3133_hopfootm"
+        }
+      },
+      "rho80": {
+        "3129": {
+          "last5": 39.18084004129894,
+          "summary_job": "j014_s3129_hopfootm",
+          "source_job": "j014_s3129_hopfootm"
+        },
+        "3130": {
+          "last5": 68.46670379488395,
+          "summary_job": "j014_s3130_hopfootm",
+          "source_job": "j014_s3130_hopfootm"
+        },
+        "3131": {
+          "last5": 23.92132059346874,
+          "summary_job": "j014_s3131_hopfootm",
+          "source_job": "j014_s3131_hopfootm"
+        },
+        "3132": {
+          "last5": 53.18548177276183,
+          "summary_job": "j014_s3132_hopfootm",
+          "source_job": "j014_s3132_hopfootm"
+        },
+        "3133": {
+          "last5": 47.49732144028173,
+          "summary_job": "j014_s3133_hopfootm",
+          "source_job": "j014_s3133_hopfootm"
+        }
+      },
+      "rho20T": {
+        "3129": {
+          "last5": 76.36109195170312,
+          "summary_job": "j014_s3129_hopfootm",
+          "source_job": "j014_s3129_hopfootm"
+        },
+        "3130": {
+          "last5": 75.5678774695552,
+          "summary_job": "j014_s3130_hopfootm",
+          "source_job": "j014_s3130_hopfootm"
+        },
+        "3131": {
+          "last5": 79.98685589250374,
+          "summary_job": "j014_s3131_hopfootm",
+          "source_job": "j014_s3131_hopfootm"
+        },
+        "3132": {
+          "last5": 77.39847311195994,
+          "summary_job": "j014_s3132_hopfootm",
+          "source_job": "j014_s3132_hopfootm"
+        },
+        "3133": {
+          "last5": 72.43913572608946,
+          "summary_job": "j014_s3133_hopfootm",
+          "source_job": "j014_s3133_hopfootm"
+        }
+      },
+      "rho100T": {
+        "3129": {
+          "last5": 65.41199627896764,
+          "summary_job": "j014_s3129_hopfootm",
+          "source_job": "j014_s3129_hopfootm"
+        },
+        "3130": {
+          "last5": 73.23241726579549,
+          "summary_job": "j014_s3130_hopfootm",
+          "source_job": "j014_s3130_hopfootm"
+        },
+        "3131": {
+          "last5": 76.53403622687914,
+          "summary_job": "j014_s3131_hopfootm",
+          "source_job": "j014_s3131_hopfootm"
+        },
+        "3132": {
+          "last5": 69.48557881132027,
+          "summary_job": "j014_s3132_hopfootm",
+          "source_job": "j014_s3132_hopfootm"
+        },
+        "3133": {
+          "last5": 72.36084781377383,
+          "summary_job": "j014_s3133_hopfootm",
+          "source_job": "j014_s3133_hopfootm"
+        }
+      },
+      "rho80T": {
+        "3129": {
+          "last5": 75.86039173899081,
+          "summary_job": "j014_s3129_hopfootm",
+          "source_job": "j014_s3129_hopfootm"
+        },
+        "3130": {
+          "last5": 76.27011577922808,
+          "summary_job": "j014_s3130_hopfootm",
+          "source_job": "j014_s3130_hopfootm"
+        },
+        "3131": {
+          "last5": 60.35233873440178,
+          "summary_job": "j014_s3131_hopfootm",
+          "source_job": "j014_s3131_hopfootm"
+        },
+        "3132": {
+          "last5": 68.01098208051886,
+          "summary_job": "j014_s3132_hopfootm",
+          "source_job": "j014_s3132_hopfootm"
+        },
+        "3133": {
+          "last5": 79.64724472564576,
+          "summary_job": "j014_s3133_hopfootm",
+          "source_job": "j014_s3133_hopfootm"
+        }
+      },
+      "rho80R": {
+        "3129": {
+          "last5": 73.57601586367139,
+          "summary_job": "j014_s3129_hopfootm",
+          "source_job": "j014_s3129_hopfootm"
+        },
+        "3130": {
+          "last5": 73.8851075948936,
+          "summary_job": "j014_s3130_hopfootm",
+          "source_job": "j014_s3130_hopfootm"
+        },
+        "3131": {
+          "last5": 72.130569702767,
+          "summary_job": "j014_s3131_hopfootm",
+          "source_job": "j014_s3131_hopfootm"
+        },
+        "3132": {
+          "last5": 77.57476365884777,
+          "summary_job": "j014_s3132_hopfootm",
+          "source_job": "j014_s3132_hopfootm"
+        },
+        "3133": {
+          "last5": 75.99656307776407,
+          "summary_job": "j014_s3133_hopfootm",
+          "source_job": "j014_s3133_hopfootm"
+        }
+      },
+      "BC": {
+        "3129": {
+          "last5": 76.25259377756689,
+          "summary_job": "j014_s3129_hopfootm",
+          "source_job": "j014_s3129_hopfootm"
+        },
+        "3130": {
+          "last5": 75.59476430136151,
+          "summary_job": "j014_s3130_hopfootm",
+          "source_job": "j014_s3130_hopfootm"
+        },
+        "3131": {
+          "last5": 78.11055677874175,
+          "summary_job": "j014_s3131_hopfootm",
+          "source_job": "j014_s3131_hopfootm"
+        },
+        "3132": {
+          "last5": 76.59710590874272,
+          "summary_job": "j014_s3132_hopfootm",
+          "source_job": "j014_s3132_hopfootm"
+        },
+        "3133": {
+          "last5": 75.56378623468098,
+          "summary_job": "j014_s3133_hopfootm",
+          "source_job": "j014_s3133_hopfootm"
+        }
+      }
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "rho0": {
+        "3129": {
+          "last5": 38.90975470005133,
+          "summary_job": "j014_s3129_hoplegm",
+          "source_job": "j014_s3129_hoplegm"
+        },
+        "3130": {
+          "last5": 50.55687094555762,
+          "summary_job": "j014_s3130_hoplegm",
+          "source_job": "j014_s3130_hoplegm"
+        },
+        "3132": {
+          "last5": 38.21246930526632,
+          "summary_job": "j014_s3132_hoplegm",
+          "source_job": "j014_s3132_hoplegm"
+        },
+        "3131": {
+          "last5": 46.255853237200554,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3131_hoplegm",
+          "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/rho0_hoplegm_s3131"
+        },
+        "3133": {
+          "last5": 44.08663778200078,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3133_hoplegm",
+          "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho0_hoplegm_s3133"
+        }
+      },
+      "rho80": {
+        "3129": {
+          "last5": 41.988393189642785,
+          "summary_job": "j014_s3129_hoplegm",
+          "source_job": "j014_s3129_hoplegm"
+        },
+        "3130": {
+          "last5": 42.48300036452234,
+          "summary_job": "j014_s3130_hoplegm",
+          "source_job": "j014_s3130_hoplegm"
+        },
+        "3132": {
+          "last5": 39.48383043892045,
+          "summary_job": "j014_s3132_hoplegm",
+          "source_job": "j014_s3132_hoplegm"
+        },
+        "3131": {
+          "last5": 46.093035809046945,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3131_hoplegm",
+          "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/rho80_hoplegm_s3131"
+        },
+        "3133": {
+          "last5": 47.67113672943281,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3133_hoplegm",
+          "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho80_hoplegm_s3133"
+        }
+      },
+      "rho20T": {
+        "3129": {
+          "last5": 38.240817085578584,
+          "summary_job": "j014_s3129_hoplegm",
+          "source_job": "j014_s3129_hoplegm"
+        },
+        "3130": {
+          "last5": 42.683069893231824,
+          "summary_job": "j014_s3130_hoplegm",
+          "source_job": "j014_s3130_hoplegm"
+        },
+        "3132": {
+          "last5": 37.829459311972805,
+          "summary_job": "j014_s3132_hoplegm",
+          "source_job": "j014_s3132_hoplegm"
+        },
+        "3131": {
+          "last5": 47.84070074572993,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3131_hoplegm",
+          "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/rho20T_hoplegm_s3131"
+        },
+        "3133": {
+          "last5": 47.64259503618987,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3133_hoplegm",
+          "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho20T_hoplegm_s3133"
+        }
+      },
+      "rho100T": {
+        "3129": {
+          "last5": 39.62175842857748,
+          "summary_job": "j014_s3129_hoplegm",
+          "source_job": "j014_s3129_hoplegm"
+        },
+        "3130": {
+          "last5": 39.374811522229905,
+          "summary_job": "j014_s3130_hoplegm",
+          "source_job": "j014_s3130_hoplegm"
+        },
+        "3131": {
+          "last5": 37.96176358363213,
+          "summary_job": "j014_s3131_hoplegm_retry_b",
+          "source_job": "j014_s3131_hoplegm_retry_b"
+        },
+        "3132": {
+          "last5": 43.87504805999087,
+          "summary_job": "j014_s3132_hoplegm",
+          "source_job": "j014_s3132_hoplegm"
+        },
+        "3133": {
+          "last5": 37.59408175157212,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3133_hoplegm",
+          "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/rho100T_hoplegm_s3133"
+        }
+      },
+      "rho80T": {
+        "3129": {
+          "last5": 41.30431181614739,
+          "summary_job": "j014_s3129_hoplegm",
+          "source_job": "j014_s3129_hoplegm"
+        },
+        "3130": {
+          "last5": 37.926939755959765,
+          "summary_job": "j014_s3130_hoplegm",
+          "source_job": "j014_s3130_hoplegm"
+        },
+        "3131": {
+          "last5": 48.73320414888517,
+          "summary_job": "j014_s3131_hoplegm_retry_a",
+          "source_job": "j014_s3131_hoplegm_retry_a"
+        },
+        "3132": {
+          "last5": 42.123857955700274,
+          "summary_job": "j014_s3132_hoplegm",
+          "source_job": "j014_s3132_hoplegm"
+        },
+        "3133": {
+          "last5": 43.27651930673476,
+          "summary_job": "j014_s3133_hoplegm_retry_a",
+          "source_job": "j014_s3133_hoplegm_retry_a"
+        }
+      },
+      "rho80R": {
+        "3129": {
+          "last5": 37.36942060930555,
+          "summary_job": "j014_s3129_hoplegm",
+          "source_job": "j014_s3129_hoplegm"
+        },
+        "3130": {
+          "last5": 44.09003758486506,
+          "summary_job": "j014_s3130_hoplegm",
+          "source_job": "j014_s3130_hoplegm"
+        },
+        "3131": {
+          "last5": 44.624142672988185,
+          "summary_job": "j014_s3131_hoplegm_retry_a",
+          "source_job": "j014_s3131_hoplegm_retry_a"
+        },
+        "3132": {
+          "last5": 45.442949815092035,
+          "summary_job": "j014_s3132_hoplegm",
+          "source_job": "j014_s3132_hoplegm"
+        },
+        "3133": {
+          "last5": 42.15803962702006,
+          "summary_job": "j014_s3133_hoplegm_retry_a",
+          "source_job": "j014_s3133_hoplegm_retry_a"
+        }
+      },
+      "BC": {
+        "3129": {
+          "last5": 40.54437062032502,
+          "summary_job": "j014_s3129_hoplegm",
+          "source_job": "j014_s3129_hoplegm"
+        },
+        "3130": {
+          "last5": 41.72072062056444,
+          "summary_job": "j014_s3130_hoplegm",
+          "source_job": "j014_s3130_hoplegm"
+        },
+        "3132": {
+          "last5": 40.11250342062523,
+          "summary_job": "j014_s3132_hoplegm",
+          "source_job": "j014_s3132_hoplegm"
+        },
+        "3131": {
+          "last5": 38.05807167584969,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3131_hoplegm",
+          "source_dir": "j014_s3131_hoplegm/code/runs_20261202_211255/main/BC_hoplegm_s3131"
+        },
+        "3133": {
+          "last5": 46.13361655473343,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3133_hoplegm",
+          "source_dir": "j014_s3133_hoplegm/code/runs_20261205_131053/main/BC_hoplegm_s3133"
+        }
+      }
+    },
+    "hopper-morph": {
+      "rho0": {
+        "3129": {
+          "last5": 43.036200476202865,
+          "summary_job": "j014_s3129_hopmorph",
+          "source_job": "j014_s3129_hopmorph"
+        },
+        "3130": {
+          "last5": 28.979576035924747,
+          "summary_job": "j014_s3130_hopmorph",
+          "source_job": "j014_s3130_hopmorph"
+        },
+        "3131": {
+          "last5": 53.11132075782335,
+          "summary_job": "j014_s3131_hopmorph",
+          "source_job": "j014_s3131_hopmorph"
+        },
+        "3132": {
+          "last5": 33.49808687589852,
+          "summary_job": "j014_s3132_hopmorph",
+          "source_job": "j014_s3132_hopmorph"
+        },
+        "3133": {
+          "last5": 29.07058241624145,
+          "summary_job": "j014_s3133_hopmorph",
+          "source_job": "j014_s3133_hopmorph"
+        }
+      },
+      "rho80": {
+        "3129": {
+          "last5": 11.919692875136295,
+          "summary_job": "j014_s3129_hopmorph",
+          "source_job": "j014_s3129_hopmorph"
+        },
+        "3130": {
+          "last5": 12.325958775528164,
+          "summary_job": "j014_s3130_hopmorph",
+          "source_job": "j014_s3130_hopmorph"
+        },
+        "3131": {
+          "last5": 11.828984700008904,
+          "summary_job": "j014_s3131_hopmorph",
+          "source_job": "j014_s3131_hopmorph"
+        },
+        "3132": {
+          "last5": 12.189058409630343,
+          "summary_job": "j014_s3132_hopmorph",
+          "source_job": "j014_s3132_hopmorph"
+        },
+        "3133": {
+          "last5": 11.949140254685776,
+          "summary_job": "j014_s3133_hopmorph",
+          "source_job": "j014_s3133_hopmorph"
+        }
+      },
+      "rho20T": {
+        "3129": {
+          "last5": 34.578161352762734,
+          "summary_job": "j014_s3129_hopmorph",
+          "source_job": "j014_s3129_hopmorph"
+        },
+        "3130": {
+          "last5": 39.56586995135374,
+          "summary_job": "j014_s3130_hopmorph",
+          "source_job": "j014_s3130_hopmorph"
+        },
+        "3131": {
+          "last5": 48.26591249853861,
+          "summary_job": "j014_s3131_hopmorph",
+          "source_job": "j014_s3131_hopmorph"
+        },
+        "3132": {
+          "last5": 29.465964716699894,
+          "summary_job": "j014_s3132_hopmorph",
+          "source_job": "j014_s3132_hopmorph"
+        },
+        "3133": {
+          "last5": 11.0889213446343,
+          "summary_job": "j014_s3133_hopmorph",
+          "source_job": "j014_s3133_hopmorph"
+        }
+      },
+      "rho100T": {
+        "3129": {
+          "last5": 10.470375704952822,
+          "summary_job": "j014_s3129_hopmorph",
+          "source_job": "j014_s3129_hopmorph"
+        },
+        "3130": {
+          "last5": 28.837218578485754,
+          "summary_job": "j014_s3130_hopmorph",
+          "source_job": "j014_s3130_hopmorph"
+        },
+        "3131": {
+          "last5": 17.31061000974117,
+          "summary_job": "j014_s3131_hopmorph",
+          "source_job": "j014_s3131_hopmorph"
+        },
+        "3132": {
+          "last5": 11.342291174020225,
+          "summary_job": "j014_s3132_hopmorph",
+          "source_job": "j014_s3132_hopmorph"
+        },
+        "3133": {
+          "last5": 14.604219516416032,
+          "summary_job": "j014_s3133_hopmorph",
+          "source_job": "j014_s3133_hopmorph"
+        }
+      },
+      "rho80T": {
+        "3129": {
+          "last5": 13.630311550488106,
+          "summary_job": "j014_s3129_hopmorph",
+          "source_job": "j014_s3129_hopmorph"
+        },
+        "3130": {
+          "last5": 30.584605928304313,
+          "summary_job": "j014_s3130_hopmorph",
+          "source_job": "j014_s3130_hopmorph"
+        },
+        "3131": {
+          "last5": 17.05205814328574,
+          "summary_job": "j014_s3131_hopmorph",
+          "source_job": "j014_s3131_hopmorph"
+        },
+        "3132": {
+          "last5": 9.981246447729202,
+          "summary_job": "j014_s3132_hopmorph",
+          "source_job": "j014_s3132_hopmorph"
+        },
+        "3133": {
+          "last5": 13.490210075431932,
+          "summary_job": "j014_s3133_hopmorph",
+          "source_job": "j014_s3133_hopmorph"
+        }
+      },
+      "rho80R": {
+        "3129": {
+          "last5": 25.76329323887623,
+          "summary_job": "j014_s3129_hopmorph",
+          "source_job": "j014_s3129_hopmorph"
+        },
+        "3130": {
+          "last5": 11.220042706660596,
+          "summary_job": "j014_s3130_hopmorph",
+          "source_job": "j014_s3130_hopmorph"
+        },
+        "3131": {
+          "last5": 12.007282310660482,
+          "summary_job": "j014_s3131_hopmorph",
+          "source_job": "j014_s3131_hopmorph"
+        },
+        "3132": {
+          "last5": 10.246535656576528,
+          "summary_job": "j014_s3132_hopmorph",
+          "source_job": "j014_s3132_hopmorph"
+        },
+        "3133": {
+          "last5": 11.774880232780045,
+          "summary_job": "j014_s3133_hopmorph",
+          "source_job": "j014_s3133_hopmorph"
+        }
+      },
+      "BC": {
+        "3129": {
+          "last5": 43.93739583670831,
+          "summary_job": "j014_s3129_hopmorph",
+          "source_job": "j014_s3129_hopmorph"
+        },
+        "3130": {
+          "last5": 40.040774961856755,
+          "summary_job": "j014_s3130_hopmorph",
+          "source_job": "j014_s3130_hopmorph"
+        },
+        "3131": {
+          "last5": 60.71404744724873,
+          "summary_job": "j014_s3131_hopmorph",
+          "source_job": "j014_s3131_hopmorph"
+        },
+        "3132": {
+          "last5": 46.38895902003648,
+          "summary_job": "j014_s3132_hopmorph",
+          "source_job": "j014_s3132_hopmorph"
+        },
+        "3133": {
+          "last5": 52.92645397144544,
+          "summary_job": "j014_s3133_hopmorph",
+          "source_job": "j014_s3133_hopmorph"
+        }
+      }
+    },
+    "walker2d-gravity-0.5": {
+      "rho0": {
+        "3129": {
+          "last5": 34.74044351751186,
+          "summary_job": "j014_s3129_walkg05",
+          "source_job": "j014_s3129_walkg05"
+        },
+        "3130": {
+          "last5": 37.60257628881289,
+          "summary_job": "j014_s3130_walkg05",
+          "source_job": "j014_s3130_walkg05"
+        },
+        "3131": {
+          "last5": 29.33701322995996,
+          "summary_job": "j014_s3131_walkg05_retry_a",
+          "source_job": "j014_s3131_walkg05_retry_a"
+        },
+        "3132": {
+          "last5": 40.5127935989008,
+          "summary_job": "j014_s3132_walkg05",
+          "source_job": "j014_s3132_walkg05"
+        },
+        "3133": {
+          "last5": 36.24201076641971,
+          "summary_job": "j014_s3133_walkg05",
+          "source_job": "j014_s3133_walkg05"
+        }
+      },
+      "rho80": {
+        "3129": {
+          "last5": 38.50986341827951,
+          "summary_job": "j014_s3129_walkg05",
+          "source_job": "j014_s3129_walkg05"
+        },
+        "3130": {
+          "last5": 31.452205976421755,
+          "summary_job": "j014_s3130_walkg05",
+          "source_job": "j014_s3130_walkg05"
+        },
+        "3131": {
+          "last5": 40.79543206769098,
+          "summary_job": "j014_s3131_walkg05_retry_b",
+          "source_job": "j014_s3131_walkg05_retry_b"
+        },
+        "3132": {
+          "last5": 36.69022698665983,
+          "summary_job": "j014_s3132_walkg05",
+          "source_job": "j014_s3132_walkg05"
+        },
+        "3133": {
+          "last5": 35.43789229288712,
+          "summary_job": "j014_s3133_walkg05",
+          "source_job": "j014_s3133_walkg05"
+        }
+      },
+      "rho20T": {
+        "3129": {
+          "last5": 37.32742489103497,
+          "summary_job": "j014_s3129_walkg05",
+          "source_job": "j014_s3129_walkg05"
+        },
+        "3130": {
+          "last5": 33.88803680440149,
+          "summary_job": "j014_s3130_walkg05",
+          "source_job": "j014_s3130_walkg05"
+        },
+        "3132": {
+          "last5": 35.35102502024663,
+          "summary_job": "j014_s3132_walkg05",
+          "source_job": "j014_s3132_walkg05"
+        },
+        "3133": {
+          "last5": 33.011325417146004,
+          "summary_job": "j014_s3133_walkg05",
+          "source_job": "j014_s3133_walkg05"
+        },
+        "3131": {
+          "last5": 35.1485637480683,
+          "summary_job": "j014r_collect",
+          "source_job": "j014_s3131_walkg05",
+          "source_dir": "j014_s3131_walkg05/code/runs_20261201_201357/main/rho20T_walkg05_s3131"
+        }
+      },
+      "rho100T": {
+        "3129": {
+          "last5": 34.57134657151225,
+          "summary_job": "j014_s3129_walkg05",
+          "source_job": "j014_s3129_walkg05"
+        },
+        "3130": {
+          "last5": 39.0331156999042,
+          "summary_job": "j014_s3130_walkg05",
+          "source_job": "j014_s3130_walkg05"
+        },
+        "3131": {
+          "last5": 38.597018610341614,
+          "summary_job": "j014_s3131_walkg05_retry_b",
+          "source_job": "j014_s3131_walkg05_retry_b"
+        },
+        "3132": {
+          "last5": 34.4328339199512,
+          "summary_job": "j014_s3132_walkg05",
+          "source_job": "j014_s3132_walkg05"
+        },
+        "3133": {
+          "last5": 38.49377828392318,
+          "summary_job": "j014_s3133_walkg05",
+          "source_job": "j014_s3133_walkg05"
+        }
+      },
+      "rho80T": {
+        "3129": {
+          "last5": 36.91665779293375,
+          "summary_job": "j014_s3129_walkg05",
+          "source_job": "j014_s3129_walkg05"
+        },
+        "3130": {
+          "last5": 35.04333275482786,
+          "summary_job": "j014_s3130_walkg05",
+          "source_job": "j014_s3130_walkg05"
+        },
+        "3131": {
+          "last5": 38.68047852662382,
+          "summary_job": "j014_s3131_walkg05_retry_c",
+          "source_job": "j014_s3131_walkg05_retry_c"
+        },
+        "3132": {
+          "last5": 36.638459477926936,
+          "summary_job": "j014_s3132_walkg05",
+          "source_job": "j014_s3132_walkg05"
+        },
+        "3133": {
+          "last5": 32.81817477080675,
+          "summary_job": "j014_s3133_walkg05",
+          "source_job": "j014_s3133_walkg05"
+        }
+      },
+      "rho80R": {
+        "3129": {
+          "last5": 38.929254484755646,
+          "summary_job": "j014_s3129_walkg05",
+          "source_job": "j014_s3129_walkg05"
+        },
+        "3130": {
+          "last5": 39.96735373379,
+          "summary_job": "j014_s3130_walkg05",
+          "source_job": "j014_s3130_walkg05"
+        },
+        "3131": {
+          "last5": 39.913153612214664,
+          "summary_job": "j014_s3131_walkg05_retry_c",
+          "source_job": "j014_s3131_walkg05_retry_c"
+        },
+        "3132": {
+          "last5": 46.29788870032466,
+          "summary_job": "j014_s3132_walkg05",
+          "source_job": "j014_s3132_walkg05"
+        },
+        "3133": {
+          "last5": 41.499835631836014,
+          "summary_job": "j014_s3133_walkg05",
+          "source_job": "j014_s3133_walkg05"
+        }
+      },
+      "BC": {
+        "3129": {
+          "last5": 24.80110065016185,
+          "summary_job": "j014_s3129_walkg05",
+          "source_job": "j014_s3129_walkg05"
+        },
+        "3130": {
+          "last5": 30.638474685748065,
+          "summary_job": "j014_s3130_walkg05",
+          "source_job": "j014_s3130_walkg05"
+        },
+        "3131": {
+          "last5": 31.426510697728588,
+          "summary_job": "j014_s3131_walkg05_retry_a",
+          "source_job": "j014_s3131_walkg05_retry_a"
+        },
+        "3132": {
+          "last5": 29.531352315247084,
+          "summary_job": "j014_s3132_walkg05",
+          "source_job": "j014_s3132_walkg05"
+        },
+        "3133": {
+          "last5": 27.282725055010484,
+          "summary_job": "j014_s3133_walkg05",
+          "source_job": "j014_s3133_walkg05"
+        }
+      }
+    },
+    "walker2d-gravity-2.0": {
+      "rho0": {
+        "3129": {
+          "last5": 38.30351719166397,
+          "summary_job": "j014_s3129_walkg20",
+          "source_job": "j014_s3129_walkg20"
+        },
+        "3130": {
+          "last5": 37.38310565532006,
+          "summary_job": "j014_s3130_walkg20",
+          "source_job": "j014_s3130_walkg20"
+        },
+        "3131": {
+          "last5": 44.78805869735528,
+          "summary_job": "j014_s3131_walkg20",
+          "source_job": "j014_s3131_walkg20"
+        },
+        "3132": {
+          "last5": 39.71523135053048,
+          "summary_job": "j014_s3132_walkg20",
+          "source_job": "j014_s3132_walkg20"
+        },
+        "3133": {
+          "last5": 36.65239487308382,
+          "summary_job": "j014_s3133_walkg20",
+          "source_job": "j014_s3133_walkg20"
+        }
+      },
+      "rho80": {
+        "3129": {
+          "last5": 35.32378471622674,
+          "summary_job": "j014_s3129_walkg20",
+          "source_job": "j014_s3129_walkg20"
+        },
+        "3130": {
+          "last5": 37.06914301036438,
+          "summary_job": "j014_s3130_walkg20",
+          "source_job": "j014_s3130_walkg20"
+        },
+        "3131": {
+          "last5": 23.496121618336595,
+          "summary_job": "j014_s3131_walkg20",
+          "source_job": "j014_s3131_walkg20"
+        },
+        "3132": {
+          "last5": 36.63360342949628,
+          "summary_job": "j014_s3132_walkg20",
+          "source_job": "j014_s3132_walkg20"
+        },
+        "3133": {
+          "last5": 40.06621987554747,
+          "summary_job": "j014_s3133_walkg20",
+          "source_job": "j014_s3133_walkg20"
+        }
+      },
+      "rho20T": {
+        "3129": {
+          "last5": 38.009334423135364,
+          "summary_job": "j014_s3129_walkg20",
+          "source_job": "j014_s3129_walkg20"
+        },
+        "3130": {
+          "last5": 36.617633466827144,
+          "summary_job": "j014_s3130_walkg20",
+          "source_job": "j014_s3130_walkg20"
+        },
+        "3131": {
+          "last5": 38.486947157920966,
+          "summary_job": "j014_s3131_walkg20",
+          "source_job": "j014_s3131_walkg20"
+        },
+        "3132": {
+          "last5": 36.55579408993139,
+          "summary_job": "j014_s3132_walkg20",
+          "source_job": "j014_s3132_walkg20"
+        },
+        "3133": {
+          "last5": 39.62850731814571,
+          "summary_job": "j014_s3133_walkg20",
+          "source_job": "j014_s3133_walkg20"
+        }
+      },
+      "rho100T": {
+        "3129": {
+          "last5": 39.81570837245617,
+          "summary_job": "j014_s3129_walkg20",
+          "source_job": "j014_s3129_walkg20"
+        },
+        "3130": {
+          "last5": 37.4838003293189,
+          "summary_job": "j014_s3130_walkg20",
+          "source_job": "j014_s3130_walkg20"
+        },
+        "3131": {
+          "last5": 37.21203678050138,
+          "summary_job": "j014_s3131_walkg20",
+          "source_job": "j014_s3131_walkg20"
+        },
+        "3132": {
+          "last5": 36.310903721976246,
+          "summary_job": "j014_s3132_walkg20",
+          "source_job": "j014_s3132_walkg20"
+        },
+        "3133": {
+          "last5": 38.507898635824944,
+          "summary_job": "j014_s3133_walkg20",
+          "source_job": "j014_s3133_walkg20"
+        }
+      },
+      "rho80T": {
+        "3129": {
+          "last5": 37.33339152073565,
+          "summary_job": "j014_s3129_walkg20",
+          "source_job": "j014_s3129_walkg20"
+        },
+        "3130": {
+          "last5": 39.87896126818243,
+          "summary_job": "j014_s3130_walkg20",
+          "source_job": "j014_s3130_walkg20"
+        },
+        "3131": {
+          "last5": 38.36192487212859,
+          "summary_job": "j014_s3131_walkg20",
+          "source_job": "j014_s3131_walkg20"
+        },
+        "3132": {
+          "last5": 37.48794654946941,
+          "summary_job": "j014_s3132_walkg20",
+          "source_job": "j014_s3132_walkg20"
+        },
+        "3133": {
+          "last5": 36.895970059663156,
+          "summary_job": "j014_s3133_walkg20",
+          "source_job": "j014_s3133_walkg20"
+        }
+      },
+      "rho80R": {
+        "3129": {
+          "last5": 37.33339152073565,
+          "summary_job": "j014_s3129_walkg20",
+          "source_job": "j014_s3129_walkg20"
+        },
+        "3130": {
+          "last5": 39.87896126818243,
+          "summary_job": "j014_s3130_walkg20",
+          "source_job": "j014_s3130_walkg20"
+        },
+        "3131": {
+          "last5": 38.36192487212859,
+          "summary_job": "j014_s3131_walkg20",
+          "source_job": "j014_s3131_walkg20"
+        },
+        "3132": {
+          "last5": 37.48794654946941,
+          "summary_job": "j014_s3132_walkg20",
+          "source_job": "j014_s3132_walkg20"
+        },
+        "3133": {
+          "last5": 36.895970059663156,
+          "summary_job": "j014_s3133_walkg20",
+          "source_job": "j014_s3133_walkg20"
+        }
+      },
+      "BC": {
+        "3129": {
+          "last5": 41.51189395057584,
+          "summary_job": "j014_s3129_walkg20",
+          "source_job": "j014_s3129_walkg20"
+        },
+        "3130": {
+          "last5": 47.763070244231514,
+          "summary_job": "j014_s3130_walkg20",
+          "source_job": "j014_s3130_walkg20"
+        },
+        "3131": {
+          "last5": 44.164858981724606,
+          "summary_job": "j014_s3131_walkg20",
+          "source_job": "j014_s3131_walkg20"
+        },
+        "3132": {
+          "last5": 40.44979262946124,
+          "summary_job": "j014_s3132_walkg20",
+          "source_job": "j014_s3132_walkg20"
+        },
+        "3133": {
+          "last5": 40.258143425586994,
+          "summary_job": "j014_s3133_walkg20",
+          "source_job": "j014_s3133_walkg20"
+        }
+      }
+    },
+    "walker2d-morph-leg-hard": {
+      "rho0": {
+        "3129": {
+          "last5": 57.040537695020966,
+          "summary_job": "j014_s3129_walklegh",
+          "source_job": "j014_s3129_walklegh"
+        },
+        "3130": {
+          "last5": 57.74450078322461,
+          "summary_job": "j014_s3130_walklegh",
+          "source_job": "j014_s3130_walklegh"
+        },
+        "3131": {
+          "last5": 59.305670387720546,
+          "summary_job": "j014_s3131_walklegh",
+          "source_job": "j014_s3131_walklegh"
+        },
+        "3132": {
+          "last5": 60.6990123549062,
+          "summary_job": "j014_s3132_walklegh",
+          "source_job": "j014_s3132_walklegh"
+        },
+        "3133": {
+          "last5": 60.2729423206986,
+          "summary_job": "j014_s3133_walklegh",
+          "source_job": "j014_s3133_walklegh"
+        }
+      },
+      "rho80": {
+        "3129": {
+          "last5": 14.154680590660794,
+          "summary_job": "j014_s3129_walklegh",
+          "source_job": "j014_s3129_walklegh"
+        },
+        "3130": {
+          "last5": 12.462605709084716,
+          "summary_job": "j014_s3130_walklegh",
+          "source_job": "j014_s3130_walklegh"
+        },
+        "3131": {
+          "last5": 15.59641708831953,
+          "summary_job": "j014_s3131_walklegh",
+          "source_job": "j014_s3131_walklegh"
+        },
+        "3132": {
+          "last5": 20.96808228706241,
+          "summary_job": "j014_s3132_walklegh",
+          "source_job": "j014_s3132_walklegh"
+        },
+        "3133": {
+          "last5": 26.667502086911963,
+          "summary_job": "j014_s3133_walklegh",
+          "source_job": "j014_s3133_walklegh"
+        }
+      },
+      "rho20T": {
+        "3129": {
+          "last5": 60.64351934284156,
+          "summary_job": "j014_s3129_walklegh",
+          "source_job": "j014_s3129_walklegh"
+        },
+        "3130": {
+          "last5": 58.284890289997996,
+          "summary_job": "j014_s3130_walklegh",
+          "source_job": "j014_s3130_walklegh"
+        },
+        "3131": {
+          "last5": 57.48847179152805,
+          "summary_job": "j014_s3131_walklegh",
+          "source_job": "j014_s3131_walklegh"
+        },
+        "3132": {
+          "last5": 58.424141368230345,
+          "summary_job": "j014_s3132_walklegh",
+          "source_job": "j014_s3132_walklegh"
+        },
+        "3133": {
+          "last5": 58.82835614668001,
+          "summary_job": "j014_s3133_walklegh",
+          "source_job": "j014_s3133_walklegh"
+        }
+      },
+      "rho100T": {
+        "3129": {
+          "last5": 49.225552888600305,
+          "summary_job": "j014_s3129_walklegh",
+          "source_job": "j014_s3129_walklegh"
+        },
+        "3130": {
+          "last5": 57.908963963509926,
+          "summary_job": "j014_s3130_walklegh",
+          "source_job": "j014_s3130_walklegh"
+        },
+        "3131": {
+          "last5": 52.50356287369031,
+          "summary_job": "j014_s3131_walklegh",
+          "source_job": "j014_s3131_walklegh"
+        },
+        "3132": {
+          "last5": 56.76827415099765,
+          "summary_job": "j014_s3132_walklegh",
+          "source_job": "j014_s3132_walklegh"
+        },
+        "3133": {
+          "last5": 54.52798893898655,
+          "summary_job": "j014_s3133_walklegh",
+          "source_job": "j014_s3133_walklegh"
+        }
+      },
+      "rho80T": {
+        "3129": {
+          "last5": 57.28270245241047,
+          "summary_job": "j014_s3129_walklegh",
+          "source_job": "j014_s3129_walklegh"
+        },
+        "3130": {
+          "last5": 49.57249199358883,
+          "summary_job": "j014_s3130_walklegh",
+          "source_job": "j014_s3130_walklegh"
+        },
+        "3131": {
+          "last5": 52.4119786148505,
+          "summary_job": "j014_s3131_walklegh",
+          "source_job": "j014_s3131_walklegh"
+        },
+        "3132": {
+          "last5": 51.712742636343,
+          "summary_job": "j014_s3132_walklegh",
+          "source_job": "j014_s3132_walklegh"
+        },
+        "3133": {
+          "last5": 56.4649038605703,
+          "summary_job": "j014_s3133_walklegh",
+          "source_job": "j014_s3133_walklegh"
+        }
+      },
+      "rho80R": {
+        "3129": {
+          "last5": 57.01042982203086,
+          "summary_job": "j014_s3129_walklegh",
+          "source_job": "j014_s3129_walklegh"
+        },
+        "3130": {
+          "last5": 56.75925368347231,
+          "summary_job": "j014_s3130_walklegh",
+          "source_job": "j014_s3130_walklegh"
+        },
+        "3131": {
+          "last5": 55.312950366653766,
+          "summary_job": "j014_s3131_walklegh",
+          "source_job": "j014_s3131_walklegh"
+        },
+        "3132": {
+          "last5": 52.541578535064254,
+          "summary_job": "j014_s3132_walklegh",
+          "source_job": "j014_s3132_walklegh"
+        },
+        "3133": {
+          "last5": 57.75802442107213,
+          "summary_job": "j014_s3133_walklegh",
+          "source_job": "j014_s3133_walklegh"
+        }
+      },
+      "BC": {
+        "3129": {
+          "last5": 61.5378925038151,
+          "summary_job": "j014_s3129_walklegh",
+          "source_job": "j014_s3129_walklegh"
+        },
+        "3130": {
+          "last5": 60.36181250741568,
+          "summary_job": "j014_s3130_walklegh",
+          "source_job": "j014_s3130_walklegh"
+        },
+        "3131": {
+          "last5": 60.40799918459216,
+          "summary_job": "j014_s3131_walklegh",
+          "source_job": "j014_s3131_walklegh"
+        },
+        "3132": {
+          "last5": 59.26755773883072,
+          "summary_job": "j014_s3132_walklegh",
+          "source_job": "j014_s3132_walklegh"
+        },
+        "3133": {
+          "last5": 61.25170903253685,
+          "summary_job": "j014_s3133_walklegh",
+          "source_job": "j014_s3133_walklegh"
+        }
+      }
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "rho0": {
+        "3129": {
+          "last5": 42.37057244834081,
+          "summary_job": "j014_s3129_walkthih",
+          "source_job": "j014_s3129_walkthih"
+        },
+        "3130": {
+          "last5": 68.95474640433736,
+          "summary_job": "j014_s3130_walkthih",
+          "source_job": "j014_s3130_walkthih"
+        },
+        "3131": {
+          "last5": 36.965775136130105,
+          "summary_job": "j014_s3131_walkthih",
+          "source_job": "j014_s3131_walkthih"
+        },
+        "3132": {
+          "last5": 60.872023533190806,
+          "summary_job": "j014_s3132_walkthih",
+          "source_job": "j014_s3132_walkthih"
+        },
+        "3133": {
+          "last5": 34.784100201695495,
+          "summary_job": "j014_s3133_walkthih",
+          "source_job": "j014_s3133_walkthih"
+        }
+      },
+      "rho80": {
+        "3129": {
+          "last5": 70.6619500476922,
+          "summary_job": "j014_s3129_walkthih",
+          "source_job": "j014_s3129_walkthih"
+        },
+        "3130": {
+          "last5": 59.134814987112655,
+          "summary_job": "j014_s3130_walkthih",
+          "source_job": "j014_s3130_walkthih"
+        },
+        "3131": {
+          "last5": 61.60432088727656,
+          "summary_job": "j014_s3131_walkthih",
+          "source_job": "j014_s3131_walkthih"
+        },
+        "3132": {
+          "last5": 59.889029670557946,
+          "summary_job": "j014_s3132_walkthih",
+          "source_job": "j014_s3132_walkthih"
+        },
+        "3133": {
+          "last5": 73.13464109234734,
+          "summary_job": "j014_s3133_walkthih",
+          "source_job": "j014_s3133_walkthih"
+        }
+      },
+      "rho20T": {
+        "3129": {
+          "last5": 48.235028376857926,
+          "summary_job": "j014_s3129_walkthih",
+          "source_job": "j014_s3129_walkthih"
+        },
+        "3130": {
+          "last5": 55.051341961856814,
+          "summary_job": "j014_s3130_walkthih",
+          "source_job": "j014_s3130_walkthih"
+        },
+        "3131": {
+          "last5": 63.02141082269666,
+          "summary_job": "j014_s3131_walkthih",
+          "source_job": "j014_s3131_walkthih"
+        },
+        "3132": {
+          "last5": 78.31360726280687,
+          "summary_job": "j014_s3132_walkthih",
+          "source_job": "j014_s3132_walkthih"
+        },
+        "3133": {
+          "last5": 46.976825880022076,
+          "summary_job": "j014_s3133_walkthih",
+          "source_job": "j014_s3133_walkthih"
+        }
+      },
+      "rho100T": {
+        "3129": {
+          "last5": 33.24652082941659,
+          "summary_job": "j014_s3129_walkthih",
+          "source_job": "j014_s3129_walkthih"
+        },
+        "3130": {
+          "last5": 30.717402958683124,
+          "summary_job": "j014_s3130_walkthih",
+          "source_job": "j014_s3130_walkthih"
+        },
+        "3131": {
+          "last5": 22.77218419875357,
+          "summary_job": "j014_s3131_walkthih",
+          "source_job": "j014_s3131_walkthih"
+        },
+        "3132": {
+          "last5": 64.10464129833284,
+          "summary_job": "j014_s3132_walkthih",
+          "source_job": "j014_s3132_walkthih"
+        },
+        "3133": {
+          "last5": 27.81849023227707,
+          "summary_job": "j014_s3133_walkthih",
+          "source_job": "j014_s3133_walkthih"
+        }
+      },
+      "rho80T": {
+        "3129": {
+          "last5": 35.1491443530285,
+          "summary_job": "j014_s3129_walkthih",
+          "source_job": "j014_s3129_walkthih"
+        },
+        "3130": {
+          "last5": 61.296503460411394,
+          "summary_job": "j014_s3130_walkthih",
+          "source_job": "j014_s3130_walkthih"
+        },
+        "3131": {
+          "last5": 22.428162290160977,
+          "summary_job": "j014_s3131_walkthih",
+          "source_job": "j014_s3131_walkthih"
+        },
+        "3132": {
+          "last5": 23.43347972621036,
+          "summary_job": "j014_s3132_walkthih",
+          "source_job": "j014_s3132_walkthih"
+        },
+        "3133": {
+          "last5": 30.637865176022018,
+          "summary_job": "j014_s3133_walkthih",
+          "source_job": "j014_s3133_walkthih"
+        }
+      },
+      "rho80R": {
+        "3129": {
+          "last5": 61.710503204804105,
+          "summary_job": "j014_s3129_walkthih",
+          "source_job": "j014_s3129_walkthih"
+        },
+        "3130": {
+          "last5": 49.36639316465814,
+          "summary_job": "j014_s3130_walkthih",
+          "source_job": "j014_s3130_walkthih"
+        },
+        "3131": {
+          "last5": 40.266544662220404,
+          "summary_job": "j014_s3131_walkthih",
+          "source_job": "j014_s3131_walkthih"
+        },
+        "3132": {
+          "last5": 48.465765891901256,
+          "summary_job": "j014_s3132_walkthih",
+          "source_job": "j014_s3132_walkthih"
+        },
+        "3133": {
+          "last5": 18.558771463999754,
+          "summary_job": "j014_s3133_walkthih",
+          "source_job": "j014_s3133_walkthih"
+        }
+      },
+      "BC": {
+        "3129": {
+          "last5": 46.94721746347274,
+          "summary_job": "j014_s3129_walkthih",
+          "source_job": "j014_s3129_walkthih"
+        },
+        "3130": {
+          "last5": 39.759961790051726,
+          "summary_job": "j014_s3130_walkthih",
+          "source_job": "j014_s3130_walkthih"
+        },
+        "3131": {
+          "last5": 58.470960287257164,
+          "summary_job": "j014_s3131_walkthih",
+          "source_job": "j014_s3131_walkthih"
+        },
+        "3132": {
+          "last5": 49.128382751550724,
+          "summary_job": "j014_s3132_walkthih",
+          "source_job": "j014_s3132_walkthih"
+        },
+        "3133": {
+          "last5": 54.67201288520177,
+          "summary_job": "j014_s3133_walkthih",
+          "source_job": "j014_s3133_walkthih"
+        }
+      }
+    }
+  },
+  "j014_layout": {
+    "hopfootm": {
+      "3129": {
+        "rho0": "j014_s3129_hopfootm",
+        "rho80": "j014_s3129_hopfootm",
+        "rho20T": "j014_s3129_hopfootm",
+        "rho100T": "j014_s3129_hopfootm",
+        "rho80T": "j014_s3129_hopfootm",
+        "rho80R": "j014_s3129_hopfootm",
+        "BC": "j014_s3129_hopfootm"
+      },
+      "3130": {
+        "rho0": "j014_s3130_hopfootm",
+        "rho80": "j014_s3130_hopfootm",
+        "rho20T": "j014_s3130_hopfootm",
+        "rho100T": "j014_s3130_hopfootm",
+        "rho80T": "j014_s3130_hopfootm",
+        "rho80R": "j014_s3130_hopfootm",
+        "BC": "j014_s3130_hopfootm"
+      },
+      "3131": {
+        "rho0": "j014_s3131_hopfootm",
+        "rho80": "j014_s3131_hopfootm",
+        "rho20T": "j014_s3131_hopfootm",
+        "rho100T": "j014_s3131_hopfootm",
+        "rho80T": "j014_s3131_hopfootm",
+        "rho80R": "j014_s3131_hopfootm",
+        "BC": "j014_s3131_hopfootm"
+      },
+      "3132": {
+        "rho0": "j014_s3132_hopfootm",
+        "rho80": "j014_s3132_hopfootm",
+        "rho20T": "j014_s3132_hopfootm",
+        "rho100T": "j014_s3132_hopfootm",
+        "rho80T": "j014_s3132_hopfootm",
+        "rho80R": "j014_s3132_hopfootm",
+        "BC": "j014_s3132_hopfootm"
+      },
+      "3133": {
+        "rho0": "j014_s3133_hopfootm",
+        "rho80": "j014_s3133_hopfootm",
+        "rho20T": "j014_s3133_hopfootm",
+        "rho100T": "j014_s3133_hopfootm",
+        "rho80T": "j014_s3133_hopfootm",
+        "rho80R": "j014_s3133_hopfootm",
+        "BC": "j014_s3133_hopfootm"
+      }
+    },
+    "hoplegm": {
+      "3129": {
+        "rho0": "j014_s3129_hoplegm",
+        "rho80": "j014_s3129_hoplegm",
+        "rho20T": "j014_s3129_hoplegm",
+        "rho100T": "j014_s3129_hoplegm",
+        "rho80T": "j014_s3129_hoplegm",
+        "rho80R": "j014_s3129_hoplegm",
+        "BC": "j014_s3129_hoplegm"
+      },
+      "3130": {
+        "rho0": "j014_s3130_hoplegm",
+        "rho80": "j014_s3130_hoplegm",
+        "rho20T": "j014_s3130_hoplegm",
+        "rho100T": "j014_s3130_hoplegm",
+        "rho80T": "j014_s3130_hoplegm",
+        "rho80R": "j014_s3130_hoplegm",
+        "BC": "j014_s3130_hoplegm"
+      },
+      "3131": {
+        "rho80T": "j014_s3131_hoplegm_retry_a",
+        "rho80R": "j014_s3131_hoplegm_retry_a",
+        "rho100T": "j014_s3131_hoplegm_retry_b",
+        "BC": "j014r_collect",
+        "rho0": "j014r_collect",
+        "rho20T": "j014r_collect",
+        "rho80": "j014r_collect"
+      },
+      "3132": {
+        "rho0": "j014_s3132_hoplegm",
+        "rho80": "j014_s3132_hoplegm",
+        "rho20T": "j014_s3132_hoplegm",
+        "rho100T": "j014_s3132_hoplegm",
+        "rho80T": "j014_s3132_hoplegm",
+        "rho80R": "j014_s3132_hoplegm",
+        "BC": "j014_s3132_hoplegm"
+      },
+      "3133": {
+        "rho80T": "j014_s3133_hoplegm_retry_a",
+        "rho80R": "j014_s3133_hoplegm_retry_a",
+        "BC": "j014r_collect",
+        "rho0": "j014r_collect",
+        "rho20T": "j014r_collect",
+        "rho80": "j014r_collect",
+        "rho100T": "j014r_collect"
+      }
+    },
+    "hopmorph": {
+      "3129": {
+        "rho0": "j014_s3129_hopmorph",
+        "rho80": "j014_s3129_hopmorph",
+        "rho20T": "j014_s3129_hopmorph",
+        "rho100T": "j014_s3129_hopmorph",
+        "rho80T": "j014_s3129_hopmorph",
+        "rho80R": "j014_s3129_hopmorph",
+        "BC": "j014_s3129_hopmorph"
+      },
+      "3130": {
+        "rho0": "j014_s3130_hopmorph",
+        "rho80": "j014_s3130_hopmorph",
+        "rho20T": "j014_s3130_hopmorph",
+        "rho100T": "j014_s3130_hopmorph",
+        "rho80T": "j014_s3130_hopmorph",
+        "rho80R": "j014_s3130_hopmorph",
+        "BC": "j014_s3130_hopmorph"
+      },
+      "3131": {
+        "rho0": "j014_s3131_hopmorph",
+        "rho80": "j014_s3131_hopmorph",
+        "rho20T": "j014_s3131_hopmorph",
+        "rho100T": "j014_s3131_hopmorph",
+        "rho80T": "j014_s3131_hopmorph",
+        "rho80R": "j014_s3131_hopmorph",
+        "BC": "j014_s3131_hopmorph"
+      },
+      "3132": {
+        "rho0": "j014_s3132_hopmorph",
+        "rho80": "j014_s3132_hopmorph",
+        "rho20T": "j014_s3132_hopmorph",
+        "rho100T": "j014_s3132_hopmorph",
+        "rho80T": "j014_s3132_hopmorph",
+        "rho80R": "j014_s3132_hopmorph",
+        "BC": "j014_s3132_hopmorph"
+      },
+      "3133": {
+        "rho0": "j014_s3133_hopmorph",
+        "rho80": "j014_s3133_hopmorph",
+        "rho20T": "j014_s3133_hopmorph",
+        "rho100T": "j014_s3133_hopmorph",
+        "rho80T": "j014_s3133_hopmorph",
+        "rho80R": "j014_s3133_hopmorph",
+        "BC": "j014_s3133_hopmorph"
+      }
+    },
+    "walkg05": {
+      "3129": {
+        "rho0": "j014_s3129_walkg05",
+        "rho80": "j014_s3129_walkg05",
+        "rho20T": "j014_s3129_walkg05",
+        "rho100T": "j014_s3129_walkg05",
+        "rho80T": "j014_s3129_walkg05",
+        "rho80R": "j014_s3129_walkg05",
+        "BC": "j014_s3129_walkg05"
+      },
+      "3130": {
+        "rho0": "j014_s3130_walkg05",
+        "rho80": "j014_s3130_walkg05",
+        "rho20T": "j014_s3130_walkg05",
+        "rho100T": "j014_s3130_walkg05",
+        "rho80T": "j014_s3130_walkg05",
+        "rho80R": "j014_s3130_walkg05",
+        "BC": "j014_s3130_walkg05"
+      },
+      "3131": {
+        "rho0": "j014_s3131_walkg05_retry_a",
+        "BC": "j014_s3131_walkg05_retry_a",
+        "rho80": "j014_s3131_walkg05_retry_b",
+        "rho100T": "j014_s3131_walkg05_retry_b",
+        "rho80T": "j014_s3131_walkg05_retry_c",
+        "rho80R": "j014_s3131_walkg05_retry_c",
+        "rho20T": "j014r_collect"
+      },
+      "3132": {
+        "rho0": "j014_s3132_walkg05",
+        "rho80": "j014_s3132_walkg05",
+        "rho20T": "j014_s3132_walkg05",
+        "rho100T": "j014_s3132_walkg05",
+        "rho80T": "j014_s3132_walkg05",
+        "rho80R": "j014_s3132_walkg05",
+        "BC": "j014_s3132_walkg05"
+      },
+      "3133": {
+        "rho0": "j014_s3133_walkg05",
+        "rho80": "j014_s3133_walkg05",
+        "rho20T": "j014_s3133_walkg05",
+        "rho100T": "j014_s3133_walkg05",
+        "rho80T": "j014_s3133_walkg05",
+        "rho80R": "j014_s3133_walkg05",
+        "BC": "j014_s3133_walkg05"
+      }
+    },
+    "walkg20": {
+      "3129": {
+        "rho0": "j014_s3129_walkg20",
+        "rho80": "j014_s3129_walkg20",
+        "rho20T": "j014_s3129_walkg20",
+        "rho100T": "j014_s3129_walkg20",
+        "rho80T": "j014_s3129_walkg20",
+        "rho80R": "j014_s3129_walkg20",
+        "BC": "j014_s3129_walkg20"
+      },
+      "3130": {
+        "rho0": "j014_s3130_walkg20",
+        "rho80": "j014_s3130_walkg20",
+        "rho20T": "j014_s3130_walkg20",
+        "rho100T": "j014_s3130_walkg20",
+        "rho80T": "j014_s3130_walkg20",
+        "rho80R": "j014_s3130_walkg20",
+        "BC": "j014_s3130_walkg20"
+      },
+      "3131": {
+        "rho0": "j014_s3131_walkg20",
+        "rho80": "j014_s3131_walkg20",
+        "rho20T": "j014_s3131_walkg20",
+        "rho100T": "j014_s3131_walkg20",
+        "rho80T": "j014_s3131_walkg20",
+        "rho80R": "j014_s3131_walkg20",
+        "BC": "j014_s3131_walkg20"
+      },
+      "3132": {
+        "rho0": "j014_s3132_walkg20",
+        "rho80": "j014_s3132_walkg20",
+        "rho20T": "j014_s3132_walkg20",
+        "rho100T": "j014_s3132_walkg20",
+        "rho80T": "j014_s3132_walkg20",
+        "rho80R": "j014_s3132_walkg20",
+        "BC": "j014_s3132_walkg20"
+      },
+      "3133": {
+        "rho0": "j014_s3133_walkg20",
+        "rho80": "j014_s3133_walkg20",
+        "rho20T": "j014_s3133_walkg20",
+        "rho100T": "j014_s3133_walkg20",
+        "rho80T": "j014_s3133_walkg20",
+        "rho80R": "j014_s3133_walkg20",
+        "BC": "j014_s3133_walkg20"
+      }
+    },
+    "walklegh": {
+      "3129": {
+        "rho0": "j014_s3129_walklegh",
+        "rho80": "j014_s3129_walklegh",
+        "rho20T": "j014_s3129_walklegh",
+        "rho100T": "j014_s3129_walklegh",
+        "rho80T": "j014_s3129_walklegh",
+        "rho80R": "j014_s3129_walklegh",
+        "BC": "j014_s3129_walklegh"
+      },
+      "3130": {
+        "rho0": "j014_s3130_walklegh",
+        "rho80": "j014_s3130_walklegh",
+        "rho20T": "j014_s3130_walklegh",
+        "rho100T": "j014_s3130_walklegh",
+        "rho80T": "j014_s3130_walklegh",
+        "rho80R": "j014_s3130_walklegh",
+        "BC": "j014_s3130_walklegh"
+      },
+      "3131": {
+        "rho0": "j014_s3131_walklegh",
+        "rho80": "j014_s3131_walklegh",
+        "rho20T": "j014_s3131_walklegh",
+        "rho100T": "j014_s3131_walklegh",
+        "rho80T": "j014_s3131_walklegh",
+        "rho80R": "j014_s3131_walklegh",
+        "BC": "j014_s3131_walklegh"
+      },
+      "3132": {
+        "rho0": "j014_s3132_walklegh",
+        "rho80": "j014_s3132_walklegh",
+        "rho20T": "j014_s3132_walklegh",
+        "rho100T": "j014_s3132_walklegh",
+        "rho80T": "j014_s3132_walklegh",
+        "rho80R": "j014_s3132_walklegh",
+        "BC": "j014_s3132_walklegh"
+      },
+      "3133": {
+        "rho0": "j014_s3133_walklegh",
+        "rho80": "j014_s3133_walklegh",
+        "rho20T": "j014_s3133_walklegh",
+        "rho100T": "j014_s3133_walklegh",
+        "rho80T": "j014_s3133_walklegh",
+        "rho80R": "j014_s3133_walklegh",
+        "BC": "j014_s3133_walklegh"
+      }
+    },
+    "walkthih": {
+      "3129": {
+        "rho0": "j014_s3129_walkthih",
+        "rho80": "j014_s3129_walkthih",
+        "rho20T": "j014_s3129_walkthih",
+        "rho100T": "j014_s3129_walkthih",
+        "rho80T": "j014_s3129_walkthih",
+        "rho80R": "j014_s3129_walkthih",
+        "BC": "j014_s3129_walkthih"
+      },
+      "3130": {
+        "rho0": "j014_s3130_walkthih",
+        "rho80": "j014_s3130_walkthih",
+        "rho20T": "j014_s3130_walkthih",
+        "rho100T": "j014_s3130_walkthih",
+        "rho80T": "j014_s3130_walkthih",
+        "rho80R": "j014_s3130_walkthih",
+        "BC": "j014_s3130_walkthih"
+      },
+      "3131": {
+        "rho0": "j014_s3131_walkthih",
+        "rho80": "j014_s3131_walkthih",
+        "rho20T": "j014_s3131_walkthih",
+        "rho100T": "j014_s3131_walkthih",
+        "rho80T": "j014_s3131_walkthih",
+        "rho80R": "j014_s3131_walkthih",
+        "BC": "j014_s3131_walkthih"
+      },
+      "3132": {
+        "rho0": "j014_s3132_walkthih",
+        "rho80": "j014_s3132_walkthih",
+        "rho20T": "j014_s3132_walkthih",
+        "rho100T": "j014_s3132_walkthih",
+        "rho80T": "j014_s3132_walkthih",
+        "rho80R": "j014_s3132_walkthih",
+        "BC": "j014_s3132_walkthih"
+      },
+      "3133": {
+        "rho0": "j014_s3133_walkthih",
+        "rho80": "j014_s3133_walkthih",
+        "rho20T": "j014_s3133_walkthih",
+        "rho100T": "j014_s3133_walkthih",
+        "rho80T": "j014_s3133_walkthih",
+        "rho80R": "j014_s3133_walkthih",
+        "BC": "j014_s3133_walkthih"
+      }
+    }
+  },
+  "gate": {
+    "rows": {
+      "hopper-kinematic-footjnt-medium": {
+        "complete": true,
+        "means": {
+          "rho0": 75.45288873968322,
+          "rho20T": 76.35068683036229,
+          "rho80": 46.45033352853904,
+          "rho100T": 71.40497527934727,
+          "BC": 76.42376140021877
+        },
+        "O_t": 76.42376140021877,
+        "O_group": "BC",
+        "D_t": 46.45033352853904,
+        "gap": 29.973427871679725,
+        "per_seed_max_minus_rho80": 30.86792876039184
+      },
+      "walker2d-gravity-2.0": {
+        "complete": true,
+        "means": {
+          "rho0": 39.36846155359073,
+          "rho20T": 37.859643291192114,
+          "rho80": 34.51777452999429,
+          "rho100T": 37.86606956801553,
+          "BC": 42.82955184631604
+        },
+        "O_t": 42.82955184631604,
+        "O_group": "BC",
+        "D_t": 34.51777452999429,
+        "gap": 8.311777316321752,
+        "per_seed_max_minus_rho80": 8.436417259447882
+      },
+      "walker2d-morph-leg-hard": {
+        "complete": true,
+        "means": {
+          "rho0": 59.01253270831419,
+          "rho20T": 58.733875787855595,
+          "rho80": 17.96985755240788,
+          "rho100T": 54.18686856315695,
+          "BC": 60.5653941934381
+        },
+        "O_t": 60.5653941934381,
+        "O_group": "BC",
+        "D_t": 17.96985755240788,
+        "gap": 42.59553664103022,
+        "per_seed_max_minus_rho80": 42.88182756424531
+      },
+      "hopper-kinematic-legjnt-medium": {
+        "complete": true,
+        "means": {
+          "rho0": 43.60431719401532,
+          "rho20T": 42.8473284145406,
+          "rho80": 43.543879306313066,
+          "rho100T": 39.6854926692005,
+          "BC": 41.31385657841956
+        },
+        "O_t": 43.60431719401532,
+        "O_group": "rho0",
+        "D_t": 43.543879306313066,
+        "gap": 0.06043788770225689,
+        "per_seed_max_minus_rho80": 2.842550627757737
+      },
+      "walker2d-kinematic-thighjnt-hard": {
+        "complete": true,
+        "means": {
+          "rho0": 48.789443544738916,
+          "rho20T": 58.31964286084807,
+          "rho80": 64.88495133699733,
+          "rho100T": 35.731847903492636,
+          "BC": 49.79570703550682
+        },
+        "O_t": 64.88495133699733,
+        "O_group": "rho80",
+        "D_t": 64.88495133699733,
+        "gap": 0.0,
+        "per_seed_max_minus_rho80": 5.932319788978745
+      },
+      "walker2d-gravity-0.5": {
+        "complete": true,
+        "means": {
+          "rho0": 35.686967480321044,
+          "rho20T": 34.94527517617948,
+          "rho80": 36.57712414838784,
+          "rho100T": 37.02561861712648,
+          "BC": 28.736032680779214
+        },
+        "O_t": 37.02561861712648,
+        "O_group": "rho100T",
+        "D_t": 36.57712414838784,
+        "gap": 0.4484944687386445,
+        "per_seed_max_minus_rho80": 2.891872465351894
+      },
+      "hopper-morph": {
+        "complete": true,
+        "means": {
+          "rho0": 37.539153312418186,
+          "rho20T": 32.592965972797856,
+          "rho80": 12.042567002997895,
+          "rho100T": 16.5129429967232,
+          "BC": 48.801526247459144
+        },
+        "O_t": 48.801526247459144,
+        "O_group": "BC",
+        "D_t": 12.042567002997895,
+        "gap": 36.75895924446125,
+        "per_seed_max_minus_rho80": 36.75895924446125
+      }
+    },
+    "H7": 16.878376204276265,
+    "tasks_gap_ge_5": 4,
+    "decision": "continue innovation 1 (H >= 3 and >= 2 tasks with O_t - D_t >= 5)",
+    "H6": 13.564945697578766,
+    "tasks_gap_ge_5_screen": 3
+  },
+  "fixed_candidates": {
+    "rho0": {
+      "per_task": {
+        "hopper-kinematic-footjnt-medium": 75.45288873968322,
+        "walker2d-gravity-2.0": 39.36846155359073,
+        "walker2d-morph-leg-hard": 59.01253270831419,
+        "hopper-kinematic-legjnt-medium": 43.60431719401532,
+        "walker2d-kinematic-thighjnt-hard": 48.789443544738916,
+        "walker2d-gravity-0.5": 35.686967480321044,
+        "hopper-morph": 37.539153312418186
+      },
+      "mean6": 50.319101870110565
+    },
+    "rho20T": {
+      "per_task": {
+        "hopper-kinematic-footjnt-medium": 76.35068683036229,
+        "walker2d-gravity-2.0": 37.859643291192114,
+        "walker2d-morph-leg-hard": 58.733875787855595,
+        "hopper-kinematic-legjnt-medium": 42.8473284145406,
+        "walker2d-kinematic-thighjnt-hard": 58.31964286084807,
+        "walker2d-gravity-0.5": 34.94527517617948,
+        "hopper-morph": 32.592965972797856
+      },
+      "mean6": 51.50940872682969
+    },
+    "rho80": {
+      "per_task": {
+        "hopper-kinematic-footjnt-medium": 46.45033352853904,
+        "walker2d-gravity-2.0": 34.51777452999429,
+        "walker2d-morph-leg-hard": 17.96985755240788,
+        "hopper-kinematic-legjnt-medium": 43.543879306313066,
+        "walker2d-kinematic-thighjnt-hard": 64.88495133699733,
+        "walker2d-gravity-0.5": 36.57712414838784,
+        "hopper-morph": 12.042567002997895
+      },
+      "mean6": 40.657320067106575
+    },
+    "rho100T": {
+      "per_task": {
+        "hopper-kinematic-footjnt-medium": 71.40497527934727,
+        "walker2d-gravity-2.0": 37.86606956801553,
+        "walker2d-morph-leg-hard": 54.18686856315695,
+        "hopper-kinematic-legjnt-medium": 39.6854926692005,
+        "walker2d-kinematic-thighjnt-hard": 35.731847903492636,
+        "walker2d-gravity-0.5": 37.02561861712648,
+        "hopper-morph": 16.5129429967232
+      },
+      "mean6": 45.98347876672323
+    },
+    "BC": {
+      "per_task": {
+        "hopper-kinematic-footjnt-medium": 76.42376140021877,
+        "walker2d-gravity-2.0": 42.82955184631604,
+        "walker2d-morph-leg-hard": 60.5653941934381,
+        "hopper-kinematic-legjnt-medium": 41.31385657841956,
+        "walker2d-kinematic-thighjnt-hard": 49.79570703550682,
+        "walker2d-gravity-0.5": 28.736032680779214,
+        "hopper-morph": 48.801526247459144
+      },
+      "mean6": 49.94405062244642
+    }
+  },
+  "screen_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "rho80T_screening": {
+    "mean6": 46.13170593997024,
+    "otdf_mean6": 40.657320067106575,
+    "bc_mean6": 49.94405062244642,
+    "criterion1": true,
+    "tasks_at_least_otdf": 3,
+    "criterion2": false,
+    "criterion3": false,
+    "effective": false,
+    "above_rho80R_mean6": false,
+    "effective_with_rho80R": false
+  },
+  "eps0": "0.2",
+  "kappa": 3,
+  "eps0_selection": {
+    "0.05": {
+      "mean_spearman": 0.26,
+      "n": 10
+    },
+    "0.1": {
+      "mean_spearman": 0.28,
+      "n": 15
+    },
+    "0.2": {
+      "mean_spearman": 0.368,
+      "n": 25
+    },
+    "0.5": {
+      "mean_spearman": 0.26999999999999996,
+      "n": 30
+    }
+  },
+  "kappa_selection": {
+    "0": {
+      "decisions": 30,
+      "switches": 25,
+      "wrong_switches": 7,
+      "wrong_switch_rate": 0.23333333333333334,
+      "wrong_among_switches": 0.28
+    },
+    "0.5": {
+      "decisions": 30,
+      "switches": 25,
+      "wrong_switches": 7,
+      "wrong_switch_rate": 0.23333333333333334,
+      "wrong_among_switches": 0.28
+    },
+    "1": {
+      "decisions": 30,
+      "switches": 25,
+      "wrong_switches": 7,
+      "wrong_switch_rate": 0.23333333333333334,
+      "wrong_among_switches": 0.28
+    },
+    "1.5": {
+      "decisions": 30,
+      "switches": 25,
+      "wrong_switches": 8,
+      "wrong_switch_rate": 0.26666666666666666,
+      "wrong_among_switches": 0.32
+    },
+    "2": {
+      "decisions": 30,
+      "switches": 25,
+      "wrong_switches": 8,
+      "wrong_switch_rate": 0.26666666666666666,
+      "wrong_among_switches": 0.32
+    },
+    "3": {
+      "decisions": 30,
+      "switches": 24,
+      "wrong_switches": 8,
+      "wrong_switch_rate": 0.26666666666666666,
+      "wrong_among_switches": 0.3333333333333333
+    }
+  },
+  "selection_quality": {
+    "main|0.05|0": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 11.511272528646137,
+      "gain_vs_rho80_mean": 7.1475668585873855,
+      "switch_rate": 0.42857142857142855,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "main|0.05|0.5": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 11.454811674369841,
+      "gain_vs_rho80_mean": 7.204027712863682,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "main|0.05|1": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 9.898623175811334,
+      "gain_vs_rho80_mean": 8.760216211422188,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "main|0.05|1.5": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 9.898623175811334,
+      "gain_vs_rho80_mean": 8.760216211422188,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "main|0.05|2": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 9.6690527720057,
+      "gain_vs_rho80_mean": 8.989786615227823,
+      "switch_rate": 0.37142857142857144,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "main|0.05|3": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 9.6690527720057,
+      "gain_vs_rho80_mean": 8.989786615227823,
+      "switch_rate": 0.37142857142857144,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "abl1|0.05|0": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 12.946909154279883,
+      "gain_vs_rho80_mean": 5.71193023295364,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.05|0.5": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 13.535633502787004,
+      "gain_vs_rho80_mean": 5.123205884446518,
+      "switch_rate": 0.3142857142857143,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.05|1": {
+      "n": 35,
+      "accuracy": 0.14285714285714285,
+      "regret_mean": 14.460975642374581,
+      "gain_vs_rho80_mean": 4.197863744858942,
+      "switch_rate": 0.2857142857142857,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.05|1.5": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 13.977461519422105,
+      "gain_vs_rho80_mean": 4.681377867811416,
+      "switch_rate": 0.2857142857142857,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.05|2": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 13.92362833814842,
+      "gain_vs_rho80_mean": 4.735211049085104,
+      "switch_rate": 0.2571428571428571,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.05|3": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 13.8590500808066,
+      "gain_vs_rho80_mean": 4.799789306426922,
+      "switch_rate": 0.2,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "abl2|0.05|0": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 11.158201823052975,
+      "gain_vs_rho80_mean": 7.500637564180548,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "abl2|0.05|0.5": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 12.022047250613612,
+      "gain_vs_rho80_mean": 6.636792136619909,
+      "switch_rate": 0.3142857142857143,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl2|0.05|1": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 11.933757271485772,
+      "gain_vs_rho80_mean": 6.7250821157477505,
+      "switch_rate": 0.3142857142857143,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl2|0.05|1.5": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 11.8585893749199,
+      "gain_vs_rho80_mean": 6.800250012313623,
+      "switch_rate": 0.2,
+      "wrong_switch_rate": 0.0
+    },
+    "abl2|0.05|2": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 12.568975842733959,
+      "gain_vs_rho80_mean": 6.089863544499563,
+      "switch_rate": 0.17142857142857143,
+      "wrong_switch_rate": 0.0
+    },
+    "abl2|0.05|3": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 12.568975842733959,
+      "gain_vs_rho80_mean": 6.089863544499563,
+      "switch_rate": 0.17142857142857143,
+      "wrong_switch_rate": 0.0
+    },
+    "main|0.1|0": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 10.83284487136279,
+      "gain_vs_rho80_mean": 7.8259945158707325,
+      "switch_rate": 0.5714285714285714,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "main|0.1|0.5": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 11.089452353267449,
+      "gain_vs_rho80_mean": 7.569387033966075,
+      "switch_rate": 0.5714285714285714,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "main|0.1|1": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 11.072385355231205,
+      "gain_vs_rho80_mean": 7.586454032002317,
+      "switch_rate": 0.5714285714285714,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "main|0.1|1.5": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 9.832287142730989,
+      "gain_vs_rho80_mean": 8.826552244502533,
+      "switch_rate": 0.5714285714285714,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "main|0.1|2": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 9.958714696941598,
+      "gain_vs_rho80_mean": 8.700124690291924,
+      "switch_rate": 0.5428571428571428,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "main|0.1|3": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 9.958714696941598,
+      "gain_vs_rho80_mean": 8.700124690291924,
+      "switch_rate": 0.5428571428571428,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "abl1|0.1|0": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 15.631246419702777,
+      "gain_vs_rho80_mean": 3.0275929675307474,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "abl1|0.1|0.5": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 15.832569187782795,
+      "gain_vs_rho80_mean": 2.8262701994507284,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "abl1|0.1|1": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 15.832569187782795,
+      "gain_vs_rho80_mean": 2.8262701994507284,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "abl1|0.1|1.5": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 15.600247124199514,
+      "gain_vs_rho80_mean": 3.0585922630340088,
+      "switch_rate": 0.3142857142857143,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.1|2": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 16.127606850225153,
+      "gain_vs_rho80_mean": 2.5312325370083704,
+      "switch_rate": 0.2571428571428571,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "abl1|0.1|3": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 16.127606850225153,
+      "gain_vs_rho80_mean": 2.5312325370083704,
+      "switch_rate": 0.2571428571428571,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "abl2|0.1|0": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 8.990302196540076,
+      "gain_vs_rho80_mean": 9.668537190693447,
+      "switch_rate": 0.5714285714285714,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "abl2|0.1|0.5": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 9.057029630933211,
+      "gain_vs_rho80_mean": 9.601809756300312,
+      "switch_rate": 0.5714285714285714,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "abl2|0.1|1": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 9.056214153983412,
+      "gain_vs_rho80_mean": 9.60262523325011,
+      "switch_rate": 0.5428571428571428,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "abl2|0.1|1.5": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 9.056214153983412,
+      "gain_vs_rho80_mean": 9.60262523325011,
+      "switch_rate": 0.5428571428571428,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "abl2|0.1|2": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 9.413554388004409,
+      "gain_vs_rho80_mean": 9.245284999229112,
+      "switch_rate": 0.4857142857142857,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl2|0.1|3": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 9.519109298460606,
+      "gain_vs_rho80_mean": 9.139730088772914,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "main|0.2|0": {
+      "n": 35,
+      "accuracy": 0.42857142857142855,
+      "regret_mean": 3.4895900442823575,
+      "gain_vs_rho80_mean": 15.169249342951165,
+      "switch_rate": 0.8571428571428571,
+      "wrong_switch_rate": 0.2
+    },
+    "main|0.2|0.5": {
+      "n": 35,
+      "accuracy": 0.42857142857142855,
+      "regret_mean": 3.467462033670617,
+      "gain_vs_rho80_mean": 15.191377353562906,
+      "switch_rate": 0.8571428571428571,
+      "wrong_switch_rate": 0.2
+    },
+    "main|0.2|1": {
+      "n": 35,
+      "accuracy": 0.4,
+      "regret_mean": 3.917759063458856,
+      "gain_vs_rho80_mean": 14.741080323774668,
+      "switch_rate": 0.8571428571428571,
+      "wrong_switch_rate": 0.2
+    },
+    "main|0.2|1.5": {
+      "n": 35,
+      "accuracy": 0.37142857142857144,
+      "regret_mean": 4.040709917332423,
+      "gain_vs_rho80_mean": 14.618129469901099,
+      "switch_rate": 0.8571428571428571,
+      "wrong_switch_rate": 0.22857142857142856
+    },
+    "main|0.2|2": {
+      "n": 35,
+      "accuracy": 0.4,
+      "regret_mean": 3.9813692825490605,
+      "gain_vs_rho80_mean": 14.677470104684462,
+      "switch_rate": 0.8571428571428571,
+      "wrong_switch_rate": 0.22857142857142856
+    },
+    "main|0.2|3": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 4.629653543841023,
+      "gain_vs_rho80_mean": 14.029185843392499,
+      "switch_rate": 0.8285714285714286,
+      "wrong_switch_rate": 0.22857142857142856
+    },
+    "abl1|0.2|0": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 10.448311428751051,
+      "gain_vs_rho80_mean": 8.210527958482471,
+      "switch_rate": 0.6285714285714286,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "abl1|0.2|0.5": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 8.656863137200604,
+      "gain_vs_rho80_mean": 10.00197625003292,
+      "switch_rate": 0.4857142857142857,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.2|1": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 8.736670356616957,
+      "gain_vs_rho80_mean": 9.922169030616566,
+      "switch_rate": 0.45714285714285713,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.2|1.5": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 10.140670287660022,
+      "gain_vs_rho80_mean": 8.5181690995735,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.2|2": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 11.641667610341322,
+      "gain_vs_rho80_mean": 7.017171776892201,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "abl1|0.2|3": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 12.068240216316726,
+      "gain_vs_rho80_mean": 6.590599170916797,
+      "switch_rate": 0.3142857142857143,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "abl2|0.2|0": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 6.318464242960959,
+      "gain_vs_rho80_mean": 12.340375144272562,
+      "switch_rate": 0.8285714285714286,
+      "wrong_switch_rate": 0.2857142857142857
+    },
+    "abl2|0.2|0.5": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 3.938202312048438,
+      "gain_vs_rho80_mean": 14.720637075185087,
+      "switch_rate": 0.7428571428571429,
+      "wrong_switch_rate": 0.2
+    },
+    "abl2|0.2|1": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 3.8784009717416104,
+      "gain_vs_rho80_mean": 14.780438415491913,
+      "switch_rate": 0.7142857142857143,
+      "wrong_switch_rate": 0.2
+    },
+    "abl2|0.2|1.5": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 4.055204092723013,
+      "gain_vs_rho80_mean": 14.603635294510509,
+      "switch_rate": 0.6857142857142857,
+      "wrong_switch_rate": 0.2
+    },
+    "abl2|0.2|2": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 4.055204092723013,
+      "gain_vs_rho80_mean": 14.603635294510509,
+      "switch_rate": 0.6857142857142857,
+      "wrong_switch_rate": 0.2
+    },
+    "abl2|0.2|3": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 4.571829498671524,
+      "gain_vs_rho80_mean": 14.087009888561997,
+      "switch_rate": 0.6,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "main|0.5|0": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 4.315713923440117,
+      "gain_vs_rho80_mean": 14.343125463793406,
+      "switch_rate": 1.0,
+      "wrong_switch_rate": 0.3142857142857143
+    },
+    "main|0.5|0.5": {
+      "n": 35,
+      "accuracy": 0.4,
+      "regret_mean": 4.909077723246961,
+      "gain_vs_rho80_mean": 13.749761663986561,
+      "switch_rate": 0.9428571428571428,
+      "wrong_switch_rate": 0.2571428571428571
+    },
+    "main|0.5|1": {
+      "n": 35,
+      "accuracy": 0.42857142857142855,
+      "regret_mean": 4.723200046246074,
+      "gain_vs_rho80_mean": 13.935639340987448,
+      "switch_rate": 0.8857142857142857,
+      "wrong_switch_rate": 0.22857142857142856
+    },
+    "main|0.5|1.5": {
+      "n": 35,
+      "accuracy": 0.4857142857142857,
+      "regret_mean": 4.332309264082771,
+      "gain_vs_rho80_mean": 14.326530123150752,
+      "switch_rate": 0.8285714285714286,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "main|0.5|2": {
+      "n": 35,
+      "accuracy": 0.4,
+      "regret_mean": 5.268461669575931,
+      "gain_vs_rho80_mean": 13.390377717657591,
+      "switch_rate": 0.7428571428571429,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "main|0.5|3": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 6.255156544511128,
+      "gain_vs_rho80_mean": 12.403682842722395,
+      "switch_rate": 0.6285714285714286,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "abl1|0.5|0": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 12.220775173145189,
+      "gain_vs_rho80_mean": 6.438064214088334,
+      "switch_rate": 0.6571428571428571,
+      "wrong_switch_rate": 0.22857142857142856
+    },
+    "abl1|0.5|0.5": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 14.339230514124345,
+      "gain_vs_rho80_mean": 4.3196088731091775,
+      "switch_rate": 0.5428571428571428,
+      "wrong_switch_rate": 0.22857142857142856
+    },
+    "abl1|0.5|1": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 14.253699854314036,
+      "gain_vs_rho80_mean": 4.405139532919487,
+      "switch_rate": 0.4857142857142857,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "abl1|0.5|1.5": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 14.493613964701598,
+      "gain_vs_rho80_mean": 4.1652254225319245,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.5|2": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 14.493613964701598,
+      "gain_vs_rho80_mean": 4.1652254225319245,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "abl1|0.5|3": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 13.38901418459581,
+      "gain_vs_rho80_mean": 5.269825202637713,
+      "switch_rate": 0.2857142857142857,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "abl2|0.5|0": {
+      "n": 35,
+      "accuracy": 0.37142857142857144,
+      "regret_mean": 6.478457569643563,
+      "gain_vs_rho80_mean": 12.18038181758996,
+      "switch_rate": 0.9714285714285714,
+      "wrong_switch_rate": 0.34285714285714286
+    },
+    "abl2|0.5|0.5": {
+      "n": 35,
+      "accuracy": 0.37142857142857144,
+      "regret_mean": 5.602892655504797,
+      "gain_vs_rho80_mean": 13.055946731728726,
+      "switch_rate": 0.9428571428571428,
+      "wrong_switch_rate": 0.3142857142857143
+    },
+    "abl2|0.5|1": {
+      "n": 35,
+      "accuracy": 0.4,
+      "regret_mean": 5.6459625767111445,
+      "gain_vs_rho80_mean": 13.012876810522378,
+      "switch_rate": 0.8857142857142857,
+      "wrong_switch_rate": 0.2857142857142857
+    },
+    "abl2|0.5|1.5": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 5.9140288985099945,
+      "gain_vs_rho80_mean": 12.744810488723529,
+      "switch_rate": 0.7428571428571429,
+      "wrong_switch_rate": 0.2
+    },
+    "abl2|0.5|2": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 5.309196912532337,
+      "gain_vs_rho80_mean": 13.349642474701186,
+      "switch_rate": 0.6571428571428571,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "abl2|0.5|3": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 7.112775827860325,
+      "gain_vs_rho80_mean": 11.546063559373197,
+      "switch_rate": 0.5142857142857142,
+      "wrong_switch_rate": 0.11428571428571428
+    },
+    "fixed_50|None|0": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 13.32245529484331,
+      "gain_vs_rho80_mean": 5.336384092390212,
+      "switch_rate": 0.6571428571428571,
+      "wrong_switch_rate": 0.2571428571428571
+    },
+    "fixed_50|None|0.5": {
+      "n": 35,
+      "accuracy": 0.17142857142857143,
+      "regret_mean": 14.34265717306075,
+      "gain_vs_rho80_mean": 4.3161822141727715,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "fixed_50|None|1": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 13.417913383071433,
+      "gain_vs_rho80_mean": 5.240926004162089,
+      "switch_rate": 0.3142857142857143,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "fixed_50|None|1.5": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 13.029748898344353,
+      "gain_vs_rho80_mean": 5.62909048888917,
+      "switch_rate": 0.2571428571428571,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "fixed_50|None|2": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 15.901539283260592,
+      "gain_vs_rho80_mean": 2.757300103972932,
+      "switch_rate": 0.17142857142857143,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "fixed_50|None|3": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 18.062041500838617,
+      "gain_vs_rho80_mean": 0.5967978863949024,
+      "switch_rate": 0.08571428571428572,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "fixed_100|None|0": {
+      "n": 35,
+      "accuracy": 0.2,
+      "regret_mean": 10.201948503621777,
+      "gain_vs_rho80_mean": 8.456890883611745,
+      "switch_rate": 0.7428571428571429,
+      "wrong_switch_rate": 0.2571428571428571
+    },
+    "fixed_100|None|0.5": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 10.645190150026435,
+      "gain_vs_rho80_mean": 8.013649237207087,
+      "switch_rate": 0.4857142857142857,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "fixed_100|None|1": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 9.88145788044084,
+      "gain_vs_rho80_mean": 8.777381506792683,
+      "switch_rate": 0.4,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "fixed_100|None|1.5": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 10.563912015113361,
+      "gain_vs_rho80_mean": 8.09492737212016,
+      "switch_rate": 0.34285714285714286,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "fixed_100|None|2": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 11.4890071290806,
+      "gain_vs_rho80_mean": 7.1698322581529235,
+      "switch_rate": 0.2857142857142857,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "fixed_100|None|3": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 13.434108805986364,
+      "gain_vs_rho80_mean": 5.224730581247158,
+      "switch_rate": 0.22857142857142856,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "fixed_200|None|0": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 8.981934554600677,
+      "gain_vs_rho80_mean": 9.676904832632845,
+      "switch_rate": 0.8285714285714286,
+      "wrong_switch_rate": 0.22857142857142856
+    },
+    "fixed_200|None|0.5": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 9.224959075307318,
+      "gain_vs_rho80_mean": 9.433880311926206,
+      "switch_rate": 0.6,
+      "wrong_switch_rate": 0.14285714285714285
+    },
+    "fixed_200|None|1": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 7.927889146252698,
+      "gain_vs_rho80_mean": 10.730950240980823,
+      "switch_rate": 0.5142857142857142,
+      "wrong_switch_rate": 0.08571428571428572
+    },
+    "fixed_200|None|1.5": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 10.45265631494002,
+      "gain_vs_rho80_mean": 8.2061830722935,
+      "switch_rate": 0.37142857142857144,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "fixed_200|None|2": {
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "regret_mean": 11.83756155523804,
+      "gain_vs_rho80_mean": 6.821277831995483,
+      "switch_rate": 0.2571428571428571,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "fixed_200|None|3": {
+      "n": 35,
+      "accuracy": 0.2571428571428571,
+      "regret_mean": 13.68390332585802,
+      "gain_vs_rho80_mean": 4.974936061375501,
+      "switch_rate": 0.2,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "fixed_1000|None|0": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 5.77603622452687,
+      "gain_vs_rho80_mean": 12.882803162706653,
+      "switch_rate": 0.8857142857142857,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "fixed_1000|None|0.5": {
+      "n": 35,
+      "accuracy": 0.34285714285714286,
+      "regret_mean": 7.181678304530904,
+      "gain_vs_rho80_mean": 11.477161082702619,
+      "switch_rate": 0.8571428571428571,
+      "wrong_switch_rate": 0.17142857142857143
+    },
+    "fixed_1000|None|1": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 9.372384560394606,
+      "gain_vs_rho80_mean": 9.286454826838916,
+      "switch_rate": 0.5428571428571428,
+      "wrong_switch_rate": 0.05714285714285714
+    },
+    "fixed_1000|None|1.5": {
+      "n": 35,
+      "accuracy": 0.3142857142857143,
+      "regret_mean": 8.46714132899503,
+      "gain_vs_rho80_mean": 10.191698058238492,
+      "switch_rate": 0.42857142857142855,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "fixed_1000|None|2": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 11.564709186177607,
+      "gain_vs_rho80_mean": 7.094130201055914,
+      "switch_rate": 0.3142857142857143,
+      "wrong_switch_rate": 0.02857142857142857
+    },
+    "fixed_1000|None|3": {
+      "n": 35,
+      "accuracy": 0.22857142857142856,
+      "regret_mean": 12.919570880330099,
+      "gain_vs_rho80_mean": 5.739268506903424,
+      "switch_rate": 0.2,
+      "wrong_switch_rate": 0.02857142857142857
+    }
+  },
+  "SEL_means": {
+    "hopper-kinematic-footjnt-medium": 76.69399322819996,
+    "walker2d-gravity-2.0": 38.0127377288907,
+    "walker2d-morph-leg-hard": 59.18125265450791,
+    "hopper-kinematic-legjnt-medium": 42.883916507457414,
+    "walker2d-kinematic-thighjnt-hard": 52.1352187965825,
+    "walker2d-gravity-0.5": 36.57712414838784,
+    "hopper-morph": 48.70654524535854
+  },
+  "SEL_mean7": 50.59868404419784,
+  "SEL_screening": {
+    "mean6": 50.91404051067105,
+    "otdf_mean6": 40.657320067106575,
+    "bc_mean6": 49.94405062244642,
+    "criterion1": true,
+    "tasks_at_least_otdf": 4,
+    "criterion2": true,
+    "criterion3": true,
+    "effective": true
+  },
+  "iqlcal_descriptive": {
+    "hopper-kinematic-footjnt-medium": {
+      "source_job": "j014c_a_hopfootm",
+      "per_seed": {
+        "3129": 78.90549052457945,
+        "3130": 79.46410832480834,
+        "3131": 76.90127802134302,
+        "3132": 80.40050130948286,
+        "3133": 78.6998319128448
+      },
+      "mean": 78.8742420186117,
+      "sd": 1.2846587066993576,
+      "minus_T": 4.542044993775366
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "source_job": "j014c_b_hoplegm",
+      "per_seed": {
+        "3129": 39.971921339441835,
+        "3130": 42.70483040364255,
+        "3131": 41.53146762933852,
+        "3132": 42.47248003050869,
+        "3133": 39.48714654084025
+      },
+      "mean": 41.23356918875437,
+      "sd": 1.4517231552516683,
+      "minus_T": 1.185940986859336
+    }
+  }
+}

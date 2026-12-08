@@ -1,7 +1,7 @@
 # 研究背景（给每次新开的 Claude 会话）
 
 > 自动循环里的每个 Claude 定时会话都是全新的，不记得之前的对话。这份文件提供**不常变化的背景**和**去哪里找最新状态**。
-> 信息冲突时，以“研究进度记录”文档为准，这份文件次之。最后核对：2026-11-21（主研究对话更新第 4 节：j007、j008 结论，j009 登记）。
+> 信息冲突时，以“研究进度记录”文档为准，这份文件次之。最后核对：2026-12-08（主研究对话更新第 4 节：j013–j016 结果与判定）。
 
 ## 1. 去哪里看最新状态（每次唤醒都要看）
 
@@ -29,18 +29,15 @@
 - **第二阶段对照 OTDF**（research/PLAN.md 第一节第二阶段目标）：在本项目同一套设置下复现的 OTDF（官方算法代码不改）是主要对照；筛查看 6 个任务上的三条标准，有效的候选须用新种子（3134 及以后）确认。
 - 已放弃或已否定的方向（详见 analysis/ 与 research/LOOP_LOG.md）：IQL_BELLMAN_FB；覆盖缺口源数据选择；源状态 + 目标环境正确动作；残差动力学模型（V19）；源数据预训练动力学模型作为创新点二的依据（V20 不确认）；逐行区分源数据的 DCBC/QDCBC、覆盖门控、价值函数引导（j004–j006 否定）；近邻加采样 PB25/PB50、任务级源权重 SEL（j007、j008）；BCMIXN（j009 否定）。W50N 在 j011 按登记规则确认（差距小于 1 SE），第二阶段改为对照 OTDF。
 
-## 4. 进行中（截至 2026-11-27）：自适应源数据批次（j013–j016，登记见 research/PLAN.md）
+## 4. 当前状态（截至 2026-12-08）：自适应源数据批次（j013–j016）已全部完成
 
-- 代码：公共代码在 methods/adaptive_source/src/（OTDF 官方文件为提交 41e2e62 的 LF 原始字节；精简 d4rl 1.1；OTDFTiered 子类只覆盖 train()；j011 的 BC worker 只加了保存模型），任务目录由 methods/adaptive_source/build_jobs.py 生成，各任务的公共文件逐字节相同（FROZEN.json 记录 shared_files_digest）。分析脚本 analysis_tools/j014_matrix.py（按 PLAN 登记规则计算门槛、κ/ε₀、选择正确率与遗憾、SEL 与 ρ80T 的筛查判定）。
-- jobs/ 里现在只有两个任务，服务器恢复后 relay 会自动运行：
-  - **j013_adapt_preflight**（1 卡，≤ 8 小时）：哈希核对；**OT 代价在服务器端计算**（本次会话连不到实验室电脑，没有在本地计算；需要服务器上能导入 jax/ott-jax 的 Python，任务环境 offdynamics38 或同级 conda 环境 otdf_ot，没有就在 PREFLIGHT.json 里报告受阻、退出码非 0）；支撑统计；单元测试 a–d；7 任务×全部组别冒烟；6 进程吞吐与 j014 拆分建议；归一化对照。
-  - **j015a_dyn_models**（1 卡，≤ 16 小时，可与 j013 同时跑）：7 任务×种子 3129–3133 的动力学集成与 H*。
-- staging/（relay 不扫）：
-  - staging/j014/：35 个 j014_s<种子>_<任务>（种子在前，先跑完 3129 的 7 个任务）+ j014c_iqlcal。**j013 的 PREFLIGHT.json all_passed 为 true 之后**才整体移入 jobs/（按 j013 的估时可先改 job.json 的 max_hours；若 j013 建议拆分，用 build_jobs.py --j014-layout split 重新生成，再同步重新生成 j015b/j016 的配置）。
-  - staging/j015b_offline_select：全部 j014 完成且 j015a 完成后移入 jobs/。
-  - staging/j016_sim_check：与 j015b 同时或之后移入 jobs/（会等 j015b 完成后再做比较，最多等 10 小时）。
-- j013 若需重跑（例如 OT 环境缺失、装好后），新任务名用 j013b_adapt_preflight / j013c_adapt_preflight（下游任务按这个顺序寻找已通过的预检）；j015a 重跑用 j015a2_dyn_models / j015a3_dyn_models，j015b 重跑用 j015b2_offline_select。
-- 判定：全部 j014 结束后运行 `python analysis_tools/j014_matrix.py`（门槛与 ρ80T）；j015b/j016 完成后再运行一次（κ、ε₀、SEL）。判定只用 PLAN 中登记的规则。
+- 代码：公共代码在 methods/adaptive_source/src/（OTDF 官方文件为提交 41e2e62 的 LF 原始字节；精简 d4rl 1.1；OTDFTiered 子类只覆盖 train()；j011 的 BC worker 只加了保存模型），任务目录由 methods/adaptive_source/build_jobs.py 生成，各任务的公共文件逐字节相同（FROZEN.json 记录 shared_files_digest）。
+- 运行情况（结果提交 5c21808）：预检 j013c（51/51 通过）、动力学模型 j015a2、j014 候选回报矩阵 35 个任务、j014c_a/b（IQL 计分核对）、j015b2 离线选择、j016b 仿真核对全部完成。j014 中 s3131 Hopper 腿关节、s3131 Walker 重力 0.5、s3133 Hopper 腿关节失败后按组补跑，j014r_collect 回收了原任务中已完成的组。
+- 合并与判定：运行 `python analysis_tools/j014_merge.py --repo .`，它检查 7 任务 × 7 组 × 5 种子每格恰好一次，输出 analysis/j014_matrix_merged.json 和 analysis/j014_layout.json。**不要单独运行 analysis_tools/j014_matrix.py**，它按原任务名找结果，会把补跑和回收的格子当成缺失。完整分析见 analysis/j013_j016_adaptive_source.md。
+- 登记规则下的判定：门槛 H = 16.88，4 个任务 O_t − D_t ≥ 5，继续创新点一。ε₀ = 0.2，κ = 3（没有一档 κ 的错误切换率 ≤ 20%，按规则取 3）。SEL 筛查有效（6 任务平均 50.91 > OTDF 40.66，4 个任务 ≥ OTDF，≥ BC 49.94），须用新种子 3134 及以后确认。ρ80T 筛查无效（46.13，只有 3 个任务 ≥ OTDF，低于 BC 和 ρ80R 的 49.37）。
+- 需要记住的描述性结果：固定 ρ0 也满足三条标准，固定 ρ20T 的 6 任务平均（51.51）高于 SEL，SEL 只比 T 高 0.44。ε₀ = 0.2 时 walker 四个任务的 H* 只有 0–7 步。去掉支撑截断后改选和增益大幅下降，SEL 的作用主要来自支撑截断。(s,a) 近邻层在 6 个任务上只有 0–284 行。
+- 下一步待用户决定：是否登记 SEL 的确认实验（新种子 3134 及以后，ε₀、κ、截断方式冻结），以及创新点二的方向。用户 2026-12-08 要求暂不写新的实验。
+- 残留状态（不用处理）：jobs/ 里没有需要运行的任务。staging/ 里的 j015b_offline_select、j016_sim_check 是旧定义，已由 j015b2、j016b 取代，不要再移入 jobs/。results/j014c_iqlcal 显示 queued，但该任务已拆为 j014c_a/b，目录不在 jobs/ 里。j010b_survey_walker 仍显示 waiting_approval，它已被 r2 取代，不需要授权。
 
 ## 5. 合作约定与实验规范（来自研究进度记录，结合自动循环做了调整）
 
