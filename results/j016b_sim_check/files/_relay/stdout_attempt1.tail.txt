@@ -1,0 +1,99 @@
+[auto_runner] start 2026-12-07T21:59:13+08:00 host=<HOSTNAME> attempt=1 CUDA_VISIBLE_DEVICES=2 maxsec=43200
+[auto_runner] python=~/conda-envs/offdynamics38/bin/python
+[asrc] job=j016b_sim_check CUDA_VISIBLE_DEVICES=2
+[j016b_sim_check 2026-12-07T14:01:35Z] sim pending 29 running 6 done 0 failed 0
+[j016b_sim_check 2026-12-07T14:02:35Z] sim pending 29 running 6 done 0 failed 0
+[j016b_sim_check 2026-12-07T14:03:35Z] sim pending 29 running 6 done 0 failed 0
+[j016b_sim_check 2026-12-07T14:04:56Z] sim pending 28 running 6 done 1 failed 0
+[j016b_sim_check 2026-12-07T14:06:36Z] sim pending 24 running 6 done 5 failed 0
+[j016b_sim_check 2026-12-07T14:07:37Z] sim pending 23 running 6 done 6 failed 0
+[j016b_sim_check 2026-12-07T14:08:57Z] sim pending 21 running 6 done 8 failed 0
+[j016b_sim_check 2026-12-07T14:09:57Z] sim pending 19 running 6 done 10 failed 0
+[j016b_sim_check 2026-12-07T14:10:57Z] sim pending 19 running 6 done 10 failed 0
+[j016b_sim_check 2026-12-07T14:11:57Z] sim pending 18 running 6 done 11 failed 0
+[j016b_sim_check 2026-12-07T14:13:08Z] sim pending 16 running 6 done 13 failed 0
+[j016b_sim_check 2026-12-07T14:14:08Z] sim pending 15 running 6 done 14 failed 0
+[j016b_sim_check 2026-12-07T14:16:09Z] sim pending 10 running 6 done 19 failed 0
+[j016b_sim_check 2026-12-07T14:17:09Z] sim pending 9 running 6 done 20 failed 0
+[j016b_sim_check 2026-12-07T14:18:09Z] sim pending 9 running 6 done 20 failed 0
+[j016b_sim_check 2026-12-07T14:19:10Z] sim pending 9 running 6 done 20 failed 0
+[j016b_sim_check 2026-12-07T14:20:10Z] sim pending 8 running 6 done 21 failed 0
+[j016b_sim_check 2026-12-07T14:21:30Z] sim pending 5 running 6 done 24 failed 0
+[j016b_sim_check 2026-12-07T14:22:31Z] sim pending 3 running 6 done 26 failed 0
+[j016b_sim_check 2026-12-07T14:23:52Z] sim pending 2 running 6 done 27 failed 0
+[j016b_sim_check 2026-12-07T14:24:53Z] sim pending 0 running 6 done 29 failed 0
+[j016b_sim_check 2026-12-07T14:25:53Z] sim pending 0 running 3 done 32 failed 0
+[j016b_sim_check 2026-12-07T14:26:53Z] sim pending 0 running 1 done 34 failed 0
+# j016_sim_check：仿真器短时真实回报核对（仅分析，选择过程不使用）
+
+## 模型估计相对真实短时回报的误差（模型均值 − 真实，原始回报单位）
+
+|口径|ε₀|平均误差|平均绝对误差|n|
+|---|---|---|---|---|
+|abl1|0.05|-0.00|0.01|175|
+|abl1|0.1|0.01|0.04|175|
+|abl1|0.2|0.01|0.09|175|
+|abl1|0.5|-0.35|0.61|175|
+|abl2|0.05|-0.22|0.22|175|
+|abl2|0.1|-1.24|1.24|175|
+|abl2|0.2|-5.23|5.23|175|
+|abl2|0.5|-24.09|24.09|175|
+|fixed_1000|None|-432.32|490.02|175|
+|fixed_100|None|-3.52|11.91|175|
+|fixed_200|None|-31.32|42.07|175|
+|fixed_50|None|1.06|3.34|175|
+|main|0.05|-0.45|0.45|175|
+|main|0.1|-2.09|2.09|175|
+|main|0.2|-7.56|7.56|175|
+|main|0.5|-30.52|30.53|175|
+
+## 短时真实回报与 Last5 的 Spearman 相关（候选间，按任务×种子平均）
+
+- H = 1：0.140
+- H = 2：0.860
+- H = 4：0.300
+- H = 5：0.140
+- H = 6：0.283
+- H = 7：0.350
+- H = 8：-0.267
+- H = 9：0.400
+- H = 10：0.029
+- H = 11：0.750
+- H = 14：0.900
+- H = 16：0.600
+- H = 18：0.200
+- H = 19：0.233
+- H = 20：-0.500
+- H = 21：-0.050
+- H = 22：-0.400
+- H = 23：0.000
+- H = 24：-0.700
+- H = 26：-0.167
+- H = 30：0.467
+- H = 36：-0.800
+- H = 37：-0.300
+- H = 39：-0.500
+- H = 40：-1.000
+- H = 41：0.100
+- H = 44：0.350
+- H = 46：-0.300
+- H = 48：0.300
+- H = 49：-0.300
+- H = 50：0.046
+- H = 54：0.450
+- H = 59：0.300
+- H = 87：0.600
+- H = 89：0.000
+- H = 90：-0.600
+- H = 92：-0.200
+- H = 94：0.700
+- H = 97：0.300
+- H = 100：0.146
+- H = 200：0.420
+- H = 1000：0.700
+
+H*、偏离程度与评估误差的关系见 COMPARISON.json 的 rows（每行：任务、种子、候选、口径、H、模型估计、真实短时回报、误差、偏离程度、Last5）。
+总耗时 0.88 小时。
+
+[asrc] exit code 0
+[auto_runner] end 2026-12-07T22:52:15+08:00 rc=0

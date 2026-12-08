@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-07T14:51:31Z",
+  "phase": "select",
+  "pending": 0,
+  "running": 2,
+  "done": 33,
+  "failed": 0,
+  "memory_used": 0.49750572015228556,
+  "progress": {
+    "select_hopmorph_s3132": "starting",
+    "select_hopmorph_s3133": "starting"
+  }
+}

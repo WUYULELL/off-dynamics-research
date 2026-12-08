@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-07T14:26:53Z",
+  "phase": "sim",
+  "pending": 0,
+  "running": 1,
+  "done": 34,
+  "failed": 0,
+  "memory_used": 0.5167950216934196,
+  "progress": {
+    "sim_hopmorph_s3132": "starting"
+  }
+}

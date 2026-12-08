@@ -1,0 +1,68 @@
+[auto_runner] start 2026-12-07T21:59:00+08:00 host=<HOSTNAME> attempt=1 CUDA_VISIBLE_DEVICES=1 maxsec=28800
+[auto_runner] python=~/conda-envs/offdynamics38/bin/python
+[asrc] job=j015b2_offline_select CUDA_VISIBLE_DEVICES=1
+[j015b2_offline_select 2026-12-07T14:01:35Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:02:36Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:03:36Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:04:36Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:05:36Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:06:36Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:07:37Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:08:37Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:09:37Z] select pending 29 running 6 done 0 failed 0
+[j015b2_offline_select 2026-12-07T14:10:48Z] select pending 26 running 6 done 3 failed 0
+[j015b2_offline_select 2026-12-07T14:11:58Z] select pending 23 running 6 done 6 failed 0
+[j015b2_offline_select 2026-12-07T14:12:58Z] select pending 23 running 6 done 6 failed 0
+[j015b2_offline_select 2026-12-07T14:13:58Z] select pending 23 running 6 done 6 failed 0
+[j015b2_offline_select 2026-12-07T14:14:59Z] select pending 23 running 6 done 6 failed 0
+[j015b2_offline_select 2026-12-07T14:16:19Z] select pending 21 running 6 done 8 failed 0
+[j015b2_offline_select 2026-12-07T14:17:19Z] select pending 21 running 6 done 8 failed 0
+[j015b2_offline_select 2026-12-07T14:18:19Z] select pending 19 running 6 done 10 failed 0
+[j015b2_offline_select 2026-12-07T14:19:20Z] select pending 19 running 6 done 10 failed 0
+[j015b2_offline_select 2026-12-07T14:20:20Z] select pending 19 running 6 done 10 failed 0
+[j015b2_offline_select 2026-12-07T14:21:20Z] select pending 19 running 6 done 10 failed 0
+[j015b2_offline_select 2026-12-07T14:22:42Z] select pending 17 running 6 done 12 failed 0
+[j015b2_offline_select 2026-12-07T14:23:43Z] select pending 17 running 6 done 12 failed 0
+[j015b2_offline_select 2026-12-07T14:24:43Z] select pending 17 running 6 done 12 failed 0
+[j015b2_offline_select 2026-12-07T14:25:43Z] select pending 17 running 6 done 12 failed 0
+[j015b2_offline_select 2026-12-07T14:27:25Z] select pending 14 running 6 done 15 failed 0
+[j015b2_offline_select 2026-12-07T14:28:26Z] select pending 13 running 6 done 16 failed 0
+[j015b2_offline_select 2026-12-07T14:29:36Z] select pending 12 running 6 done 17 failed 0
+[j015b2_offline_select 2026-12-07T14:30:36Z] select pending 11 running 6 done 18 failed 0
+[j015b2_offline_select 2026-12-07T14:31:36Z] select pending 11 running 6 done 18 failed 0
+[j015b2_offline_select 2026-12-07T14:32:36Z] select pending 11 running 6 done 18 failed 0
+[j015b2_offline_select 2026-12-07T14:33:36Z] select pending 10 running 6 done 19 failed 0
+[j015b2_offline_select 2026-12-07T14:34:37Z] select pending 10 running 6 done 19 failed 0
+[j015b2_offline_select 2026-12-07T14:35:37Z] select pending 9 running 6 done 20 failed 0
+[j015b2_offline_select 2026-12-07T14:36:37Z] select pending 9 running 6 done 20 failed 0
+[j015b2_offline_select 2026-12-07T14:37:37Z] select pending 9 running 6 done 20 failed 0
+[j015b2_offline_select 2026-12-07T14:38:48Z] select pending 7 running 6 done 22 failed 0
+[j015b2_offline_select 2026-12-07T14:39:48Z] select pending 7 running 6 done 22 failed 0
+[j015b2_offline_select 2026-12-07T14:41:09Z] select pending 5 running 6 done 24 failed 0
+[j015b2_offline_select 2026-12-07T14:42:09Z] select pending 5 running 6 done 24 failed 0
+[j015b2_offline_select 2026-12-07T14:43:09Z] select pending 5 running 6 done 24 failed 0
+[j015b2_offline_select 2026-12-07T14:44:09Z] select pending 4 running 6 done 25 failed 0
+[j015b2_offline_select 2026-12-07T14:45:10Z] select pending 3 running 6 done 26 failed 0
+[j015b2_offline_select 2026-12-07T14:46:10Z] select pending 3 running 6 done 26 failed 0
+[j015b2_offline_select 2026-12-07T14:47:30Z] select pending 2 running 6 done 27 failed 0
+[j015b2_offline_select 2026-12-07T14:48:30Z] select pending 1 running 6 done 28 failed 0
+[j015b2_offline_select 2026-12-07T14:49:30Z] select pending 0 running 5 done 30 failed 0
+[j015b2_offline_select 2026-12-07T14:50:31Z] select pending 0 running 3 done 32 failed 0
+[j015b2_offline_select 2026-12-07T14:51:31Z] select pending 0 running 2 done 33 failed 0
+# j015b_offline_select：基于动力学模型的离线选择（不读任何真实回报）
+
+候选 ['rho0', 'rho20T', 'rho80', 'rho100T', 'BC']，默认 rho80；κ ∈ [0, 0.5, 1, 1.5, 2, 3]；截断口径 main / abl1 / abl2（每档 ε₀）与固定步长 [50, 100, 200, 1000]。
+
+## 主口径各 (ε₀, κ) 的改选次数（35 个任务×种子）
+
+|ε₀|κ=0|κ=0.5|κ=1|κ=1.5|κ=2|κ=3|
+|---|---|---|---|---|---|---|
+|0.05|15|14|14|14|13|13|
+|0.1|20|20|20|20|19|19|
+|0.2|30|30|30|30|30|29|
+|0.5|35|33|31|29|26|22|
+
+SELECTION.json 的 SHA-256 记在 SELECTION_SHA256.json。总耗时 0.88 小时。
+
+[asrc] exit code 0
+[auto_runner] end 2026-12-07T22:51:52+08:00 rc=0

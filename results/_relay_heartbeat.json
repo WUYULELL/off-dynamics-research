@@ -1,10 +1,7 @@
 {
-  "time": "2026-12-07T21:59:13+08:00",
-  "time_epoch": 1796651953,
-  "running": [
-    "j015b2_offline_select",
-    "j016b_sim_check"
-  ],
+  "time": "2026-12-08T10:06:49+08:00",
+  "time_epoch": 1796695609,
+  "running": [],
   "pending": [
     "j010b_survey_walker"
   ]
