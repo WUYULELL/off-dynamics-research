@@ -1,0 +1,14 @@
+{
+  "job_id": "j017b_walklegh_walkg05_s3129",
+  "attempts": 0,
+  "history": [
+    {
+      "time": "2026-12-09T16:02:40+08:00",
+      "state": "waiting_gpu",
+      "note": "没有满足条件的 GPU（利用率<60%、显存<75%）"
+    }
+  ],
+  "state": "waiting_gpu",
+  "note": "没有满足条件的 GPU（利用率<60%、显存<75%）",
+  "updated_at": "2026-12-09T16:02:40+08:00"
+}
