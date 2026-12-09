@@ -67,8 +67,9 @@
 ## 7. 组合A：叠加开源方法（2026-12-09 起，主研究对话）
 
 - 用户 2026-12-08 决定改走“叠加已开源方法”的路线，研究问题不变，要求按新方法重新设计代码、最终在服务器上运行（取代第 4 节“暂不写新的实验”）。第一个组合 = OTDF（基准）+ SynthER 目标数据扩增 + Co-teaching 双网络小损失筛选源样本。
-- 代码：methods/combo_a/（README 说明各文件）；登记见 research/PLAN.md 的 j017 条目；合并判定 `python analysis_tools/j017_merge.py --repo .`。
-- 任务状态：jobs/j017_comboa_smoke（冒烟，约 0.5 小时）；staging/j017a_* 共 18 个筛查任务（6 个任务 × 种子 3129–3131，用户 12-09 要求 3 个种子），等冒烟通过、用户同意后再移入 jobs/。
+- 代码：methods/combo_a/（README 说明各文件）；登记见 research/PLAN.md 的 j017 条目及两条补记；合并判定 `python analysis_tools/j017_merge.py --repo . --stage pre`（预实验后）和 `--stage screen`（扩大筛查后）。
+- 任务状态：jobs/j017_comboa_smoke（冒烟，约 0.5 小时）；staging/j017b_* 共 4 个预实验任务包（种子 3129，组 otdf、otdf_s、otdf_c、otdf_sc，4 张卡同时跑约 15 小时），等冒烟通过、用户同意后再移入 jobs/。j017a（18 个筛查任务包）已撤回，未运行。预实验后按 PLAN 补记二的规则决定是否生成 j017c（种子 3130）。
+- 组合A的判定只用两条标准：6 任务均分高于 otdf；至少 4 个任务不低于 otdf。用户 12-09 去掉了“不低于 BC”这一条，BC 只作参考。
 - 需要记住的实现事实：官方 OTDF 的 actor 损失是 (B,1) × (B,) 广播，均值 = mean(exp_adv) × mean(bc)，策略实际上是对“OT 筛选后的源样本 + 目标样本”做不加权的 BC，critic 只起缩放作用。这能解释 OTDF 在源数据有害任务上的大幅下降。组合A的 co-teaching 因此也作用于 actor 使用的源样本行；otdf_fix 组单独测改正广播的影响（诊断，不是候选）。
 
 ## 交接（2026-11-21）

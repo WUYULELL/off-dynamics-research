@@ -1,0 +1,91 @@
+{
+  "job": "j017b_hopfootm_walkthih_s3129",
+  "kind": "pilot",
+  "stage": "pre",
+  "tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-kinematic-thighjnt-hard"
+  ],
+  "seeds": [
+    3129
+  ],
+  "seed_origin": 3129,
+  "groups": [
+    {
+      "name": "otdf_s",
+      "proportion": 0.8,
+      "synth": {
+        "ratio": 0.5
+      }
+    },
+    {
+      "name": "otdf_c",
+      "proportion": 0.8,
+      "coteach": {
+        "forget_rate": 0.8,
+        "ramp_steps": 100000
+      }
+    },
+    {
+      "name": "otdf_sc",
+      "proportion": 0.8,
+      "synth": {
+        "ratio": 0.5
+      },
+      "coteach": {
+        "forget_rate": 0.8,
+        "ramp_steps": 100000
+      }
+    }
+  ],
+  "train": {
+    "steps": 1000000,
+    "eval_every": 10000,
+    "eval_episodes": 10,
+    "save_last": 5,
+    "eval_max_steps": 1000
+  },
+  "synther": {
+    "steps": 100000,
+    "batch": 256,
+    "lr": 0.0003,
+    "width": 1024,
+    "depth": 6,
+    "num_samples": 1000000,
+    "sample_steps": 128,
+    "sample_batch": 100000,
+    "diag": {
+      "memo_samples": 5000,
+      "sim_samples": 1000
+    }
+  },
+  "preflight_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-kinematic-thighjnt-hard"
+  ],
+  "reference": {
+    "hopper-kinematic-footjnt-medium": {
+      "3129": {
+        "BC": 76.25259377756689,
+        "rho0": 77.57925130978943,
+        "rho80": 39.18084004129894
+      }
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "3129": {
+        "BC": 46.94721746347274,
+        "rho0": 42.37057244834081,
+        "rho80": 70.6619500476922
+      }
+    }
+  },
+  "max_per_gpu": 6,
+  "mem_limit": 0.75,
+  "mem_estimate_gb": {
+    "train": 3.0,
+    "synther": 3.5
+  },
+  "external_retry_max": 3,
+  "launch_gap_seconds": 20,
+  "oom_cooldown_seconds": 300
+}

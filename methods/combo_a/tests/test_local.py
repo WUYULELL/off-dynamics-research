@@ -8,7 +8,11 @@
 3. the launcher's scheduling with fake workers: dependency on the SynthER stage, one run killed by SIGKILL and
    retried, one code error (not retried, dependants unaffected), one SynthER failure blocking its dependants,
    resume after a restart, and summarize.py on the results;
-4. analysis_tools/j017_merge.py on fake summaries (complete -> verdict, incomplete -> exit code 2).
+4. analysis_tools/j017_merge.py on fake summaries laid out like the real jobs: the three pre-experiment outcomes
+   (expand with otdf_sc, expand with a single module, no expansion), the two-seed screening verdict, exit code 2 on
+   a missing summary and exit code 3 when screening is asked for after a no-expansion verdict;
+5. build_jobs.build_stage for both stages into a temporary folder: four single-GPU jobs each, the launcher's run list
+   (two SynthER + six training runs, or six official OTDF runs), j014 references and MANIFEST hashes.
 """
 import ast
 import json
@@ -214,30 +218,119 @@ def check_launcher():
         shutil.rmtree(str(tmp), ignore_errors=True)
 
 
+def _fake_stage(root, prefix, seed, value):
+    """One summary per job, laid out like build_jobs.stage_packs: three pairs x module groups, six tasks x otdf."""
+    sys.path.insert(0, str(HERE.parent))
+    import build_jobs
+    ref = dict(BC=50.0, rho0=49.0, rho80=40.0)
+    packs = [('p%d' % i, list(pair), build_jobs.MODULE_GROUPS) for i, pair in enumerate(build_jobs.PAIRS)]
+    packs.append(('otdf6', [t for pair in build_jobs.PAIRS for t in pair], ['otdf']))
+    for tag, tasks, groups in packs:
+        d = root / 'results' / ('%s_%s_s%d' % (prefix, tag, seed)) / 'files' / 'code' / 'outputs'
+        d.mkdir(parents=True)
+        runs = [dict(task=t, group=g, seed=seed, last5=float(value(t, g))) for t in tasks for g in groups]
+        (d / 'summary.json').write_text(json.dumps(dict(runs=runs, reference=dict((t, {str(seed): ref}) for t in tasks))))
+
+
+def _merge(root, stage):
+    p = subprocess.run([sys.executable, str(REPO / 'analysis_tools' / 'j017_merge.py'), '--repo', str(root), '--stage', stage],
+                       stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    out = root / 'analysis' / ('j017_%s.json' % stage)
+    return p.returncode, p.stdout.decode(), (json.loads(out.read_text()) if out.is_file() else None)
+
+
 def check_merge():
-    tmp = Path(tempfile.mkdtemp(prefix='j017_merge_'))
+    sys.path.insert(0, str(REPO / 'analysis_tools'))
+    import j017_merge as M
+    rng = np.random.RandomState(3)
+    tmps = []
     try:
-        sys.path.insert(0, str(REPO / 'analysis_tools'))
-        import j017_merge as M
-        rng = np.random.RandomState(3)
-        for ti, t in enumerate(M.TASKS):
-            short = 't%d' % ti
-            for s in M.SEEDS:
-                d = tmp / 'results' / ('j017a_%s_s%s' % (short, s)) / 'files' / 'code' / 'outputs'
-                d.mkdir(parents=True)
-                runs = [dict(task=t, group=g, seed=int(s), last5=float(40 + 5 * i + rng.rand())) for i, g in enumerate(M.GROUPS)]
-                ref = {t: {s: dict(BC=50.0, rho0=49.0, rho80=40.0)}}
-                (d / 'summary.json').write_text(json.dumps(dict(runs=runs, reference=ref)))
-        p = subprocess.run([sys.executable, str(REPO / 'analysis_tools' / 'j017_merge.py'), '--repo', str(tmp)],
-                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-        assert p.returncode == 0, p.stdout.decode()[-2000:]
-        out = json.loads((tmp / 'analysis' / 'j017_matrix.json').read_text())
-        assert out['verdict']['screening_effective'] is True and out['verdict']['criterion_2_tasks_at_or_above_otdf'] == 6
-        next(iter((tmp / 'results').glob('j017a_*'))).joinpath('files/code/outputs/summary.json').unlink()
-        p = subprocess.run([sys.executable, str(REPO / 'analysis_tools' / 'j017_merge.py'), '--repo', str(tmp)],
-                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-        assert p.returncode == 2, p.stdout.decode()[-2000:]
-        print('4. merge: verdict on complete fake data, exit 2 on incomplete data')
+        # A: combo A ahead everywhere -> expand with otdf_sc, then an effective two-seed screening
+        a = Path(tempfile.mkdtemp(prefix='j017_merge_a_'))
+        tmps.append(a)
+        base = dict(otdf=40.0, otdf_s=41.0, otdf_c=42.0, otdf_sc=45.0)
+        _fake_stage(a, 'j017b', 3129, lambda t, g: base[g] + rng.rand())
+        rc, txt, out = _merge(a, 'pre')
+        assert rc == 0, txt[-2000:]
+        assert out['verdict']['expand'] is True and out['verdict']['candidate'] == 'otdf_sc', out['verdict']
+        assert out['six_task_mean']['j014_BC'] == 50.0 and 'criterion_3' not in json.dumps(out['verdict'])
+        rc, txt, _ = _merge(a, 'screen')
+        assert rc == 2 and 'INCOMPLETE' in txt, txt[-2000:]                     # j017c not there yet
+        _fake_stage(a, 'j017c', 3130, lambda t, g: base[g] + rng.rand())
+        rc, txt, out = _merge(a, 'screen')
+        assert rc == 0, txt[-2000:]
+        v = out['verdict']
+        assert v['candidate'] == 'otdf_sc' and v['screening_effective'] is True, v
+        assert v['criteria']['otdf_sc']['criterion_2_tasks_at_or_above_otdf'] == 6 and 'otdf_p16' in v['next']
+        assert set(out['per_task'][M.TASKS[0]]['otdf']['per_seed']) == {'3129', '3130'}
+        next(iter((a / 'results').glob('j017c_*'))).joinpath('files/code/outputs/summary.json').unlink()
+        rc, txt, _ = _merge(a, 'screen')
+        assert rc == 2, txt[-2000:]
+        # B: combo A behind, co-teaching alone ahead on 5 of 6 tasks -> expand with otdf_c
+        b = Path(tempfile.mkdtemp(prefix='j017_merge_b_'))
+        tmps.append(b)
+        vb = dict(otdf=40.0, otdf_s=39.0, otdf_sc=38.0)
+        _fake_stage(b, 'j017b', 3129, lambda t, g: (35.0 if t == M.TASKS[0] else 44.0) if g == 'otdf_c' else vb[g])
+        rc, txt, out = _merge(b, 'pre')
+        assert rc == 0 and out['verdict']['candidate'] == 'otdf_c', txt[-2000:]
+        assert out['verdict']['criteria']['otdf_c']['criterion_2_tasks_at_or_above_otdf'] == 5
+        # C: nothing ahead -> no expansion; screening is then refused with exit code 3
+        c = Path(tempfile.mkdtemp(prefix='j017_merge_c_'))
+        tmps.append(c)
+        _fake_stage(c, 'j017b', 3129, lambda t, g: 40.0 if g == 'otdf' else 39.0)
+        rc, txt, out = _merge(c, 'pre')
+        assert rc == 0 and out['verdict']['expand'] is False and out['verdict']['candidate'] is None, txt[-2000:]
+        rc, txt, _ = _merge(c, 'screen')
+        assert rc == 3, txt[-2000:]
+        print('4. merge: pre-experiment outcomes (otdf_sc / single module / none), screening verdict, exit codes 2 and 3')
+    finally:
+        for t in tmps:
+            shutil.rmtree(str(t), ignore_errors=True)
+
+
+def check_build():
+    tmp = Path(tempfile.mkdtemp(prefix='j017_build_'))
+    try:
+        sys.path.insert(0, str(HERE.parent))
+        sys.path.insert(0, str(SRC))
+        import build_jobs
+        import launcher
+        spec = build_jobs.make_tasks_json()
+        ref = build_jobs.references(spec, [3129, 3130])
+        for stage, seed in (('pre', 3129), ('expand', 3130)):
+            dirs = build_jobs.build_stage(spec, ref, stage, str(tmp))
+            assert len(dirs) == 4, dirs
+            prefix = build_jobs.STAGES[stage]['prefix']
+            covered = {}
+            for d in dirs:
+                assert d.name.startswith(prefix + '_') and d.name.endswith('_s%d' % seed), d.name
+                cfg = json.loads((d / 'code' / 'config.json').read_text(encoding='utf-8'))
+                job = json.loads((d / 'job.json').read_text(encoding='utf-8'))
+                assert job['gpus'] == 1 and job['max_hours'] == 23.0 and job['approved_by_user'] is False
+                assert cfg['seeds'] == [seed] and cfg['train']['steps'] == 1000000 and cfg['max_per_gpu'] == 6
+                assert sorted(cfg['reference']) == sorted(cfg['tasks'])
+                for t in cfg['tasks']:
+                    assert set(cfg['reference'][t]) == {str(seed)} and set(cfg['reference'][t][str(seed)]) == {'BC', 'rho0', 'rho80'}
+                runs = launcher.build_runs(cfg, spec)
+                syn = [r for r in runs if r.kind == 'synther']
+                train = [r for r in runs if r.kind == 'train']
+                if d.name.startswith(prefix + '_otdf6_'):
+                    assert [g['name'] for g in cfg['groups']] == ['otdf'] and len(syn) == 0 and len(train) == 6
+                else:
+                    assert [g['name'] for g in cfg['groups']] == ['otdf_s', 'otdf_c', 'otdf_sc']
+                    assert len(cfg['tasks']) == 2 and len(syn) == 2 and len(train) == 6
+                    effect = dict((x['id'], x['source_effect']) for x in spec['tasks'])
+                    assert sorted(effect[t] for t in cfg['tasks']) == ['beneficial', 'harmful'], cfg['tasks']
+                    assert sum(1 for r in train if r.needs) == 4
+                for r in train:
+                    covered.setdefault((r.task, r.spec['group']['name']), 0)
+                    covered[(r.task, r.spec['group']['name'])] += 1
+                man = json.loads((d / 'code' / 'MANIFEST.json').read_text(encoding='utf-8'))
+                for rel_path, digest in man.items():
+                    assert build_jobs.sha256_file(d / 'code' / rel_path) == digest, rel_path
+            want = dict(((t['id'], g), 1) for t in spec['tasks'] for g in ('otdf', 'otdf_s', 'otdf_c', 'otdf_sc'))
+            assert covered == want, 'each (task, core group) must appear exactly once per stage'
+        print('5. build: pre and expand stages -> 4 single-GPU jobs each, 24 training cells, references and hashes ok')
     finally:
         shutil.rmtree(str(tmp), ignore_errors=True)
 
@@ -247,4 +340,5 @@ if __name__ == '__main__':
     check_loaders()
     check_launcher()
     check_merge()
+    check_build()
     print('all local checks passed')

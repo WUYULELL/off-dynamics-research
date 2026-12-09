@@ -1,0 +1,105 @@
+{
+  "job": "j017b_otdf6_s3129",
+  "kind": "pilot",
+  "stage": "pre",
+  "tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "seeds": [
+    3129
+  ],
+  "seed_origin": 3129,
+  "groups": [
+    {
+      "name": "otdf",
+      "proportion": 0.8
+    }
+  ],
+  "train": {
+    "steps": 1000000,
+    "eval_every": 10000,
+    "eval_episodes": 10,
+    "save_last": 5,
+    "eval_max_steps": 1000
+  },
+  "synther": {
+    "steps": 100000,
+    "batch": 256,
+    "lr": 0.0003,
+    "width": 1024,
+    "depth": 6,
+    "num_samples": 1000000,
+    "sample_steps": 128,
+    "sample_batch": 100000,
+    "diag": {
+      "memo_samples": 5000,
+      "sim_samples": 1000
+    }
+  },
+  "preflight_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "reference": {
+    "hopper-kinematic-footjnt-medium": {
+      "3129": {
+        "BC": 76.25259377756689,
+        "rho0": 77.57925130978943,
+        "rho80": 39.18084004129894
+      }
+    },
+    "walker2d-gravity-2.0": {
+      "3129": {
+        "BC": 41.51189395057584,
+        "rho0": 38.30351719166397,
+        "rho80": 35.32378471622674
+      }
+    },
+    "walker2d-morph-leg-hard": {
+      "3129": {
+        "BC": 61.5378925038151,
+        "rho0": 57.040537695020966,
+        "rho80": 14.154680590660794
+      }
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "3129": {
+        "BC": 40.54437062032502,
+        "rho0": 38.90975470005133,
+        "rho80": 41.988393189642785
+      }
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "3129": {
+        "BC": 46.94721746347274,
+        "rho0": 42.37057244834081,
+        "rho80": 70.6619500476922
+      }
+    },
+    "walker2d-gravity-0.5": {
+      "3129": {
+        "BC": 24.80110065016185,
+        "rho0": 34.74044351751186,
+        "rho80": 38.50986341827951
+      }
+    }
+  },
+  "max_per_gpu": 6,
+  "mem_limit": 0.75,
+  "mem_estimate_gb": {
+    "train": 3.0,
+    "synther": 3.5
+  },
+  "external_retry_max": 3,
+  "launch_gap_seconds": 20,
+  "oom_cooldown_seconds": 300
+}

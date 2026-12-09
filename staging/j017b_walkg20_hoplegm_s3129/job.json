@@ -1,0 +1,15 @@
+{
+  "job_id": "j017b_walkg20_hoplegm_s3129",
+  "description": "组合A预实验（research/PLAN.md j017 登记补记二）：种子 3129；walker2d-gravity-2.0、hopper-kinematic-legjnt-medium × {otdf_s, otdf_c, otdf_sc}，6 个训练 run、2 个 SynthER run；OTDF 官方超参数（每域 128 条、ρ80、权重开启、CVAE 1 万步、100 万步、每 1 万步评估 10 回合）；SynthER 10 万步、100 万条合成目标数据、目标批次一半来自合成数据；小损失筛选遗忘率 0.8（前 10 万步线性增加）。",
+  "hypothesis": "判定见 research/PLAN.md 的 j017 登记补记二：4 个任务包全部结束后运行 analysis_tools/j017_merge.py --stage pre，按登记规则决定是否扩大。",
+  "gpus": 1,
+  "max_hours": 23.0,
+  "retries": 1,
+  "conda_env": "offdynamics38",
+  "result_dirs": [
+    "outputs"
+  ],
+  "approved_by_user": false,
+  "created_by": "claude",
+  "parent_job": "j017_comboa_smoke"
+}

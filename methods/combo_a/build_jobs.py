@@ -1,6 +1,9 @@
-"""Generates the combo-A study: src/tasks.json and the job folders (see research/PLAN.md, j017 entries).
+"""Generates the combo-A study: src/tasks.json and the job folders (see research/PLAN.md, j017 entry and amendments).
 
-    python methods/combo_a/build_jobs.py [--pilot-dest staging|jobs] [--only smoke|pilot]
+    python methods/combo_a/build_jobs.py --only smoke                     # jobs/j017_comboa_smoke/ (already generated)
+    python methods/combo_a/build_jobs.py --only pre [--dest staging]      # pre-experiment j017b, seed 3129
+    python methods/combo_a/build_jobs.py --only expand [--dest staging]   # expanded screening j017c, seed 3130
+                                                                          # (refused until analysis/j017_pre.json says expand)
 
 * src/tasks.json is built from the repository: the six phase-2 screening tasks of methods/adaptive_source/src/tasks.json,
   the official OTDF yaml configs, and the j013c manifests (official OT cost files computed on the server, with the
@@ -8,7 +11,10 @@
   (~/auto_jobs/j013c_adapt_preflight/code/costlogs/) and are read there.
 * jobs/j017_comboa_smoke/      smoke test (all 6 tasks preflighted, every group for 3k steps, SynthER for 2k steps,
                                and two 10k-step runs of the official groups compared with j014's first evaluation).
-* <pilot-dest>/j017a_<task>_s<seed>/  screening, one folder per (task, seed), seeds 3129-3131: SynthER + 6 groups x 1M steps.
+* <dest>/j017b_*_s3129/ (pre-experiment) and <dest>/j017c_*_s3130/ (expansion): four single-GPU folders per stage.
+  Three folders hold one source-harmful and one source-beneficial task x {otdf_s, otdf_c, otdf_sc} (two SynthER runs
+  and six training runs); the fourth holds the six tasks x otdf (official OTDF, also the reproduction check against
+  j014 rho80). The diagnostic groups otdf_fix and otdf_p16 are kept for the confirmation stage.
 Every job folder gets code/ (a copy of src/ plus config.json and MANIFEST.json with file hashes) and job.json.
 """
 import argparse
@@ -22,7 +28,6 @@ SRC = HERE / 'src'
 REPO = HERE.parents[1]
 
 SEED_ORIGIN = 3129
-PILOT_SEEDS = [3129, 3130, 3131]          # 2026-12-09: user asked for 3 screening seeds
 
 GROUPS = [
     dict(name='otdf', proportion=0.8),                                         # official OTDF (paper code)
@@ -33,6 +38,19 @@ GROUPS = [
          coteach=dict(forget_rate=0.8, ramp_steps=100000)),                    # combo A (registered candidate)
     dict(name='otdf_p16', proportion=0.16),                                    # control: same source rows, OT order
 ]
+MODULE_GROUPS = ['otdf_s', 'otdf_c', 'otdf_sc']
+# one source-harmful and one source-beneficial task per GPU; hopper tasks are spread over two GPUs
+PAIRS = [('hopper-kinematic-footjnt-medium', 'walker2d-kinematic-thighjnt-hard'),
+         ('walker2d-gravity-2.0', 'hopper-kinematic-legjnt-medium'),
+         ('walker2d-morph-leg-hard', 'walker2d-gravity-0.5')]
+STAGES = {
+    'pre': dict(prefix='j017b', seed=3129, parent='j017_comboa_smoke', title='组合A预实验',
+                rule='判定见 research/PLAN.md 的 j017 登记补记二：4 个任务包全部结束后运行 '
+                     'analysis_tools/j017_merge.py --stage pre，按登记规则决定是否扩大。'),
+    'expand': dict(prefix='j017c', seed=3130, parent='j017b_otdf6_s3129', title='组合A扩大筛查',
+                   rule='判定见 research/PLAN.md 的 j017 登记补记二：j017b、j017c 全部结束后运行 '
+                        'analysis_tools/j017_merge.py --stage screen，对预实验选定的候选按两条标准判定。'),
+}
 
 SYNTHER_FULL = dict(steps=100000, batch=256, lr=3e-4, width=1024, depth=6, num_samples=1000000, sample_steps=128,
                     sample_batch=100000, diag=dict(memo_samples=5000, sim_samples=1000))
@@ -98,14 +116,13 @@ def make_tasks_json():
     return spec
 
 
-def references(spec):
-    """j014 Last5 of BC, rho0 (OTDF code, no source) and rho80 (official OTDF) for the pilot seeds."""
+def references(spec, seeds):
+    """j014 Last5 of BC, rho0 (OTDF code, no source) and rho80 (official OTDF) for the given seeds."""
     m = read_json(REPO / 'analysis/j014_matrix_merged.json')['matrix']
     out = {}
     for t in spec['tasks']:
-        out[t['id']] = {}
-        for seed in PILOT_SEEDS:
-            out[t['id']][str(seed)] = dict((g, m[t['id']][g][str(seed)]['last5']) for g in ('BC', 'rho0', 'rho80'))
+        out[t['id']] = dict((str(seed), dict((g, m[t['id']][g][str(seed)]['last5']) for g in ('BC', 'rho0', 'rho80')))
+                            for seed in seeds)
     return out
 
 
@@ -156,40 +173,67 @@ def build_smoke(spec, ref):
     return d
 
 
-def build_pilot(spec, ref, dest, seeds=None):
+def group_cfg(name):
+    return json.loads(json.dumps([g for g in GROUPS if g['name'] == name][0]))
+
+
+def stage_packs(spec):
+    """(tag, tasks, groups) for the four single-GPU folders of a stage."""
+    by_id = dict((t['id'], t) for t in spec['tasks'])
+    flat = [t for pair in PAIRS for t in pair]
+    assert sorted(flat) == sorted(by_id), 'PAIRS must cover the six tasks exactly once'
+    for a, b in PAIRS:
+        assert sorted([by_id[a]['source_effect'], by_id[b]['source_effect']]) == ['beneficial', 'harmful'], (a, b)
+    packs = [('_'.join(by_id[t]['short'] for t in pair), list(pair), list(MODULE_GROUPS)) for pair in PAIRS]
+    packs.append(('otdf6', [t['id'] for t in spec['tasks']], ['otdf']))
+    return packs
+
+
+def build_stage(spec, ref, stage, dest):
+    st = STAGES[stage]
+    seed = st['seed']
+    root = Path(dest) if Path(dest).is_absolute() else REPO / dest
     made = []
-    for t in spec['tasks']:
-        for seed in (seeds or PILOT_SEEDS):
-            job = 'j017a_%s_s%d' % (t['short'], seed)
-            cfg = dict(job=job, kind='pilot', tasks=[t['id']], seeds=[seed], seed_origin=SEED_ORIGIN,
-                       groups=json.loads(json.dumps(GROUPS)), train=dict(TRAIN_FULL), synther=json.loads(json.dumps(SYNTHER_FULL)),
-                       preflight_tasks=[t['id']], reference={t['id']: {str(seed): ref[t['id']][str(seed)]}})
-            cfg.update(json.loads(json.dumps(RUNNER)))
-            d = REPO / dest / job
-            copy_code(d / 'code', cfg)
-            write_json(d / 'job.json', job_json(
-                job, '组合A筛查（research/PLAN.md j017a 登记）：%s × 种子 %d × {otdf, otdf_fix, otdf_s, otdf_c, otdf_sc, otdf_p16}；'
-                     'OTDF 官方超参数（每域 128 条、ρ80、权重开启、CVAE 1 万步、100 万步、每 1 万步评估 10 回合）；SynthER 10 万步、'
-                     '100 万条合成目标数据、目标批次一半来自合成数据；小损失筛选遗忘率 0.8（前 10 万步线性增加）。' % (t['id'], seed),
-                '判定见 research/PLAN.md 的 j017a 登记（12 个任务全部结束后由 analysis_tools/j017_merge.py 统一判定）。',
-                23.0, 'j017_comboa_smoke'))
-            made.append(d)
+    for tag, tasks, groups in stage_packs(spec):
+        job = '%s_%s_s%d' % (st['prefix'], tag, seed)
+        cfg = dict(job=job, kind='pilot', stage=stage, tasks=tasks, seeds=[seed], seed_origin=SEED_ORIGIN,
+                   groups=[group_cfg(g) for g in groups], train=dict(TRAIN_FULL),
+                   synther=json.loads(json.dumps(SYNTHER_FULL)), preflight_tasks=list(tasks),
+                   reference=dict((t, {str(seed): ref[t][str(seed)]}) for t in tasks))
+        cfg.update(json.loads(json.dumps(RUNNER)))
+        d = root / job
+        copy_code(d / 'code', cfg)
+        synth = any(group_cfg(g).get('synth') for g in groups)
+        desc = '%s（research/PLAN.md j017 登记补记二）：种子 %d；%s × {%s}，%d 个训练 run%s；OTDF 官方超参数（每域 128 条、ρ80、' \
+               '权重开启、CVAE 1 万步、100 万步、每 1 万步评估 10 回合）' % (
+                   st['title'], seed, '、'.join(tasks), ', '.join(groups), len(tasks) * len(groups),
+                   '、%d 个 SynthER run' % len(tasks) if synth else '')
+        if synth:
+            desc += '；SynthER 10 万步、100 万条合成目标数据、目标批次一半来自合成数据；小损失筛选遗忘率 0.8（前 10 万步线性增加）'
+        else:
+            desc += '；本任务包也是与 j014 ρ80 同种子 Last5 的复现核对'
+        write_json(d / 'job.json', job_json(job, desc + '。', st['rule'], 23.0, st['parent']))
+        made.append(d)
     return made
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--pilot-dest', default='staging', choices=['staging', 'jobs'])
-    ap.add_argument('--only', choices=['smoke', 'pilot'])
-    ap.add_argument('--pilot-seeds', type=int, nargs='*', help='only these screening seeds (folders that exist are never rebuilt)')
+    ap.add_argument('--only', required=True, choices=['smoke', 'pre', 'expand'])
+    ap.add_argument('--dest', default='staging', choices=['staging', 'jobs'], help='where the pre / expand folders go')
     args = ap.parse_args()
+    if args.only == 'expand':
+        p = REPO / 'analysis' / 'j017_pre.json'
+        if not p.is_file() or not read_json(p)['verdict'].get('expand'):
+            raise SystemExit('refused: analysis/j017_pre.json is missing or its registered rule says not to expand '
+                             '(run analysis_tools/j017_merge.py --stage pre after the four j017b jobs)')
     spec = make_tasks_json()
-    ref = references(spec)
-    if args.only in (None, 'smoke'):
+    ref = references(spec, sorted(s['seed'] for s in STAGES.values()))
+    if args.only == 'smoke':
         print('smoke:', build_smoke(spec, ref).relative_to(REPO))
-    if args.only in (None, 'pilot'):
-        for d in build_pilot(spec, ref, args.pilot_dest, args.pilot_seeds):
-            print('pilot:', d.relative_to(REPO))
+    else:
+        for d in build_stage(spec, ref, args.only, args.dest):
+            print('%s: %s' % (args.only, d.relative_to(REPO)))
 
 
 if __name__ == '__main__':
