@@ -15,7 +15,7 @@ TASKS = ['hopper-kinematic-footjnt-medium', 'walker2d-gravity-2.0', 'walker2d-mo
          'hopper-kinematic-legjnt-medium', 'walker2d-kinematic-thighjnt-hard', 'walker2d-gravity-0.5']
 HARMFUL = set(TASKS[:3])
 GROUPS = ['otdf', 'otdf_fix', 'otdf_s', 'otdf_c', 'otdf_sc', 'otdf_p16']
-SEEDS = ['3129', '3130']
+SEEDS = ['3129', '3130', '3131']
 CANDIDATE, BASELINE = 'otdf_sc', 'otdf'
 DESCRIPTIVE = [('otdf_fix', 'otdf', 'per-row AWR weights (official code broadcasts them away)'),
                ('otdf_s', 'otdf', 'SynthER target upsampling'),

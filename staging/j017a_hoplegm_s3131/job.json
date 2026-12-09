@@ -1,0 +1,15 @@
+{
+  "job_id": "j017a_hoplegm_s3131",
+  "description": "组合A筛查（research/PLAN.md j017a 登记）：hopper-kinematic-legjnt-medium × 种子 3131 × {otdf, otdf_fix, otdf_s, otdf_c, otdf_sc, otdf_p16}；OTDF 官方超参数（每域 128 条、ρ80、权重开启、CVAE 1 万步、100 万步、每 1 万步评估 10 回合）；SynthER 10 万步、100 万条合成目标数据、目标批次一半来自合成数据；小损失筛选遗忘率 0.8（前 10 万步线性增加）。",
+  "hypothesis": "判定见 research/PLAN.md 的 j017a 登记（12 个任务全部结束后由 analysis_tools/j017_merge.py 统一判定）。",
+  "gpus": 1,
+  "max_hours": 23.0,
+  "retries": 1,
+  "conda_env": "offdynamics38",
+  "result_dirs": [
+    "outputs"
+  ],
+  "approved_by_user": false,
+  "created_by": "claude",
+  "parent_job": "j017_comboa_smoke"
+}

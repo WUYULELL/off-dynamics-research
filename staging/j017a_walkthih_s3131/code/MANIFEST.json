@@ -1,0 +1,23 @@
+{
+  "assets/hopper_kinematic_footjnt_medium.xml": "196bb3d0b556155b5b733a9d1ab13701f2a0e8e5463ab0f262698046fb39cdf4",
+  "assets/hopper_kinematic_legjnt_medium.xml": "11e5861cd1fcd4142418978911b95240001f142282f3cacdacfe99bf3a1209a8",
+  "assets/walker2d_gravity_0.5.xml": "52761d753cba01e0c28588afd809b2f2aa6be651cf470ca595600d8527b1c260",
+  "assets/walker2d_gravity_2.0.xml": "4041a0d451c958febe91a5c17f2dc32426024a1578ebfa7c93958673bf37e4c3",
+  "assets/walker2d_kinematic_thighjnt_hard.xml": "cabadec6f494e02ae4d9ff3bc37d4f81401f8cb87a8d54a8fdca177f91724458",
+  "assets/walker2d_morph_leg_hard.xml": "ef5c6f10e3d5602be00250b8897e12fea21d6d4a640f3ff671856e5f7fcbd491",
+  "ca_agent.py": "0437a56177605b0f718d99d42d4963305609fa27f5747cfcc0778628dc325cf0",
+  "ca_buffers.py": "cdeec0f27e967e5ea50ddc7e7a6d49f602854ea864160bc762b2a9f93a198fed",
+  "ca_common.py": "f03fd3684272924f78772d9c20620d287495865d2c9a427a959ae9439a3e6d6f",
+  "ca_data.py": "a595d4b1d4c41c2ccc69928568dafda8559184b5fe59a74e74f19ec0f42a5b1d",
+  "ca_env.py": "83b51f43d9d0e183c1d1441e85f89d1c78c943f4e1f9436fbd4ad3f8ae0010c3",
+  "ca_synther.py": "7578e02f77405a59e146f234ae57296c27e1672ef47fde02e511880f9e9beeee",
+  "config.json": "260abe1fe3169b2c00ed0f8aabcf017a68285d7a3fbcf893f949b059ee285dbe",
+  "launcher.py": "c0b9386c3253130b7e7779b760daefa4ab7f533f08f3815dee5b1576efa22c9e",
+  "otdf_official/algo/OTDF.py": "af78c07d83abc5ca41e8e80581e788d91fa6d46f53b1078920dc5f4f88fcc898",
+  "otdf_official/algo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "run.sh": "ef95a75f6212c2c967528f0c42026bfc9872d0b351c6882ad9f020f3d86e6238",
+  "summarize.py": "03548a26ad6aaa7dc83895058e970cea744f64f9ff2bc487510810d914dfbf50",
+  "tasks.json": "5f116a2557da7b3b98584589c6e890237b096825c6f90a6b48c77f9acb275803",
+  "worker_synther.py": "9ccfceb78779b36ef732726ac1407a5fb670a694ef3b4a1d712d7cf464f27c7b",
+  "worker_train.py": "597013de0205b3dc87c5bf10aded7c19b5fa8ac7d09675634ea3dd55baf04dfc"
+}

@@ -34,7 +34,7 @@
 ```
 python methods/combo_a/build_jobs.py                 # 生成 src/tasks.json、jobs/j017_comboa_smoke/、staging/j017a_*/
 python methods/combo_a/tests/test_local.py           # 不需要 torch 的检查：3.8 语法、读法与官方循环逐元素一致、调度器（假 worker）、合并脚本
-python analysis_tools/j017_merge.py --repo .         # 12 个筛查任务结束后合并并按登记规则判定
+python analysis_tools/j017_merge.py --repo .         # 18 个筛查任务（6 任务 × 种子 3129–3131）结束后合并并按登记规则判定
 ```
 
 服务器要求：conda 环境 `offdynamics38`（Python 3.8、torch 1.11、gym 0.18.3、h5py、mujoco_py），`~/.mujoco210/mujoco210`，源数据 `~/d4rl_source_20261121/`，ODRL 目标数据（`~/odrl_target_extra_20261121/raw/` 和 `~/odrl_target_20261115.zip`），j013c 的 OT 代价文件。

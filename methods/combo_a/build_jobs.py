@@ -8,7 +8,7 @@
   (~/auto_jobs/j013c_adapt_preflight/code/costlogs/) and are read there.
 * jobs/j017_comboa_smoke/      smoke test (all 6 tasks preflighted, every group for 3k steps, SynthER for 2k steps,
                                and two 10k-step runs of the official groups compared with j014's first evaluation).
-* <pilot-dest>/j017a_<task>_s<seed>/  screening, one folder per (task, seed): SynthER + 6 groups x 1M steps.
+* <pilot-dest>/j017a_<task>_s<seed>/  screening, one folder per (task, seed), seeds 3129-3131: SynthER + 6 groups x 1M steps.
 Every job folder gets code/ (a copy of src/ plus config.json and MANIFEST.json with file hashes) and job.json.
 """
 import argparse
@@ -22,7 +22,7 @@ SRC = HERE / 'src'
 REPO = HERE.parents[1]
 
 SEED_ORIGIN = 3129
-PILOT_SEEDS = [3129, 3130]
+PILOT_SEEDS = [3129, 3130, 3131]          # 2026-12-09: user asked for 3 screening seeds
 
 GROUPS = [
     dict(name='otdf', proportion=0.8),                                         # official OTDF (paper code)
@@ -156,10 +156,10 @@ def build_smoke(spec, ref):
     return d
 
 
-def build_pilot(spec, ref, dest):
+def build_pilot(spec, ref, dest, seeds=None):
     made = []
     for t in spec['tasks']:
-        for seed in PILOT_SEEDS:
+        for seed in (seeds or PILOT_SEEDS):
             job = 'j017a_%s_s%d' % (t['short'], seed)
             cfg = dict(job=job, kind='pilot', tasks=[t['id']], seeds=[seed], seed_origin=SEED_ORIGIN,
                        groups=json.loads(json.dumps(GROUPS)), train=dict(TRAIN_FULL), synther=json.loads(json.dumps(SYNTHER_FULL)),
@@ -181,13 +181,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--pilot-dest', default='staging', choices=['staging', 'jobs'])
     ap.add_argument('--only', choices=['smoke', 'pilot'])
+    ap.add_argument('--pilot-seeds', type=int, nargs='*', help='only these screening seeds (folders that exist are never rebuilt)')
     args = ap.parse_args()
     spec = make_tasks_json()
     ref = references(spec)
     if args.only in (None, 'smoke'):
         print('smoke:', build_smoke(spec, ref).relative_to(REPO))
     if args.only in (None, 'pilot'):
-        for d in build_pilot(spec, ref, args.pilot_dest):
+        for d in build_pilot(spec, ref, args.pilot_dest, args.pilot_seeds):
             print('pilot:', d.relative_to(REPO))
 
 
