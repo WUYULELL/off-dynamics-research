@@ -284,3 +284,24 @@
 - j015b2_offline_select、j016b_sim_check 的 config.json 在发布前按最终布局改写模型来源（种子 3133 Hopper 腿关节的 5 组来自 j014r_collect，ρ80T、ρ80R 来自 retry_a），12-07 移入 jobs，12-08 完成。
 - `j014_merge.py` 合并通过，7 个任务 × 7 组 × 5 种子每个单元恰好一次。判定按上方登记规则计算，结果与描述性分析见 `analysis/j013_j016_adaptive_source.md`。
 - 本补记只记录执行与结果归集，登记的规则不变。
+
+### j017 组合A：OTDF + SynthER 目标数据扩增 + 双网络小损失筛选源样本（j017_comboa_smoke、j017a_<任务>_s<种子> × 12；2026-12-09 由主研究对话按用户指令登记，任何任务运行之前写定）
+- 背景：用户 2026-12-08 决定改走“叠加已开源方法”的路线，研究问题不变。组合A = OTDF（基准）+ SynthER（Lu et al., NeurIPS 2023，github.com/conglu1997/SynthER，MIT）+ Co-teaching（Han et al., NeurIPS 2018，github.com/bhanML/Co-teaching）。用户要求按新方法重新设计代码，最终能在服务器上运行。代码在 methods/combo_a/（src/ 原样复制进各任务 code/，每个任务另有 config.json 和带文件哈希的 MANIFEST.json），合并判定脚本为 analysis_tools/j017_merge.py，本地测试为 methods/combo_a/tests/test_local.py（不需要 torch 的部分已在本地通过）。
+- 共同设置：6 个筛查任务。源数据和目标数据的读法与 j014 相同（向量化实现，运行时核对 [s, a, s′] 的 SHA-256 与 j013c 清单一致）。OT 代价直接读取 j013c 在服务器上用官方 solve_ot 算好的文件（~/auto_jobs/j013c_adapt_preflight/code/costlogs/，只读，核对文件 SHA-256 和行数）。OTDF 官方 algo/OTDF.py 原样引用并核对哈希。官方超参数：每域 128 条、ρ80、OT 软权重开启、CVAE 预训练 1 万步、训练 100 万步、每 1 万步在目标环境评估 10 回合，评估种子 500000 + 10 × (种子 − 3129) + 回合号，Last5 = 最后 5 个评估点的均值。
+- 组别（同一任务内的各组同卡同时段运行）：
+  - otdf：官方 OTDF 原样（ρ80）。
+  - otdf_fix：官方 OTDF，但 actor 的 BC 损失逐行乘各自的 exp(β·A)。官方代码中 exp_adv 形状为 (B,1)、bc_loss 为 (B,)，相乘后广播成 (B,B)，均值等于 mean(exp_adv) × mean(bc)，逐行的优势加权不起作用（j014 登记已注明保留这一广播）。本组只作诊断，不是候选。
+  - otdf_s：目标批次 128 条中有 64 条来自 SynthER 合成数据。每个（任务、种子）单独训练一个扩散模型：残差 MLP 去噪器宽 1024、6 层，EDM，10 万步，批 256，EMA 0.995，采样 128 步，生成 100 万条；终止标志阈值 0.5，动作裁剪到 [−1, 1]。CVAE 只用真实目标数据训练。
+  - otdf_c：在 OT 筛选后的 102 条源样本上做 co-teaching。两个 critic 各按自己的 TD 误差选出最小的 n_keep 条，交给对方做 Bellman 回归；V 网络和 actor 使用两个 critic 平均 TD 误差最小的 n_keep 条；目标样本全部使用。n_keep = round(102 × (1 − τ_t))，τ_t = 0.8 × min(1, t / 10 万)。actor 损失保持官方形式（在选中的行上取 mean(exp_adv) × mean(bc)）。
+  - otdf_sc：otdf_s 与 otdf_c 同时使用，即组合A，是本次登记的候选。
+  - otdf_p16：官方 OTDF，proportion = 0.16（每批 20 条源样本，与 otdf_c 爬坡结束后的条数相同，按 OT 排名选取），用来区分“按小损失选”与“只是少用源数据”。
+- 种子：筛查用 3129、3130（与 j011、j012、j014 相同，复用旧种子只作筛查）；3134 及以后留给确认实验。
+- j017_comboa_smoke（jobs/，1 卡，max_hours 2）：6 个任务的数据、OT 代价和环境预检；在 hopper 腿关节 medium、种子 3129 上，SynthER 训练 2000 步（生成 2 万条，采样 32 步），6 个组各训练 3000 步（每组评估 1 次，2 回合，每回合最多 300 步；co-teaching 爬坡缩短为 1000 步）；在 walker 形态腿 hard、种子 3129 上，官方 OTDF ρ80 和 ρ0 各训练 1 万步，与 j014 同种子的第一个评估点（35.1972、38.9774）比较；估算完整任务的耗时。通过 = 预检全部通过、全部 run 完成、SynthER 数值有限。逐位复现单独报告，差值 < 1e-3 记为逐位一致；差值 ≥ 0.5 时先查明原因，再发布筛查任务。冒烟的分数不作任何结论。
+- j017a_<任务简称>_s<种子>（staging/，12 个 = 6 个任务 × 2 个种子，各 1 卡，max_hours 23；冒烟通过并经用户同意后移入 jobs/）：SynthER 阶段先运行，不依赖合成数据的 4 个组同时开始，SynthER 完成后再开始 otdf_s 和 otdf_sc。同时最多 6 个进程；新进程的内存估计超过当前可用内存的 75% 时不启动；被外部中断或显存不足的 run 从第 0 步用同一种子重跑（最多 3 次），代码错误不重跑。输出 summary.json、RUNS.csv、CURVES.json、REPORT_ZH.md、synther/*.json、events.json。最后 5 个评估点的 actor 保存在服务器的 runs/ 目录下。
+- 判定规则（看结果前写定；12 个任务全部完成后运行 `python analysis_tools/j017_merge.py --repo .`）：
+  - 候选 otdf_sc，对照为 otdf（同任务内重跑）和 BC（j014 同种子的 Last5，BC 每个种子都可逐位复现）。按第一节第二阶段的三条标准，取两个种子 Last5 的均值：(1) 6 个任务的平均分 otdf_sc > otdf；(2) 至少 4 个任务上 otdf_sc ≥ otdf；(3) 6 个任务的平均分 otdf_sc ≥ BC。三条都满足为筛查有效，之后用新种子 3134–3138（每个任务 5 个）登记确认实验，BC 同时重跑；否则组合A按本登记的设置筛查无效。
+  - 只描述、不判定：otdf_fix − otdf；otdf_s − otdf；otdf_c − otdf；otdf_c − otdf_p16；otdf_sc − otdf_c；otdf 与 j014 同种子 ρ80 之差（复现核对）；SynthER 诊断（记忆化比值、在仿真器上回放得到的 s′ 误差、奖励误差、终止标志一致率）；co-teaching 统计（两个 critic 选择的重合度、与 OT 排名前 n_keep 的重合度、源样本 / 目标样本 / 保留样本的 TD 误差）。
+  - 其他组即使满足三条也只作描述；要作为候选，须重新登记并用新种子确认。
+  - 任何任务重试后仍失败，整批不判定；失败的（任务、种子）用新任务名补跑（parent_job 写原任务名）。
+- 预算：冒烟 1 卡 × ≤ 2 小时；筛查 12 个任务 × 1 卡 × ≤ 23 小时（j013c 实测每卡 6 个 OTDF 进程跑 100 万步约 13 小时，co-teaching 每步多两次前向）。冒烟估算若超过 22 小时，就把每个筛查任务拆成两半，两半都包含 otdf。
+- 类型：冒烟 + 第二阶段筛查（候选 otdf_sc）。

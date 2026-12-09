@@ -1,0 +1,94 @@
+{
+  "job": "j017a_walklegh_s3130",
+  "kind": "pilot",
+  "tasks": [
+    "walker2d-morph-leg-hard"
+  ],
+  "seeds": [
+    3130
+  ],
+  "seed_origin": 3129,
+  "groups": [
+    {
+      "name": "otdf",
+      "proportion": 0.8
+    },
+    {
+      "name": "otdf_fix",
+      "proportion": 0.8,
+      "fixed_awr": true
+    },
+    {
+      "name": "otdf_s",
+      "proportion": 0.8,
+      "synth": {
+        "ratio": 0.5
+      }
+    },
+    {
+      "name": "otdf_c",
+      "proportion": 0.8,
+      "coteach": {
+        "forget_rate": 0.8,
+        "ramp_steps": 100000
+      }
+    },
+    {
+      "name": "otdf_sc",
+      "proportion": 0.8,
+      "synth": {
+        "ratio": 0.5
+      },
+      "coteach": {
+        "forget_rate": 0.8,
+        "ramp_steps": 100000
+      }
+    },
+    {
+      "name": "otdf_p16",
+      "proportion": 0.16
+    }
+  ],
+  "train": {
+    "steps": 1000000,
+    "eval_every": 10000,
+    "eval_episodes": 10,
+    "save_last": 5,
+    "eval_max_steps": 1000
+  },
+  "synther": {
+    "steps": 100000,
+    "batch": 256,
+    "lr": 0.0003,
+    "width": 1024,
+    "depth": 6,
+    "num_samples": 1000000,
+    "sample_steps": 128,
+    "sample_batch": 100000,
+    "diag": {
+      "memo_samples": 5000,
+      "sim_samples": 1000
+    }
+  },
+  "preflight_tasks": [
+    "walker2d-morph-leg-hard"
+  ],
+  "reference": {
+    "walker2d-morph-leg-hard": {
+      "3130": {
+        "BC": 60.36181250741568,
+        "rho0": 57.74450078322461,
+        "rho80": 12.462605709084716
+      }
+    }
+  },
+  "max_per_gpu": 6,
+  "mem_limit": 0.75,
+  "mem_estimate_gb": {
+    "train": 3.0,
+    "synther": 3.5
+  },
+  "external_retry_max": 3,
+  "launch_gap_seconds": 20,
+  "oom_cooldown_seconds": 300
+}

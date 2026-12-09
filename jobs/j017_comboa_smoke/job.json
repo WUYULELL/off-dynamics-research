@@ -1,0 +1,15 @@
+{
+  "job_id": "j017_comboa_smoke",
+  "description": "组合A（OTDF + SynthER 目标数据扩增 + 双网络小损失筛选）冒烟测试：6 个任务的数据 / OT 代价 / 环境预检；hopper 腿关节上 6 组各 3000 步、SynthER 2000 步；walker 形态腿上官方 OTDF ρ80 / ρ0 各 1 万步，与 j014 同种子第一个评估点逐位核对；估计完整任务耗时。",
+  "hypothesis": "见 research/PLAN.md 的 j017_comboa_smoke 登记（通过 = 预检 + 全部 run 完成 + SynthER 数值有限）。",
+  "gpus": 1,
+  "max_hours": 2.0,
+  "retries": 1,
+  "conda_env": "offdynamics38",
+  "result_dirs": [
+    "outputs"
+  ],
+  "approved_by_user": false,
+  "created_by": "claude",
+  "parent_job": null
+}
