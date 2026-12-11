@@ -1,6 +1,6 @@
-"""Import a result bundle made on the server by `labrun.sh collect` into the repository (see README_ZH.md).
+"""Import a result bundle made on the server (`labrun.sh collect`, or a one-click kit's export.sh) into the repository.
 
-    python automation/manual/import_results.py <labrun_results_YYYYmmdd_HHMMSS.tar.gz> [--repo .] [--dry-run]
+    python automation/manual/import_results.py <..._results_YYYYmmdd_HHMMSS.tar.gz> [--repo .] [--dry-run]
 
 Layout written, the same as the relay's:
     results/<ID>/files/_relay/...           log tails
@@ -22,7 +22,7 @@ import shutil
 import tarfile
 
 ID_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$')
-TOP_RE = re.compile(r'^labrun_results_\d{8}_\d{6}$')
+TOP_RE = re.compile(r'^[A-Za-z0-9_-]+_results_\d{8}_\d{6}$')   # labrun.sh collect or a one-click kit's export.sh
 RESULT_EXT = {'.json', '.md', '.csv', '.txt', '.png', '.yaml', '.tsv'}
 TEXT_EXT = RESULT_EXT - {'.png'}
 PRIVACY = [('home path', re.compile(r'/home/[A-Za-z0-9_.-]+')),
@@ -110,7 +110,7 @@ def main():
         finished = meta.get('FINISHED_attempt%d.txt' % attempt) if attempt else None
         manual = dict(source=top, imported_at=now_iso(), state=state, exit_code=rc, gpu=meta.get('GPU.txt') or None,
                       attempt=attempt, started_at=started, finished_at=finished, n_files=len(j['files']),
-                      collect_stderr=meta.get('collect_stderr.txt') or None)
+                      collect_stderr=meta.get('collect_stderr.txt') or None, reused=meta.get('REUSED.txt') or None)
         if state == 'finished':
             relay_state = 'completed' if rc == 0 else ('timeout' if rc == 124 else 'failed')
         elif state == 'running':
