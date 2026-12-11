@@ -1,0 +1,43 @@
+任务包 {BUNDLE}：人工运行步骤
+
+服务器那边用不了 Claude、Codex 和 GitHub，所以由你在实验室电脑和服务器之间传文件。下面的命令照抄即可，尖括号 <…> 的地方换成实际内容。
+
+本包里的任务：
+{JOBS}
+
+一、在实验室电脑上
+1. 第一次用这种方式时：打开"任务计划程序"，把 ClaudeRelayJ017 禁用（右键 → 禁用），ClaudeRelay 也保持禁用。
+   用命令也可以：schtasks /Change /TN ClaudeRelayJ017 /DISABLE
+2. 把 {BUNDLE}.tar.gz 传到服务器的家目录。在 PowerShell 里：
+   scp <压缩包所在目录>\{BUNDLE}.tar.gz labserver:~/
+   labserver 是这台电脑上配好的服务器别名。用不了的话，用你平时的 SFTP 工具把它传到服务器的家目录。
+3. 登录服务器：ssh labserver
+
+二、在服务器上
+4. 解包并登记（每个新任务包做一次）：
+   cd ~ && tar xzf {BUNDLE}.tar.gz && bash {BUNDLE}/labrun.sh setup
+5. 看显卡和任务状态：
+   bash ~/auto_jobs/_manual/labrun.sh status
+6. 启动任务。一个任务包占一张卡，放在 status 里标"可用"的卡上：
+   bash ~/auto_jobs/_manual/labrun.sh start <任务名> <卡号>
+   - 卡号是数字，比如 1。
+   - 选的卡比较忙，或者上面已经有我们的任务时，脚本会提醒，输入 yes 才会共用。
+   - 可用的卡不够，就先启动能启动的，过几个小时再看 status，有空卡了再启动剩下的。
+   - start 会在 30 秒后检查一次；如果显示任务已经停了，直接做第 8 步，把结果包发给 Claude。
+{ORDER}
+7. 启动完可以直接断开 ssh，任务在 tmux 里继续跑。
+8. 取结果（随时都可以取，已结束和正在跑的任务都会打包）：
+   bash ~/auto_jobs/_manual/labrun.sh collect
+   屏幕上会显示生成的文件名：~/labrun_results_<日期_时间>.tar.gz
+
+三、把结果带回来
+9. 在实验室电脑的 PowerShell 里下载：
+   scp labserver:~/labrun_results_<日期_时间>.tar.gz <本地目录>
+10. 把这个文件传到你自己的电脑，在对话里发给 Claude。
+
+其他
+- 停止一个任务：bash ~/auto_jobs/_manual/labrun.sh stop <任务名>（要输入 yes 确认）。
+- 已经跑完的任务要重跑，在 start 命令最后加 again。没有和 Claude 确认过不要这样做。
+- 提示找不到 conda.sh 时，按屏幕提示在命令前面加 CONDA_SH=<路径>。
+- 任务目录和 tmux 会话名和以前 relay 的一样：~/auto_jobs/<任务名>/，会话 auto_<任务名>。不要手动删这些目录，也不要手动运行 run.sh。
+- 结果包里服务器的家目录、主机名、IP 和用户名已经替换掉，可以直接发给 Claude。
