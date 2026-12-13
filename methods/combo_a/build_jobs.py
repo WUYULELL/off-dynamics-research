@@ -2,8 +2,11 @@
 
     python methods/combo_a/build_jobs.py --only smoke                     # jobs/j017_comboa_smoke/ (already generated)
     python methods/combo_a/build_jobs.py --only pre [--dest staging]      # pre-experiment j017b, seed 3129
-    python methods/combo_a/build_jobs.py --only expand [--dest staging]   # expanded screening j017c, seed 3130
-                                                                          # (refused until analysis/j017_pre.json says expand)
+    python methods/combo_a/build_jobs.py --only expand [--dest staging]   # (superseded by screen2) original j017c design,
+                                                                          # refused until analysis/j017_pre.json says expand
+    python methods/combo_a/build_jobs.py --only screen2 [--dest staging]  # j017c as registered in PLAN amendment 4:
+                                                                          # otdf_c x6 and otdf_p16 x6 at seed 3130, otdf_c
+                                                                          # on walklegh / walkg05 at seed 3129; 40 h limit
 
 * src/tasks.json is built from the repository: the six phase-2 screening tasks of methods/adaptive_source/src/tasks.json,
   the official OTDF yaml configs, and the j013c manifests (official OT cost files computed on the server, with the
@@ -51,6 +54,14 @@ STAGES = {
                    rule='判定见 research/PLAN.md 的 j017 登记补记二：j017b、j017c 全部结束后运行 '
                         'analysis_tools/j017_merge.py --stage screen，对预实验选定的候选按两条标准判定。'),
 }
+
+# PLAN j017 amendment 4 (2026-12-13): the user skipped the rerun of the timed-out pack and chose otdf_c as the candidate
+# (SynthER dropped) with the otdf_p16 control. The OTDF baseline is j014 rho80 (reproduced bit for bit in j017b).
+SCREEN2 = dict(prefix='j017c', parent='j017b_otdf6_s3129', title='组合A筛查（候选 otdf_c）', max_hours=40.0,
+               rule='判定见 research/PLAN.md 的 j017 登记补记四：三个任务包全部结束后运行 analysis_tools/j017c_merge.py。',
+               packs=[('otdfc', 3130, ['otdf_c'], None),
+                      ('p16', 3130, ['otdf_p16'], None),
+                      ('otdfc_fill', 3129, ['otdf_c'], ['walker2d-morph-leg-hard', 'walker2d-gravity-0.5'])])
 
 SYNTHER_FULL = dict(steps=100000, batch=256, lr=3e-4, width=1024, depth=6, num_samples=1000000, sample_steps=128,
                     sample_batch=100000, diag=dict(memo_samples=5000, sim_samples=1000))
@@ -217,9 +228,34 @@ def build_stage(spec, ref, stage, dest):
     return made
 
 
+def build_screen2(spec, ref, dest):
+    st = SCREEN2
+    root = Path(dest) if Path(dest).is_absolute() else REPO / dest
+    all_tasks = [t['id'] for t in spec['tasks']]
+    made = []
+    for tag, seed, groups, tasks in st['packs']:
+        tasks = list(tasks) if tasks else list(all_tasks)
+        assert set(tasks) <= set(all_tasks), tasks
+        job = '%s_%s_s%d' % (st['prefix'], tag, seed)
+        cfg = dict(job=job, kind='pilot', stage='screen2', tasks=tasks, seeds=[seed], seed_origin=SEED_ORIGIN,
+                   groups=[group_cfg(g) for g in groups], train=dict(TRAIN_FULL),
+                   synther=json.loads(json.dumps(SYNTHER_FULL)), preflight_tasks=list(tasks),
+                   reference=dict((t, {str(seed): ref[t][str(seed)]}) for t in tasks))
+        cfg.update(json.loads(json.dumps(RUNNER)))
+        d = root / job
+        copy_code(d / 'code', cfg)
+        desc = '%s（research/PLAN.md j017 登记补记四）：种子 %d；%s × {%s}，%d 个训练 run；OTDF 官方超参数（每域 128 条、ρ80、' \
+               '权重开启、CVAE 1 万步、100 万步、每 1 万步评估 10 回合）；小损失筛选遗忘率 0.8（前 10 万步线性增加）；' \
+               'otdf_p16 只按 OT 排名保留 16%% 源样本。' % (
+                   st['title'], seed, '、'.join(tasks), ', '.join(groups), len(tasks) * len(groups))
+        write_json(d / 'job.json', job_json(job, desc, st['rule'], st['max_hours'], st['parent']))
+        made.append(d)
+    return made
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--only', required=True, choices=['smoke', 'pre', 'expand'])
+    ap.add_argument('--only', required=True, choices=['smoke', 'pre', 'expand', 'screen2'])
     ap.add_argument('--dest', default='staging', choices=['staging', 'jobs'], help='where the pre / expand folders go')
     args = ap.parse_args()
     if args.only == 'expand':
@@ -231,6 +267,9 @@ def main():
     ref = references(spec, sorted(s['seed'] for s in STAGES.values()))
     if args.only == 'smoke':
         print('smoke:', build_smoke(spec, ref).relative_to(REPO))
+    elif args.only == 'screen2':
+        for d in build_screen2(spec, ref, args.dest):
+            print('screen2: %s' % d.relative_to(REPO))
     else:
         for d in build_stage(spec, ref, args.only, args.dest):
             print('%s: %s' % (args.only, d.relative_to(REPO)))

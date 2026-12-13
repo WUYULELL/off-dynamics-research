@@ -12,7 +12,8 @@
    (expand with otdf_sc, expand with a single module, no expansion), the two-seed screening verdict, exit code 2 on
    a missing summary and exit code 3 when screening is asked for after a no-expansion verdict;
 5. build_jobs.build_stage for both stages into a temporary folder: four single-GPU jobs each, the launcher's run list
-   (two SynthER + six training runs, or six official OTDF runs), j014 references and MANIFEST hashes.
+   (two SynthER + six training runs, or six official OTDF runs), j014 references and MANIFEST hashes;
+6. build_jobs.build_screen2 (PLAN amendment 4) and analysis_tools/j017c_merge.py on fake summaries.
 """
 import ast
 import json
@@ -335,10 +336,84 @@ def check_build():
         shutil.rmtree(str(tmp), ignore_errors=True)
 
 
+def check_screen2():
+    """PLAN amendment 4: j017c packs and analysis_tools/j017c_merge.py."""
+    sys.path.insert(0, str(HERE.parent))
+    sys.path.insert(0, str(SRC))
+    import build_jobs
+    import launcher
+    tmp = Path(tempfile.mkdtemp(prefix='j017c_'))
+    try:
+        spec = build_jobs.make_tasks_json()
+        ref = build_jobs.references(spec, [3129, 3130])
+        dirs = build_jobs.build_screen2(spec, ref, str(tmp))
+        names = sorted(d.name for d in dirs)
+        assert names == ['j017c_otdfc_fill_s3129', 'j017c_otdfc_s3130', 'j017c_p16_s3130'], names
+        expect = dict(j017c_otdfc_s3130=(['otdf_c'], 6, 3130), j017c_p16_s3130=(['otdf_p16'], 6, 3130),
+                      j017c_otdfc_fill_s3129=(['otdf_c'], 2, 3129))
+        for d in dirs:
+            cfg = json.loads((d / 'code' / 'config.json').read_text(encoding='utf-8'))
+            job = json.loads((d / 'job.json').read_text(encoding='utf-8'))
+            groups, n, seed = expect[d.name]
+            assert [g['name'] for g in cfg['groups']] == groups and cfg['seeds'] == [seed] and len(cfg['tasks']) == n
+            assert job['max_hours'] == 40.0 and job['gpus'] == 1 and job['approved_by_user'] is False
+            assert sorted(cfg['reference']) == sorted(cfg['tasks']) and cfg['train']['steps'] == 1000000
+            runs = launcher.build_runs(cfg, spec)
+            assert len(runs) == n and all(r.kind == 'train' and not r.needs for r in runs)
+        fill = json.loads((tmp / 'j017c_otdfc_fill_s3129' / 'code' / 'config.json').read_text(encoding='utf-8'))
+        assert fill['tasks'] == ['walker2d-morph-leg-hard', 'walker2d-gravity-0.5']
+        p16 = [g for g in build_jobs.GROUPS if g['name'] == 'otdf_p16'][0]
+        assert p16 == dict(name='otdf_p16', proportion=0.16)
+    finally:
+        shutil.rmtree(str(tmp), ignore_errors=True)
+
+    sys.path.insert(0, str(REPO / 'analysis_tools'))
+    import j017c_merge as C
+    root = Path(tempfile.mkdtemp(prefix='j017c_merge_'))
+    try:
+        ref = dict(BC=50.0, rho0=49.0, rho80=40.0)
+
+        def write(job, rows, seed):
+            d = root / 'results' / job / 'files' / 'code' / 'outputs'
+            d.mkdir(parents=True)
+            tasks = sorted(set(r['task'] for r in rows))
+            (d / 'summary.json').write_text(json.dumps(dict(runs=rows, reference=dict((t, {seed: ref}) for t in tasks))))
+
+        four = [C.TASKS[i] for i in (0, 1, 3, 4)]
+        write('j017b_a_s3129', [dict(task=t, group=g, seed=3129, last5=50.0 if g == 'otdf_c' else 1.0)
+                                for t in four for g in ('otdf_s', 'otdf_c', 'otdf_sc')], '3129')
+        write('j017b_otdf6_s3129', [dict(task=t, group='otdf', seed=3129, last5=40.0) for t in C.TASKS], '3129')
+        write('j017c_otdfc_fill_s3129', [dict(task=t, group='otdf_c', seed=3129, last5=30.0) for t in (C.TASKS[2], C.TASKS[5])], '3129')
+        write('j017c_otdfc_s3130', [dict(task=t, group='otdf_c', seed=3130, last5=46.0) for t in C.TASKS], '3130')
+        rc, txt = _run([sys.executable, str(REPO / 'analysis_tools' / 'j017c_merge.py'), '--repo', str(root)])
+        assert rc == 2 and 'INCOMPLETE' in txt and 'otdf_p16' in txt, txt[-1500:]
+        write('j017c_p16_s3130', [dict(task=t, group='otdf_p16', seed=3130, last5=42.0) for t in C.TASKS], '3130')
+        rc, txt = _run([sys.executable, str(REPO / 'analysis_tools' / 'j017c_merge.py'), '--repo', str(root)])
+        assert rc == 0, txt[-1500:]
+        out = json.loads((root / 'analysis' / 'j017c_screen.json').read_text())
+        v = out['verdict']
+        # otdf_c means: four tasks (50+46)/2 = 48, two tasks (30+46)/2 = 38 against otdf 40 -> 4 wins, mean 44.67 > 40
+        assert v['criterion_2_tasks_at_or_above_otdf'] == 4 and v['screening_passed'] is True, v
+        assert abs(v['six_task_mean'] - (4 * 48.0 + 2 * 38.0) / 6) < 1e-9 and v['otdf_six_task_mean'] == 40.0
+        assert abs(out['descriptive']['otdf_c_minus_otdf_p16_seed3130']['six'] - 4.0) < 1e-9
+        write('j017c_dup_s3129', [dict(task=C.TASKS[2], group='otdf_c', seed=3129, last5=1.0)], '3129')
+        rc, txt = _run([sys.executable, str(REPO / 'analysis_tools' / 'j017c_merge.py'), '--repo', str(root)])
+        assert rc != 0 and 'found twice' in txt, txt[-800:]
+        print('6. j017c: three packs (otdf_c x6 s3130, otdf_p16 x6 s3130, otdf_c x2 s3129), merge verdict, missing and duplicate cells')
+    finally:
+        shutil.rmtree(str(root), ignore_errors=True)
+
+
+def _run(cmd):
+    p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    return p.returncode, p.stdout.decode('utf-8', 'replace')
+
+
 if __name__ == '__main__':
     check_syntax()
     check_loaders()
     check_launcher()
     check_merge()
     check_build()
+    check_screen2()
     print('all local checks passed')

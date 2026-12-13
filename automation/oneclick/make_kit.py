@@ -6,7 +6,7 @@ status.sh, and the results are packed automatically when everything has finished
         --reuse j017b_hopfootm_walkthih_s3129=~/auto_jobs/j017b_hopfootm_walkthih_s3129 \
         --plan-text "..." --estimate "..." [--max-gpus 3]
 
-Each job's code/ is copied from jobs/<ID>/code (CRLF -> LF for text files, mode 755 for *.sh); max_hours and
+Each job's code/ is copied from <jobs-dir>/<ID>/code (jobs/ or staging/) (CRLF -> LF for text files, mode 755 for *.sh); max_hours and
 conda_env come from jobs/<ID>/job.json. plan.txt lines: <phase> <ID> <hours> <env> [<reuse path>], with phase gate
 (must pass before anything else starts), main, or reuse (old result used when it finished cleanly, else run as main).
 """
@@ -47,27 +47,27 @@ def add_dir_files(tar, src, prefix):
             add(tar, prefix + rel, data, 0o755 if fn.endswith('.sh') else 0o644)
 
 
-def job_info(jid):
+def job_info(jid, jobs_dir='jobs'):
     if not ID_RE.match(jid):
         raise SystemExit('bad job id: %s' % jid)
-    p = REPO / 'jobs' / jid / 'job.json'
-    if not p.is_file() or not (REPO / 'jobs' / jid / 'code' / 'run.sh').is_file():
-        raise SystemExit('jobs/%s is incomplete' % jid)
+    p = REPO / jobs_dir / jid / 'job.json'
+    if not p.is_file() or not (REPO / jobs_dir / jid / 'code' / 'run.sh').is_file():
+        raise SystemExit('%s/%s is incomplete' % (jobs_dir, jid))
     job = json.loads(p.read_text(encoding='utf-8'))
     return '%g' % float(job['max_hours']), job.get('conda_env', 'offdynamics38')
 
 
-def build(name, gate, main, reuse, plan_text, estimate, out_dir, max_gpus=None):
+def build(name, gate, main, reuse, plan_text, estimate, out_dir, max_gpus=None, jobs_dir='jobs'):
     if not ID_RE.match(name) or '.' in name:
         raise SystemExit('bad kit name: %s' % name)
     rows = []
     for phase, ids in (('gate', gate), ('main', main)):
         for jid in ids:
-            hours, env = job_info(jid)
+            hours, env = job_info(jid, jobs_dir)
             rows.append('%-6s %-34s %-5s %s' % (phase, jid, hours, env))
     for spec in reuse:
         jid, path = spec.split('=', 1)
-        hours, env = job_info(jid)
+        hours, env = job_info(jid, jobs_dir)
         if ' ' in path:
             raise SystemExit('reuse path must not contain spaces: %s' % path)
         rows.append('%-6s %-34s %-5s %-14s %s' % ('reuse', jid, hours, env, path))
@@ -92,8 +92,8 @@ def build(name, gate, main, reuse, plan_text, estimate, out_dir, max_gpus=None):
         add(tar, '%s/plan.txt' % name, plan.encode('utf-8'))
         add(tar, '%s/步骤说明.txt' % name, steps.replace('\n', '\r\n').encode('utf-8'))
         for jid in list(gate) + list(main) + [r.split('=', 1)[0] for r in reuse]:
-            add_dir_files(tar, REPO / 'jobs' / jid / 'code', '%s/jobs/%s/code/' % (name, jid))
-            add(tar, '%s/jobs/%s/job.json' % (name, jid), (REPO / 'jobs' / jid / 'job.json').read_bytes())
+            add_dir_files(tar, REPO / jobs_dir / jid / 'code', '%s/jobs/%s/code/' % (name, jid))
+            add(tar, '%s/jobs/%s/job.json' % (name, jid), (REPO / jobs_dir / jid / 'job.json').read_bytes())
     return out, plan, steps
 
 
@@ -106,9 +106,10 @@ def main():
     ap.add_argument('--plan-text', default='', help='lines for {PLAN} in the instructions')
     ap.add_argument('--estimate', default='', help='text for {ESTIMATE}')
     ap.add_argument('--max-gpus', type=int)
+    ap.add_argument('--jobs-dir', default='jobs', help='repository folder that holds the job folders (jobs or staging)')
     ap.add_argument('--out', default='.')
     a = ap.parse_args()
-    out, plan, _ = build(a.name, a.gate, a.main, a.reuse, a.plan_text, a.estimate, a.out, a.max_gpus)
+    out, plan, _ = build(a.name, a.gate, a.main, a.reuse, a.plan_text, a.estimate, a.out, a.max_gpus, a.jobs_dir)
     print(plan)
     print(out, '%.1f KB' % (out.stat().st_size / 1024.0))
 
