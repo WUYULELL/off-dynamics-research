@@ -1,0 +1,341 @@
+{
+  "job": "j017b_walkg20_hoplegm_s3129",
+  "kind": "pilot",
+  "time": "2026-12-12T14:23:44Z",
+  "metric": "Last5 = mean of the last five evaluation means (10 episodes each, target environment, normalised score)",
+  "seeds": [
+    3129
+  ],
+  "preflight_passed": true,
+  "complete": true,
+  "groups": [
+    "otdf_s",
+    "otdf_c",
+    "otdf_sc"
+  ],
+  "tasks": {
+    "walker2d-gravity-2.0": {
+      "otdf_s": {
+        "per_seed": {
+          "3129": 35.5004922726079
+        },
+        "mean": 35.5004922726079,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_c": {
+        "per_seed": {
+          "3129": 39.95978940794714
+        },
+        "mean": 39.95978940794714,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_sc": {
+        "per_seed": {
+          "3129": 38.23408347888124
+        },
+        "mean": 38.23408347888124,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "otdf_s": {
+        "per_seed": {
+          "3129": 44.43133499764538
+        },
+        "mean": 44.43133499764538,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_c": {
+        "per_seed": {
+          "3129": 43.318420480787225
+        },
+        "mean": 43.318420480787225,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_sc": {
+        "per_seed": {
+          "3129": 38.523578876862345
+        },
+        "mean": 38.523578876862345,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "reference": {
+    "walker2d-gravity-2.0": {
+      "3129": {
+        "BC": 41.51189395057584,
+        "rho0": 38.30351719166397,
+        "rho80": 35.32378471622674
+      }
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "3129": {
+        "BC": 40.54437062032502,
+        "rho0": 38.90975470005133,
+        "rho80": 41.988393189642785
+      }
+    }
+  },
+  "fidelity": {},
+  "coteach_final": {
+    "otdf_c__walkg20__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.55,
+      "kept_in_ot_top": 0.2,
+      "td_src_mean": 35.585975646972656,
+      "td_tar_mean": 1.1485435962677002,
+      "td_kept_mean": 0.15902657806873322
+    },
+    "otdf_sc__walkg20__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.4,
+      "kept_in_ot_top": 0.1,
+      "td_src_mean": 53.25254821777344,
+      "td_tar_mean": 3.2871642112731934,
+      "td_kept_mean": 0.18915756046772003
+    },
+    "otdf_c__hoplegm__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.45,
+      "kept_in_ot_top": 0.25,
+      "td_src_mean": 43.74355697631836,
+      "td_tar_mean": 0.6461101770401001,
+      "td_kept_mean": 0.20466002821922302
+    },
+    "otdf_sc__hoplegm__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.5,
+      "kept_in_ot_top": 0.15,
+      "td_src_mean": 41.43946075439453,
+      "td_tar_mean": 0.4531981945037842,
+      "td_kept_mean": 0.21845591068267822
+    }
+  },
+  "synther": {
+    "synther__walkg20__s3129": {
+      "task": "walker2d-gravity-2.0",
+      "seed": 3129,
+      "final_loss": 0.12075917422771454,
+      "train_seconds": 1065.9532810039964,
+      "sample_seconds": 483.47421233200293,
+      "rows_synthetic": 1000000,
+      "npz_sha256": "2eb29ef4e3b225f16a3ad142bb8188544af65e71a1363b9674d17a1735c44f09",
+      "diagnostics": {
+        "clipped_action_fraction": 0.0018598333333333333,
+        "real": {
+          "reward_mean": 3.4295554161071777,
+          "reward_std": 1.1637011766433716,
+          "terminal_rate": 0.0018003600720144029
+        },
+        "synthetic": {
+          "reward_mean": 3.4171183109283447,
+          "reward_std": 1.1536304950714111,
+          "terminal_rate": 0.001026
+        },
+        "memorisation": {
+          "n": 4999,
+          "synthetic_nn_median": 0.26479795575141907,
+          "real_loo_nn_median": 0.41706421971321106,
+          "ratio": 0.6349093094907639,
+          "near_copy_fraction": 0.013402680536107221
+        },
+        "dynamics_synthetic": {
+          "n": 1000,
+          "state_rmse_median": 0.016314495877322713,
+          "state_rmse_mean": 0.056139047027558564,
+          "state_rmse_p90": 0.1311715888679594,
+          "reward_abs_err_median": 0.006430887990470868,
+          "reward_abs_err_mean": 0.009846270435556609,
+          "terminal_agreement": 0.999
+        },
+        "dynamics_real_recorded": {
+          "n": 1000,
+          "state_rmse_median": 0.001168405251662597,
+          "state_rmse_mean": 0.044367050742436305,
+          "state_rmse_p90": 0.11713690507356206,
+          "reward_abs_err_median": 2.5337490516808003e-06,
+          "reward_abs_err_mean": 0.004113249821751515,
+          "terminal_agreement": 1.0
+        }
+      }
+    },
+    "synther__hoplegm__s3129": {
+      "task": "hopper-kinematic-legjnt-medium",
+      "seed": 3129,
+      "final_loss": 0.15779294148087503,
+      "train_seconds": 1022.7291083070013,
+      "sample_seconds": 482.0089455359994,
+      "rows_synthetic": 1000000,
+      "npz_sha256": "71621a095832be0a972e3940899de35c4e6ac688d403325ff5e5c41893bf1137",
+      "diagnostics": {
+        "clipped_action_fraction": 0.000522,
+        "real": {
+          "reward_mean": 3.377295732498169,
+          "reward_std": 0.8223006725311279,
+          "terminal_rate": 0.002400480096019204
+        },
+        "synthetic": {
+          "reward_mean": 3.378267288208008,
+          "reward_std": 0.8112919926643372,
+          "terminal_rate": 0.001495
+        },
+        "memorisation": {
+          "n": 4999,
+          "synthetic_nn_median": 0.16477303206920624,
+          "real_loo_nn_median": 0.27721306681632996,
+          "ratio": 0.5943912888434588,
+          "near_copy_fraction": 0.0
+        },
+        "dynamics_synthetic": {
+          "n": 1000,
+          "state_rmse_median": 0.00583932319674151,
+          "state_rmse_mean": 0.01709883968286822,
+          "state_rmse_p90": 0.014934052794539915,
+          "reward_abs_err_median": 0.0030520610291957517,
+          "reward_abs_err_mean": 0.004059489051565771,
+          "terminal_agreement": 1.0
+        },
+        "dynamics_real_recorded": {
+          "n": 1000,
+          "state_rmse_median": 1.098942301674418e-07,
+          "state_rmse_mean": 0.004620512280146221,
+          "state_rmse_p90": 2.521008800383492e-07,
+          "reward_abs_err_median": 8.017473462906821e-08,
+          "reward_abs_err_mean": 0.0006349229856174694,
+          "terminal_agreement": 1.0
+        }
+      }
+    }
+  },
+  "failures": [],
+  "runs": [
+    {
+      "run": "otdf_s__walkg20__s3129",
+      "task": "walker2d-gravity-2.0",
+      "seed": 3129,
+      "group": "otdf_s",
+      "last5": 35.5004922726079,
+      "final": 35.72073950306957,
+      "best_point": 57.39417165531103,
+      "length_last5": 523.1800000000001,
+      "steps": 1000000,
+      "steps_per_second": 14.760409602478633,
+      "eval_seconds": 8081.309055687976,
+      "points": 100,
+      "wall_hours": 21.095845778580838,
+      "learner": "OTDF",
+      "first_eval": 6.340001809164865
+    },
+    {
+      "run": "otdf_c__walkg20__s3129",
+      "task": "walker2d-gravity-2.0",
+      "seed": 3129,
+      "group": "otdf_c",
+      "last5": 39.95978940794714,
+      "final": 40.66944610441708,
+      "best_point": 57.437678414188234,
+      "length_last5": 586.8399999999999,
+      "steps": 1000000,
+      "steps_per_second": 15.015055838834192,
+      "eval_seconds": 9029.987803788026,
+      "points": 100,
+      "wall_hours": 21.039887973818605,
+      "learner": "OTDFCoTeach",
+      "first_eval": 10.280239593253985
+    },
+    {
+      "run": "otdf_sc__walkg20__s3129",
+      "task": "walker2d-gravity-2.0",
+      "seed": 3129,
+      "group": "otdf_sc",
+      "last5": 38.23408347888124,
+      "final": 38.39736417453232,
+      "best_point": 48.30568255783069,
+      "length_last5": 559.5600000000001,
+      "steps": 1000000,
+      "steps_per_second": 14.566871501331107,
+      "eval_seconds": 8334.726646248004,
+      "points": 100,
+      "wall_hours": 21.416417513850558,
+      "learner": "OTDFCoTeach",
+      "first_eval": 6.420478796769001
+    },
+    {
+      "run": "otdf_s__hoplegm__s3129",
+      "task": "hopper-kinematic-legjnt-medium",
+      "seed": 3129,
+      "group": "otdf_s",
+      "last5": 44.43133499764538,
+      "final": 44.541759057551516,
+      "best_point": 92.34648433357708,
+      "length_last5": 425.9799999999999,
+      "steps": 1000000,
+      "steps_per_second": 14.599104220050155,
+      "eval_seconds": 6716.962949996028,
+      "points": 100,
+      "wall_hours": 20.923117277730555,
+      "learner": "OTDF",
+      "first_eval": 92.34648433357708
+    },
+    {
+      "run": "otdf_c__hoplegm__s3129",
+      "task": "hopper-kinematic-legjnt-medium",
+      "seed": 3129,
+      "group": "otdf_c",
+      "last5": 43.318420480787225,
+      "final": 41.916122349761416,
+      "best_point": 97.53750051058992,
+      "length_last5": 407.58000000000004,
+      "steps": 1000000,
+      "steps_per_second": 15.052630533484859,
+      "eval_seconds": 6680.582473403032,
+      "points": 100,
+      "wall_hours": 20.343054578690275,
+      "learner": "OTDFCoTeach",
+      "first_eval": 97.53750051058992
+    },
+    {
+      "run": "otdf_sc__hoplegm__s3129",
+      "task": "hopper-kinematic-legjnt-medium",
+      "seed": 3129,
+      "group": "otdf_sc",
+      "last5": 38.523578876862345,
+      "final": 38.296941241277445,
+      "best_point": 99.48680221095101,
+      "length_last5": 361.02,
+      "steps": 1000000,
+      "steps_per_second": 14.384289920781818,
+      "eval_seconds": 5955.743293217965,
+      "points": 100,
+      "wall_hours": 20.995409188276394,
+      "learner": "OTDFCoTeach",
+      "first_eval": 99.48680221095101
+    }
+  ],
+  "extra_runs": []
+}

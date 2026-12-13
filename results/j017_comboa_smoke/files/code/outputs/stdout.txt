@@ -1,0 +1,24 @@
+[launcher 2026-12-11T12:47:44Z] job j017_comboa_smoke (smoke), CUDA_VISIBLE_DEVICES=3
+[launcher 2026-12-11T12:49:43Z] preflight passed (9 checks)
+[launcher 2026-12-11T12:49:43Z] start synther__hoplegm__s3129 (attempt 0, 1 running)
+[launcher 2026-12-11T12:49:43Z] status pending=8, running=1
+[launcher 2026-12-11T12:49:54Z] start otdf__hoplegm__s3129 (attempt 0, 2 running)
+[launcher 2026-12-11T12:50:04Z] start otdf_fix__hoplegm__s3129 (attempt 0, 3 running)
+[launcher 2026-12-11T12:50:14Z] start otdf_c__hoplegm__s3129 (attempt 0, 4 running)
+[launcher 2026-12-11T12:50:24Z] start otdf_p16__hoplegm__s3129 (attempt 0, 5 running)
+[launcher 2026-12-11T12:50:34Z] start fid_rho80__walklegh__s3129 (attempt 0, 6 running)
+[launcher 2026-12-11T12:50:44Z] done synther__hoplegm__s3129 (0.0 h)
+[launcher 2026-12-11T12:50:45Z] start otdf_s__hoplegm__s3129 (attempt 0, 6 running)
+[launcher 2026-12-11T12:55:06Z] done otdf_fix__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-11T12:55:11Z] done otdf__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-11T12:55:11Z] start otdf_sc__hoplegm__s3129 (attempt 0, 5 running)
+[launcher 2026-12-11T12:55:21Z] done otdf_c__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-11T12:55:21Z] start fid_rho0__walklegh__s3129 (attempt 0, 5 running)
+[launcher 2026-12-11T12:55:26Z] done otdf_p16__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-11T12:55:51Z] done otdf_s__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-11T12:59:47Z] status completed=6, running=3
+[launcher 2026-12-11T12:59:52Z] done otdf_sc__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-11T13:02:38Z] done fid_rho80__walklegh__s3129 (0.2 h)
+[launcher 2026-12-11T13:06:14Z] done fid_rho0__walklegh__s3129 (0.2 h)
+[launcher 2026-12-11T13:06:14Z] status completed=9
+[launcher 2026-12-11T13:06:14Z] all 9 runs completed

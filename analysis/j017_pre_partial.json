@@ -1,0 +1,116 @@
+{
+  "note": "DESCRIPTIVE ONLY. Registered rule (PLAN j017 amendment 2) needs all 24 cells; 6 missing because j017b_walklegh_walkg05_s3129 hit the 23 h limit (amendment 3). Seed 3129, Last5.",
+  "complete_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard"
+  ],
+  "missing": [
+    "walker2d-morph-leg-hard x {otdf_s, otdf_c, otdf_sc}",
+    "walker2d-gravity-0.5 x {otdf_s, otdf_c, otdf_sc}"
+  ],
+  "per_task": {
+    "hopper-kinematic-footjnt-medium": {
+      "otdf": 39.18084004129894,
+      "otdf_s": 39.5426715830861,
+      "otdf_c": 76.08037870478104,
+      "otdf_sc": 73.27905578112764,
+      "j014_BC": 76.25259377756689,
+      "j014_rho0": 77.57925130978943,
+      "j014_rho80": 39.18084004129894
+    },
+    "walker2d-gravity-2.0": {
+      "otdf": 35.32378471622674,
+      "otdf_s": 35.5004922726079,
+      "otdf_c": 39.95978940794714,
+      "otdf_sc": 38.23408347888124,
+      "j014_BC": 41.51189395057584,
+      "j014_rho0": 38.30351719166397,
+      "j014_rho80": 35.32378471622674
+    },
+    "walker2d-morph-leg-hard": {
+      "otdf": 14.154680590660794,
+      "j014_BC": 61.5378925038151,
+      "j014_rho0": 57.040537695020966,
+      "j014_rho80": 14.154680590660794
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "otdf": 41.988393189642785,
+      "otdf_s": 44.43133499764538,
+      "otdf_c": 43.318420480787225,
+      "otdf_sc": 38.523578876862345,
+      "j014_BC": 40.54437062032502,
+      "j014_rho0": 38.90975470005133,
+      "j014_rho80": 41.988393189642785
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "otdf": 70.6619500476922,
+      "otdf_s": 51.317861277945,
+      "otdf_c": 60.97878251748667,
+      "otdf_sc": 53.53626971782844,
+      "j014_BC": 46.94721746347274,
+      "j014_rho0": 42.37057244834081,
+      "j014_rho80": 70.6619500476922
+    },
+    "walker2d-gravity-0.5": {
+      "otdf": 38.50986341827951,
+      "j014_BC": 24.80110065016185,
+      "j014_rho0": 34.74044351751186,
+      "j014_rho80": 38.50986341827951
+    }
+  },
+  "four_task_mean": {
+    "otdf": 46.78874199871517,
+    "otdf_s": 42.69809003282109,
+    "otdf_c": 55.08434277775052,
+    "otdf_sc": 50.89324696367491,
+    "j014_BC": 51.31401895298512,
+    "j014_rho0": 49.29077391246138
+  },
+  "minus_otdf": {
+    "otdf_s": {
+      "hopper-kinematic-footjnt-medium": 0.36183154178715426,
+      "walker2d-gravity-2.0": 0.1767075563811602,
+      "hopper-kinematic-legjnt-medium": 2.442941808002594,
+      "walker2d-kinematic-thighjnt-hard": -19.344088769747202
+    },
+    "otdf_c": {
+      "hopper-kinematic-footjnt-medium": 36.8995386634821,
+      "walker2d-gravity-2.0": 4.636004691720402,
+      "hopper-kinematic-legjnt-medium": 1.3300272911444395,
+      "walker2d-kinematic-thighjnt-hard": -9.68316753020553
+    },
+    "otdf_sc": {
+      "hopper-kinematic-footjnt-medium": 34.098215739828696,
+      "walker2d-gravity-2.0": 2.9102987626544987,
+      "hopper-kinematic-legjnt-medium": -3.4648143127804403,
+      "walker2d-kinematic-thighjnt-hard": -17.125680329863762
+    }
+  },
+  "tasks_at_or_above_otdf": {
+    "otdf_s": 3,
+    "otdf_c": 3,
+    "otdf_sc": 2
+  },
+  "otdf_sc_minus_otdf_c": {
+    "hopper-kinematic-footjnt-medium": -2.8013229236534016,
+    "walker2d-gravity-2.0": -1.725705929065903,
+    "hopper-kinematic-legjnt-medium": -4.79484160392488,
+    "walker2d-kinematic-thighjnt-hard": -7.442512799658232
+  },
+  "reproduction_otdf_minus_j014_rho80": {
+    "hopper-kinematic-footjnt-medium": 0.0,
+    "walker2d-gravity-2.0": 0.0,
+    "walker2d-morph-leg-hard": 0.0,
+    "hopper-kinematic-legjnt-medium": 0.0,
+    "walker2d-kinematic-thighjnt-hard": 0.0,
+    "walker2d-gravity-0.5": 0.0
+  },
+  "smoke": {
+    "preflight": true,
+    "all_runs_completed": true,
+    "synther_finite": true,
+    "fidelity_bitwise": true
+  }
+}

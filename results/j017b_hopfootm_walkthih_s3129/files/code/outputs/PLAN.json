@@ -1,0 +1,58 @@
+[
+  {
+    "id": "synther__hopfootm__s3129",
+    "kind": "synther",
+    "task": "hopper-kinematic-footjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_s__hopfootm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-footjnt-medium",
+    "seed": 3129,
+    "needs": "synther__hopfootm__s3129"
+  },
+  {
+    "id": "otdf_c__hopfootm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-footjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_sc__hopfootm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-footjnt-medium",
+    "seed": 3129,
+    "needs": "synther__hopfootm__s3129"
+  },
+  {
+    "id": "synther__walkthih__s3129",
+    "kind": "synther",
+    "task": "walker2d-kinematic-thighjnt-hard",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_s__walkthih__s3129",
+    "kind": "train",
+    "task": "walker2d-kinematic-thighjnt-hard",
+    "seed": 3129,
+    "needs": "synther__walkthih__s3129"
+  },
+  {
+    "id": "otdf_c__walkthih__s3129",
+    "kind": "train",
+    "task": "walker2d-kinematic-thighjnt-hard",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_sc__walkthih__s3129",
+    "kind": "train",
+    "task": "walker2d-kinematic-thighjnt-hard",
+    "seed": 3129,
+    "needs": "synther__walkthih__s3129"
+  }
+]

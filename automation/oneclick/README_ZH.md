@@ -11,6 +11,7 @@
 | `status.sh` | 只读：总体状态、等待原因、显卡占用、每个任务的状态和进度 |
 | `stop.sh` | 只结束本套件自己的 tmux 会话（会话名以套件名开头），要输入 yes |
 | `export.sh` | 打包结果；全部结束时调度器会自动运行一次 |
+| `rerun.sh` | `rerun.sh <任务> [小时]`：重跑一个已结束（出错或超时）的任务，保留已完成的 run，可改时间上限；不算意外中断 |
 | `config.txt` | 卡数上限、空闲标准、内存 / CPU / 磁盘门槛、nice 等级 |
 | `plan.txt` | 每行：阶段、任务名、上限小时、conda 环境、沿用目录（reuse 才有） |
 | `jobs/<任务>/` | 任务代码（与仓库 jobs/<任务>/ 相同）和 job.json |
@@ -33,5 +34,10 @@
 ```
 python automation/oneclick/make_kit.py --name <套件名> --gate <冒烟任务> --main <正式任务...> \
     --reuse <任务>=<服务器上的旧目录> --plan-text "<说明里的计划>" --estimate "<预计用时>" --out <目录>
+python automation/oneclick/make_rerun_pack.py --name <包名> --kit <套件名> --job <任务> --hours <小时> --note "..." --estimate "..."
 python automation/oneclick/test_oneclick.py      # 本地端到端测试（可控的假 nvidia-smi、真 tmux）
 ```
+
+## 经验
+
+- 服务器 4 张卡常被多人同时使用。j017b 的模块组任务包（6 个 run 一张卡）只有约 15 步/秒，100 万步要 21–23 小时；23 小时上限不够。以后模块组任务包的上限设为 40 小时。

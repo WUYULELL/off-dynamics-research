@@ -6,13 +6,20 @@
       "time": "2026-12-09T16:02:28+08:00",
       "state": "running",
       "note": "第 1 次运行，GPU=0，上限 23 小时"
+    },
+    {
+      "time": "2026-12-13T09:49:29+08:00",
+      "state": "completed",
+      "note": "人工中转（labrun.sh，j017_run_20261211_results_20261213_064013）"
     }
   ],
-  "state": "running",
-  "note": "第 1 次运行，GPU=0，上限 23 小时",
+  "state": "completed",
+  "note": "人工中转（labrun.sh，j017_run_20261211_results_20261213_064013）",
   "gpus": "0",
-  "started_at": "2026-12-09T16:02:28+08:00",
+  "started_at": "2026-12-09T16:02:29+08:00",
   "max_hours": 23.0,
   "remote_dir": "~/auto_jobs/j017b_hopfootm_walkthih_s3129",
-  "updated_at": "2026-12-09T16:02:28+08:00"
+  "updated_at": "2026-12-13T09:49:29+08:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-10T10:13:20+08:00"
 }

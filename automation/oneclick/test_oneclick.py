@@ -6,6 +6,7 @@ inner.sh, the real tmux with its own socket directory, short fake jobs that log 
      two on one card; a finished old run is reused, not rerun; results exported (scrubbed) and imported; a tmux
      session that is not ours survives.
   B  smoke gate fails -> everything stops, no main job starts, start.sh refuses to restart.
+     rerun.sh on a timed-out job: new time limit, not counted as a crash, results packed again.
   C  old run not reusable -> rerun; a job whose tmux session dies is rerun (attempt 2); stop.sh stops only our
      sessions; start.sh resumes and finishes.
 
@@ -186,6 +187,23 @@ def main():
         assert ms['reused'] and ms['exit_code'] == 0, ms
         assert (repo / 'results/fake_c/files/code/outputs/summary.json').is_file()
         rc, o = sh(['tmux', 'has-session', '-t', 'other_user_job'], env)
+
+        # rerun of a job that timed out: new time limit, counted as a manual rerun, results packed again
+        rc, o = sh(['bash', str(kit / 'rerun.sh'), 'fake_r', '2'], env, check=False)
+        assert rc == 2 and '只有已经结束的任务才能重跑' in o, o                 # reused job cannot be rerun
+        (kit / 'state/fake_c/exit').write_text('124\n')
+        rc, o = sh(['bash', str(kit / 'rerun.sh'), 'fake_c', '2'], env, stdin='no\n', check=False)
+        assert rc == 1 and '没有重跑' in o, o
+        rc, o = sh(['bash', str(kit / 'rerun.sh'), 'fake_c', '2'], env, stdin='yes\n')
+        assert '已开始' in o, o
+        wait_for(lambda: (kit / 'state/all_done').is_file(), 60, 'all done after rerun')
+        assert (kit / 'state/fake_c/exit').read_text().strip() == '0' and (kit / 'state/fake_c/attempt').read_text().strip() == '2'
+        assert not (kit / 'state/fake_c/crashes').exists()
+        plan_c = [l.split() for l in (kit / 'plan.txt').read_text().split('\n') if l.split()[1:2] == ['fake_c']]
+        assert plan_c[0][2] == '2', plan_c
+        log = (kit / 'logs/scheduler.log').read_text()
+        assert '用户重跑 fake_c' in log and '手动停止的，会重跑' in log, log[-600:]
+        assert len(list((kit / 'exports').glob('*.tar.gz'))) == 2
 
         # ---------------- B
         (home / 'gpus.csv').write_text(ALL_FREE)

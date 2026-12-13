@@ -1,0 +1,37 @@
+{
+  "time": "2026-12-12T14:23:44Z",
+  "runs": {
+    "synther__walkg20__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_s__walkg20__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_c__walkg20__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_sc__walkg20__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "synther__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_s__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_c__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_sc__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    }
+  }
+}

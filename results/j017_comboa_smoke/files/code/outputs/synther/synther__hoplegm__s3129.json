@@ -1,0 +1,74 @@
+{
+  "run": "synther__hoplegm__s3129",
+  "task": "hopper-kinematic-legjnt-medium",
+  "seed": 3129,
+  "rows_real": 4999,
+  "rows_synthetic": 20000,
+  "npz": "data/synth_hoplegm_s3129.npz",
+  "npz_sha256": "a6e77a016754ee9ebc97fc3243feeb793236056313e7ab85386cbdee540fe2b4",
+  "ckpt": "data/synther_hoplegm_s3129.pt",
+  "loss_log": [
+    [
+      1000,
+      0.3942267045378685
+    ],
+    [
+      2000,
+      0.2777766063809395
+    ]
+  ],
+  "final_loss": 0.2777766063809395,
+  "train_seconds": 53.92309848799778,
+  "sample_seconds": 1.5965001519944053,
+  "diagnostics": {
+    "clipped_action_fraction": 0.045816666666666665,
+    "real": {
+      "reward_mean": 3.377295732498169,
+      "reward_std": 0.8223006725311279,
+      "terminal_rate": 0.002400480096019204
+    },
+    "synthetic": {
+      "reward_mean": 3.3659191131591797,
+      "reward_std": 0.807678759098053,
+      "terminal_rate": 0.0
+    },
+    "memorisation": {
+      "n": 2000,
+      "synthetic_nn_median": 0.9373974800109863,
+      "real_loo_nn_median": 0.27721306681632996,
+      "ratio": 3.381505391418174,
+      "near_copy_fraction": 0.0
+    },
+    "dynamics_synthetic": {
+      "n": 200,
+      "state_rmse_median": 0.05087235700424343,
+      "state_rmse_mean": 0.0690672572723216,
+      "state_rmse_p90": 0.119551493009233,
+      "reward_abs_err_median": 0.020773036622588892,
+      "reward_abs_err_mean": 0.02830337653679871,
+      "terminal_agreement": 1.0
+    },
+    "dynamics_real_recorded": {
+      "n": 200,
+      "state_rmse_median": 1.059298589522046e-07,
+      "state_rmse_mean": 0.006653817392779958,
+      "state_rmse_p90": 2.6426124379791194e-07,
+      "reward_abs_err_median": 8.192949851881792e-08,
+      "reward_abs_err_mean": 0.0008238548671230706,
+      "terminal_agreement": 1.0
+    }
+  },
+  "settings": {
+    "steps": 2000,
+    "batch": 256,
+    "lr": 0.0003,
+    "width": 1024,
+    "depth": 6,
+    "num_samples": 20000,
+    "sample_steps": 32,
+    "sample_batch": 20000
+  },
+  "gpu_peak_allocated_bytes": 349535744,
+  "torch": "1.11.0+cu113",
+  "ended": 1796993442.3845725
+}

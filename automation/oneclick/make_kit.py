@@ -23,7 +23,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 TEXT_EXT = {'.sh', '.py', '.json', '.md', '.yaml', '.yml', '.txt', '.cfg', '.ini', '.csv'}
 ID_RE = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$')
-SCRIPTS = ['common.sh', 'scheduler.sh', 'start.sh', 'status.sh', 'stop.sh', 'export.sh']
+SCRIPTS = ['common.sh', 'scheduler.sh', 'start.sh', 'status.sh', 'stop.sh', 'export.sh', 'rerun.sh']
 
 
 def add(tar, name, data, mode=0o644):

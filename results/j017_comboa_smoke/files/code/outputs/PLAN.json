@@ -1,0 +1,65 @@
+[
+  {
+    "id": "synther__hoplegm__s3129",
+    "kind": "synther",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_fix__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_s__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": "synther__hoplegm__s3129"
+  },
+  {
+    "id": "otdf_c__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_sc__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": "synther__hoplegm__s3129"
+  },
+  {
+    "id": "otdf_p16__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "fid_rho80__walklegh__s3129",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "fid_rho0__walklegh__s3129",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": null
+  }
+]

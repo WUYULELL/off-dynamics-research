@@ -1,0 +1,114 @@
+[
+  {
+    "time": "2026-12-09T08:04:12Z",
+    "event": "start",
+    "run": "synther__hopfootm__s3129",
+    "attempt": 0,
+    "run_kind": "synther"
+  },
+  {
+    "time": "2026-12-09T08:04:32Z",
+    "event": "start",
+    "run": "otdf_c__hopfootm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-09T08:04:52Z",
+    "event": "start",
+    "run": "synther__walkthih__s3129",
+    "attempt": 0,
+    "run_kind": "synther"
+  },
+  {
+    "time": "2026-12-09T08:05:12Z",
+    "event": "start",
+    "run": "otdf_c__walkthih__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-09T08:26:29Z",
+    "event": "completed",
+    "run": "synther__hopfootm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-09T08:26:29Z",
+    "event": "start",
+    "run": "otdf_s__hopfootm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-09T08:26:34Z",
+    "event": "completed",
+    "run": "synther__walkthih__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-09T08:26:49Z",
+    "event": "start",
+    "run": "otdf_sc__hopfootm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-09T08:27:09Z",
+    "event": "start",
+    "run": "otdf_s__walkthih__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-09T08:27:29Z",
+    "event": "start",
+    "run": "otdf_sc__walkthih__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-10T01:17:11Z",
+    "event": "completed",
+    "run": "otdf_s__hopfootm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-10T01:19:37Z",
+    "event": "completed",
+    "run": "otdf_c__walkthih__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-10T01:41:58Z",
+    "event": "completed",
+    "run": "otdf_c__hopfootm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-10T01:48:54Z",
+    "event": "completed",
+    "run": "otdf_s__walkthih__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-10T01:50:24Z",
+    "event": "completed",
+    "run": "otdf_sc__walkthih__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-10T02:13:20Z",
+    "event": "completed",
+    "run": "otdf_sc__hopfootm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  }
+]

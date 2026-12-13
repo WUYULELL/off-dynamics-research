@@ -1,0 +1,58 @@
+[
+  {
+    "id": "synther__walkg20__s3129",
+    "kind": "synther",
+    "task": "walker2d-gravity-2.0",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_s__walkg20__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-2.0",
+    "seed": 3129,
+    "needs": "synther__walkg20__s3129"
+  },
+  {
+    "id": "otdf_c__walkg20__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-2.0",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_sc__walkg20__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-2.0",
+    "seed": 3129,
+    "needs": "synther__walkg20__s3129"
+  },
+  {
+    "id": "synther__hoplegm__s3129",
+    "kind": "synther",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_s__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": "synther__hoplegm__s3129"
+  },
+  {
+    "id": "otdf_c__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_sc__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": "synther__hoplegm__s3129"
+  }
+]

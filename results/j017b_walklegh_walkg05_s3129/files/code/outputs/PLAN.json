@@ -1,0 +1,58 @@
+[
+  {
+    "id": "synther__walklegh__s3129",
+    "kind": "synther",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_s__walklegh__s3129",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": "synther__walklegh__s3129"
+  },
+  {
+    "id": "otdf_c__walklegh__s3129",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_sc__walklegh__s3129",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": "synther__walklegh__s3129"
+  },
+  {
+    "id": "synther__walkg05__s3129",
+    "kind": "synther",
+    "task": "walker2d-gravity-0.5",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_s__walkg05__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-0.5",
+    "seed": 3129,
+    "needs": "synther__walkg05__s3129"
+  },
+  {
+    "id": "otdf_c__walkg05__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-0.5",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_sc__walkg05__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-0.5",
+    "seed": 3129,
+    "needs": "synther__walkg05__s3129"
+  }
+]

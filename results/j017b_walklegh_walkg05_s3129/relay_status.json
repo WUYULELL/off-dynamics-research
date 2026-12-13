@@ -1,6 +1,6 @@
 {
   "job_id": "j017b_walklegh_walkg05_s3129",
-  "attempts": 0,
+  "attempts": 1,
   "history": [
     {
       "time": "2026-12-09T16:02:40+08:00",
@@ -11,9 +11,18 @@
       "time": "2026-12-11T14:35:59+08:00",
       "state": "rejected",
       "note": "relay 不再运行此任务：改由服务器上的一键套件 j017_run_20261211 运行（2026-12-11，实验室电脑连不上 GitHub）"
+    },
+    {
+      "time": "2026-12-13T09:49:29+08:00",
+      "state": "timeout",
+      "note": "人工中转（labrun.sh，j017_run_20261211_results_20261213_064013）：超过 max_hours 被终止"
     }
   ],
-  "state": "rejected",
-  "note": "relay 不再运行此任务：改由服务器上的一键套件 j017_run_20261211 运行（2026-12-11，实验室电脑连不上 GitHub）",
-  "updated_at": "2026-12-11T14:35:59+08:00"
+  "state": "timeout",
+  "note": "人工中转（labrun.sh，j017_run_20261211_results_20261213_064013）：超过 max_hours 被终止",
+  "updated_at": "2026-12-13T09:49:29+08:00",
+  "gpus": "1",
+  "started_at": "2026-12-12T07:37:37+08:00",
+  "exit_code": 124,
+  "finished_at": "2026-12-13T06:38:01+08:00"
 }

@@ -1,0 +1,341 @@
+{
+  "job": "j017b_hopfootm_walkthih_s3129",
+  "kind": "pilot",
+  "time": "2026-12-10T02:13:20Z",
+  "metric": "Last5 = mean of the last five evaluation means (10 episodes each, target environment, normalised score)",
+  "seeds": [
+    3129
+  ],
+  "preflight_passed": true,
+  "complete": true,
+  "groups": [
+    "otdf_s",
+    "otdf_c",
+    "otdf_sc"
+  ],
+  "tasks": {
+    "hopper-kinematic-footjnt-medium": {
+      "otdf_s": {
+        "per_seed": {
+          "3129": 39.5426715830861
+        },
+        "mean": 39.5426715830861,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_c": {
+        "per_seed": {
+          "3129": 76.08037870478104
+        },
+        "mean": 76.08037870478104,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_sc": {
+        "per_seed": {
+          "3129": 73.27905578112764
+        },
+        "mean": 73.27905578112764,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "otdf_s": {
+        "per_seed": {
+          "3129": 51.317861277945
+        },
+        "mean": 51.317861277945,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_c": {
+        "per_seed": {
+          "3129": 60.97878251748667
+        },
+        "mean": 60.97878251748667,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      },
+      "otdf_sc": {
+        "per_seed": {
+          "3129": 53.53626971782844
+        },
+        "mean": 53.53626971782844,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "reference": {
+    "hopper-kinematic-footjnt-medium": {
+      "3129": {
+        "BC": 76.25259377756689,
+        "rho0": 77.57925130978943,
+        "rho80": 39.18084004129894
+      }
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "3129": {
+        "BC": 46.94721746347274,
+        "rho0": 42.37057244834081,
+        "rho80": 70.6619500476922
+      }
+    }
+  },
+  "fidelity": {},
+  "coteach_final": {
+    "otdf_c__hopfootm__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.7,
+      "kept_in_ot_top": 0.1,
+      "td_src_mean": 52.91215896606445,
+      "td_tar_mean": 1.8417725563049316,
+      "td_kept_mean": 0.07959313690662384
+    },
+    "otdf_sc__hopfootm__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.6,
+      "kept_in_ot_top": 0.15,
+      "td_src_mean": 14.11198902130127,
+      "td_tar_mean": 0.3878222107887268,
+      "td_kept_mean": 0.06811411678791046
+    },
+    "otdf_c__walkthih__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.5,
+      "kept_in_ot_top": 0.2,
+      "td_src_mean": 96.79617309570312,
+      "td_tar_mean": 1.6443111896514893,
+      "td_kept_mean": 0.34242892265319824
+    },
+    "otdf_sc__walkthih__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.55,
+      "kept_in_ot_top": 0.15,
+      "td_src_mean": 53.215641021728516,
+      "td_tar_mean": 5.696950435638428,
+      "td_kept_mean": 0.4303653836250305
+    }
+  },
+  "synther": {
+    "synther__hopfootm__s3129": {
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "final_loss": 0.14673728607594966,
+      "train_seconds": 932.2074774561916,
+      "sample_seconds": 381.6822573279496,
+      "rows_synthetic": 1000000,
+      "npz_sha256": "d218cc288f733997ab52f84c0df719f988e14c919c8417cab01967048222940a",
+      "diagnostics": {
+        "clipped_action_fraction": 9.3e-05,
+        "real": {
+          "reward_mean": 2.654486894607544,
+          "reward_std": 0.3970267176628113,
+          "terminal_rate": 0.00020004000800160032
+        },
+        "synthetic": {
+          "reward_mean": 2.6547276973724365,
+          "reward_std": 0.39142704010009766,
+          "terminal_rate": 3.4e-05
+        },
+        "memorisation": {
+          "n": 4999,
+          "synthetic_nn_median": 0.14881287515163422,
+          "real_loo_nn_median": 0.22074633836746216,
+          "ratio": 0.6741351917870323,
+          "near_copy_fraction": 0.00020004000800160032
+        },
+        "dynamics_synthetic": {
+          "n": 1000,
+          "state_rmse_median": 0.005278343309481549,
+          "state_rmse_mean": 0.006392567418379261,
+          "state_rmse_p90": 0.008923275889945943,
+          "reward_abs_err_median": 0.0014473654924793689,
+          "reward_abs_err_mean": 0.0019140974463215863,
+          "terminal_agreement": 1.0
+        },
+        "dynamics_real_recorded": {
+          "n": 1000,
+          "state_rmse_median": 1.1476307044793747e-07,
+          "state_rmse_mean": 0.00016810184223468397,
+          "state_rmse_p90": 2.1015557617438187e-07,
+          "reward_abs_err_median": 5.824586146729871e-08,
+          "reward_abs_err_mean": 1.0994293825852485e-05,
+          "terminal_agreement": 1.0
+        }
+      }
+    },
+    "synther__walkthih__s3129": {
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "seed": 3129,
+      "final_loss": 0.138764089345932,
+      "train_seconds": 911.4537315878551,
+      "sample_seconds": 381.5750900080893,
+      "rows_synthetic": 1000000,
+      "npz_sha256": "4492784146ac5abeedc1f8d2235e625f160353362a380ae1a4510284f8111e77",
+      "diagnostics": {
+        "clipped_action_fraction": 0.00020433333333333333,
+        "real": {
+          "reward_mean": 3.7244675159454346,
+          "reward_std": 0.8520771861076355,
+          "terminal_rate": 0.0
+        },
+        "synthetic": {
+          "reward_mean": 3.741694450378418,
+          "reward_std": 0.8230606317520142,
+          "terminal_rate": 0.0
+        },
+        "memorisation": {
+          "n": 4999,
+          "synthetic_nn_median": 0.3172791302204132,
+          "real_loo_nn_median": 0.6802961826324463,
+          "ratio": 0.46638381681443936,
+          "near_copy_fraction": 0.002400480096019204
+        },
+        "dynamics_synthetic": {
+          "n": 1000,
+          "state_rmse_median": 0.015648432920106762,
+          "state_rmse_mean": 0.038454767404639593,
+          "state_rmse_p90": 0.08727799817819433,
+          "reward_abs_err_median": 0.004896852490252179,
+          "reward_abs_err_mean": 0.007941073652871526,
+          "terminal_agreement": 1.0
+        },
+        "dynamics_real_recorded": {
+          "n": 1000,
+          "state_rmse_median": 2.2560694802175648e-07,
+          "state_rmse_mean": 0.019845552361651652,
+          "state_rmse_p90": 0.05964834674954895,
+          "reward_abs_err_median": 1.2513750857756634e-07,
+          "reward_abs_err_mean": 0.0019178154072991794,
+          "terminal_agreement": 1.0
+        }
+      }
+    }
+  },
+  "failures": [],
+  "runs": [
+    {
+      "run": "otdf_s__hopfootm__s3129",
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "group": "otdf_s",
+      "last5": 39.5426715830861,
+      "final": 39.64174707306476,
+      "best_point": 71.36393868661013,
+      "length_last5": 496.66,
+      "steps": 1000000,
+      "steps_per_second": 18.339411487599158,
+      "eval_seconds": 6012.243207510095,
+      "points": 100,
+      "wall_hours": 16.834443523587478,
+      "learner": "OTDF",
+      "first_eval": 19.95420180893264
+    },
+    {
+      "run": "otdf_c__hopfootm__s3129",
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "group": "otdf_c",
+      "last5": 76.08037870478104,
+      "final": 76.06794271360414,
+      "best_point": 81.90009007616075,
+      "length_last5": 920.8399999999999,
+      "steps": 1000000,
+      "steps_per_second": 18.834897164307293,
+      "eval_seconds": 10228.38104690495,
+      "points": 100,
+      "wall_hours": 17.61450153635058,
+      "learner": "OTDFCoTeach",
+      "first_eval": 24.39701495809411
+    },
+    {
+      "run": "otdf_sc__hopfootm__s3129",
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "group": "otdf_sc",
+      "last5": 73.27905578112764,
+      "final": 75.15576587839477,
+      "best_point": 81.04847805277223,
+      "length_last5": 884.5,
+      "steps": 1000000,
+      "steps_per_second": 18.454142829928465,
+      "eval_seconds": 9717.034728907514,
+      "points": 100,
+      "wall_hours": 17.770393088638603,
+      "learner": "OTDFCoTeach",
+      "first_eval": 22.825722817691737
+    },
+    {
+      "run": "otdf_s__walkthih__s3129",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "seed": 3129,
+      "group": "otdf_s",
+      "last5": 51.317861277945,
+      "final": 45.188345677582106,
+      "best_point": 80.20105927102173,
+      "length_last5": 645.8599999999999,
+      "steps": 1000000,
+      "steps_per_second": 18.61709501306955,
+      "eval_seconds": 8707.973586571403,
+      "points": 100,
+      "wall_hours": 17.35724931485718,
+      "learner": "OTDF",
+      "first_eval": 55.58000195468536
+    },
+    {
+      "run": "otdf_c__walkthih__s3129",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "seed": 3129,
+      "group": "otdf_c",
+      "last5": 60.97878251748667,
+      "final": 63.153336106063065,
+      "best_point": 80.8969507180128,
+      "length_last5": 762.96,
+      "steps": 1000000,
+      "steps_per_second": 18.72982114138813,
+      "eval_seconds": 8562.850778389955,
+      "points": 100,
+      "wall_hours": 17.232755239416406,
+      "learner": "OTDFCoTeach",
+      "first_eval": 65.05469285030587
+    },
+    {
+      "run": "otdf_sc__walkthih__s3129",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "seed": 3129,
+      "group": "otdf_sc",
+      "last5": 53.53626971782844,
+      "final": 44.568754723158854,
+      "best_point": 81.13013882582105,
+      "length_last5": 674.1600000000001,
+      "steps": 1000000,
+      "steps_per_second": 18.106796284769352,
+      "eval_seconds": 7257.621319416445,
+      "points": 100,
+      "wall_hours": 17.37473366422443,
+      "learner": "OTDFCoTeach",
+      "first_eval": 19.86353287847744
+    }
+  ],
+  "extra_runs": []
+}

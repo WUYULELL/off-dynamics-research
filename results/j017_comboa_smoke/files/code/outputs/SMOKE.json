@@ -1,0 +1,30 @@
+{
+  "job": "j017_comboa_smoke",
+  "time": "2026-12-11T13:06:14Z",
+  "checks": {
+    "preflight": true,
+    "all_runs_completed": true,
+    "synther_finite": true,
+    "fidelity_bitwise": true
+  },
+  "passed": true,
+  "fidelity": {
+    "fid_rho80__walklegh__s3129": {
+      "first_eval": 35.19719661019442,
+      "j014_first_eval": 35.1972,
+      "difference": -3.389805584674832e-06
+    },
+    "fid_rho0__walklegh__s3129": {
+      "first_eval": 38.97744272711755,
+      "j014_first_eval": 38.9774,
+      "difference": 4.27271175453825e-05
+    }
+  },
+  "estimate": {
+    "slowest_steps_per_second": 15.231303227240398,
+    "eval_seconds_per_point_smoke": 8.269075816991972,
+    "estimated_hours_per_full_job": 22.615571339393902,
+    "note": "concurrency in the smoke job is up to 6 processes"
+  },
+  "note": "passed = preflight + all runs + finite SynthER; fidelity_bitwise is reported separately (a mismatch means the official group is not a bitwise rerun of j014, to be checked before the pilot)"
+}
