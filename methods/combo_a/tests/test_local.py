@@ -13,7 +13,8 @@
    a missing summary and exit code 3 when screening is asked for after a no-expansion verdict;
 5. build_jobs.build_stage for both stages into a temporary folder: four single-GPU jobs each, the launcher's run list
    (two SynthER + six training runs, or six official OTDF runs), j014 references and MANIFEST hashes;
-6. build_jobs.build_screen2 (PLAN amendment 4) and analysis_tools/j017c_merge.py on fake summaries.
+6. build_jobs.build_screen2 (PLAN amendment 4) and analysis_tools/j017c_merge.py on fake summaries;
+7. build_jobs.build_confirm (PLAN amendment 5) and analysis_tools/j017d_merge.py on fake summaries.
 """
 import ast
 import json
@@ -404,6 +405,82 @@ def check_screen2():
         shutil.rmtree(str(root), ignore_errors=True)
 
 
+def check_confirm():
+    """PLAN amendment 5: j017d packs and analysis_tools/j017d_merge.py."""
+    sys.path.insert(0, str(HERE.parent))
+    sys.path.insert(0, str(SRC))
+    import build_jobs
+    import launcher
+    tmp = Path(tempfile.mkdtemp(prefix='j017d_'))
+    try:
+        spec = build_jobs.make_tasks_json()
+        dirs = build_jobs.build_confirm(spec, str(tmp))
+        assert len(dirs) == 20, len(dirs)
+        assert [d.name for d in dirs[:5]] == ['j017d_otdfc_s3134', 'j017d_otdf_s3134', 'j017d_rho0_s3134', 'j017d_p16_s3134',
+                                              'j017d_otdfc_s3135'], [d.name for d in dirs[:5]]
+        seen = set()
+        for d in dirs:
+            cfg = json.loads((d / 'code' / 'config.json').read_text(encoding='utf-8'))
+            job = json.loads((d / 'job.json').read_text(encoding='utf-8'))
+            assert len(cfg['groups']) == 1 and len(cfg['seeds']) == 1 and len(cfg['tasks']) == 6 and cfg['reference'] == {}
+            assert job['max_hours'] == 40.0 and job['gpus'] == 1 and job['approved_by_user'] is False
+            g = cfg['groups'][0]
+            seen.add((g['name'], cfg['seeds'][0]))
+            runs = launcher.build_runs(cfg, spec)
+            assert len(runs) == 6 and all(r.kind == 'train' and not r.needs for r in runs)
+        assert seen == set((g, s) for g in ('otdf_c', 'otdf', 'rho0', 'otdf_p16') for s in (3134, 3135, 3136, 3137, 3138))
+        rho0 = [g for g in build_jobs.GROUPS if g['name'] == 'rho0'][0]
+        assert rho0 == dict(name='rho0', proportion=0.0)
+    finally:
+        shutil.rmtree(str(tmp), ignore_errors=True)
+
+    sys.path.insert(0, str(REPO / 'analysis_tools'))
+    import j017d_merge as D
+    root = Path(tempfile.mkdtemp(prefix='j017d_merge_'))
+    try:
+        def value(g, t, i):
+            if g == 'otdf_c':
+                return 50.0 + 0.1 * i
+            if g == 'otdf':
+                return 40.0 if t != D.TASKS[4] else 60.0          # one task where OTDF is better
+            if g == 'otdf_p16':
+                return 47.0 + 0.1 * i + (0.3 if i % 2 else -0.2)
+            return 50.0 + 0.1 * i + [1.0, -1.0, 1.5, -1.5, 0.2][i]   # rho0: no reliable difference
+
+        def write(g, tag, i, seed):
+            d = root / 'results' / ('j017d_%s_s%s' % (tag, seed)) / 'files' / 'code' / 'outputs'
+            d.mkdir(parents=True)
+            rows = [dict(task=t, group=g, seed=int(seed), last5=value(g, t, i)) for t in D.TASKS]
+            (d / 'summary.json').write_text(json.dumps(dict(runs=rows, reference={})))
+
+        tags = dict(otdf_c='otdfc', otdf='otdf', rho0='rho0', otdf_p16='p16')
+        for i, seed in enumerate(D.SEEDS):
+            for g in D.GROUPS:
+                if (g, seed) != ('rho0', '3138'):
+                    write(g, tags[g], i, seed)
+        rc, txt = _run([sys.executable, str(REPO / 'analysis_tools' / 'j017d_merge.py'), '--repo', str(root)])
+        assert rc == 2 and 'INCOMPLETE' in txt, txt[-800:]
+        rc, txt = _run([sys.executable, str(REPO / 'analysis_tools' / 'j017d_merge.py'), '--repo', str(root), '--partial'])
+        assert rc == 0 and 'PARTIAL' in txt and "'3137'" in txt and not (root / 'analysis' / 'j017d_confirm.json').exists(), txt[-800:]
+        write('rho0', 'rho0', 4, '3138')
+        rc, txt = _run([sys.executable, str(REPO / 'analysis_tools' / 'j017d_merge.py'), '--repo', str(root)])
+        assert rc == 0, txt[-1500:]
+        out = json.loads((root / 'analysis' / 'j017d_confirm.json').read_text())
+        v, sec = out['verdict'], out['secondary']
+        assert v['confirmed'] is True and v['criterion_2_tasks_at_or_above_otdf'] == 5, v
+        assert sec['otdf_p16']['reading'] == 'otdf_c better' and sec['otdf_p16']['seeds_positive'] == 5, sec['otdf_p16']
+        assert sec['rho0']['reading'] == 'no reliable difference', sec['rho0']
+        assert v['selection_beyond_using_less'] is False
+        d0 = sec['rho0']['per_seed_diff']['3134']
+        assert abs(d0 - (-1.0)) < 1e-9, d0
+        write('otdf', 'dup', 0, '3134')
+        rc, txt = _run([sys.executable, str(REPO / 'analysis_tools' / 'j017d_merge.py'), '--repo', str(root)])
+        assert rc != 0 and 'found twice' in txt, txt[-600:]
+        print('7. j017d: 20 packs (seed x group), merge verdict, paired t readings, partial view, missing and duplicate cells')
+    finally:
+        shutil.rmtree(str(root), ignore_errors=True)
+
+
 def _run(cmd):
     p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     return p.returncode, p.stdout.decode('utf-8', 'replace')
@@ -416,4 +493,5 @@ if __name__ == '__main__':
     check_merge()
     check_build()
     check_screen2()
+    check_confirm()
     print('all local checks passed')

@@ -4,6 +4,8 @@
     python methods/combo_a/build_jobs.py --only pre [--dest staging]      # pre-experiment j017b, seed 3129
     python methods/combo_a/build_jobs.py --only expand [--dest staging]   # (superseded by screen2) original j017c design,
                                                                           # refused until analysis/j017_pre.json says expand
+    python methods/combo_a/build_jobs.py --only confirm [--dest staging]  # j017d confirmation, PLAN amendment 5:
+                                                                          # seeds 3134-3138 x {otdf_c, otdf, rho0, otdf_p16}
     python methods/combo_a/build_jobs.py --only screen2 [--dest staging]  # j017c as registered in PLAN amendment 4:
                                                                           # otdf_c x6 and otdf_p16 x6 at seed 3130, otdf_c
                                                                           # on walklegh / walkg05 at seed 3129; 40 h limit
@@ -40,6 +42,7 @@ GROUPS = [
     dict(name='otdf_sc', proportion=0.8, synth=dict(ratio=0.5),
          coteach=dict(forget_rate=0.8, ramp_steps=100000)),                    # combo A (registered candidate)
     dict(name='otdf_p16', proportion=0.16),                                    # control: same source rows, OT order
+    dict(name='rho0', proportion=0.0),                                         # control: no source data (j014 rho0)
 ]
 MODULE_GROUPS = ['otdf_s', 'otdf_c', 'otdf_sc']
 # one source-harmful and one source-beneficial task per GPU; hopper tasks are spread over two GPUs
@@ -62,6 +65,13 @@ SCREEN2 = dict(prefix='j017c', parent='j017b_otdf6_s3129', title='组合A筛查�
                packs=[('otdfc', 3130, ['otdf_c'], None),
                       ('p16', 3130, ['otdf_p16'], None),
                       ('otdfc_fill', 3129, ['otdf_c'], ['walker2d-morph-leg-hard', 'walker2d-gravity-0.5'])])
+
+# PLAN j017 amendment 5 (2026-12-14): confirmation with seeds never used before; one single-GPU pack per (seed, group),
+# six tasks each, started seed by seed. No j014 references exist for these seeds, so the packs carry none.
+CONFIRM = dict(prefix='j017d', parent='j017c_otdfc_s3130', title='组合A确认（候选 otdf_c）', max_hours=40.0,
+               seeds=[3134, 3135, 3136, 3137, 3138],
+               groups=[('otdfc', 'otdf_c'), ('otdf', 'otdf'), ('rho0', 'rho0'), ('p16', 'otdf_p16')],
+               rule='判定见 research/PLAN.md 的 j017 登记补记五：20 个任务包全部结束后运行 analysis_tools/j017d_merge.py。')
 
 SYNTHER_FULL = dict(steps=100000, batch=256, lr=3e-4, width=1024, depth=6, num_samples=1000000, sample_steps=128,
                     sample_batch=100000, diag=dict(memo_samples=5000, sim_samples=1000))
@@ -253,9 +263,32 @@ def build_screen2(spec, ref, dest):
     return made
 
 
+def build_confirm(spec, dest):
+    st = CONFIRM
+    root = Path(dest) if Path(dest).is_absolute() else REPO / dest
+    tasks = [t['id'] for t in spec['tasks']]
+    made = []
+    for seed in st['seeds']:
+        for tag, gname in st['groups']:
+            job = '%s_%s_s%d' % (st['prefix'], tag, seed)
+            cfg = dict(job=job, kind='pilot', stage='confirm', tasks=list(tasks), seeds=[seed], seed_origin=SEED_ORIGIN,
+                       groups=[group_cfg(gname)], train=dict(TRAIN_FULL), synther=json.loads(json.dumps(SYNTHER_FULL)),
+                       preflight_tasks=list(tasks), reference={})
+            cfg.update(json.loads(json.dumps(RUNNER)))
+            d = root / job
+            copy_code(d / 'code', cfg)
+            what = dict(otdf_c='候选：OTDF + 小损失筛选（遗忘率 0.8，前 10 万步线性增加）', otdf='OTDF（ρ80）',
+                        rho0='同一代码、源数据比例 0（不用源数据）', otdf_p16='只按 OT 排名保留 16% 源样本')[gname]
+            desc = '%s（research/PLAN.md j017 登记补记五）：种子 %d；%s × 6 个任务；%s；OTDF 官方超参数（每域 128 条、权重开启、' \
+                   'CVAE 1 万步、100 万步、每 1 万步评估 10 回合）。' % (st['title'], seed, gname, what)
+            write_json(d / 'job.json', job_json(job, desc, st['rule'], st['max_hours'], st['parent']))
+            made.append(d)
+    return made
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--only', required=True, choices=['smoke', 'pre', 'expand', 'screen2'])
+    ap.add_argument('--only', required=True, choices=['smoke', 'pre', 'expand', 'screen2', 'confirm'])
     ap.add_argument('--dest', default='staging', choices=['staging', 'jobs'], help='where the pre / expand folders go')
     args = ap.parse_args()
     if args.only == 'expand':
@@ -267,6 +300,9 @@ def main():
     ref = references(spec, sorted(s['seed'] for s in STAGES.values()))
     if args.only == 'smoke':
         print('smoke:', build_smoke(spec, ref).relative_to(REPO))
+    elif args.only == 'confirm':
+        for d in build_confirm(spec, args.dest):
+            print('confirm: %s' % d.relative_to(REPO))
     elif args.only == 'screen2':
         for d in build_screen2(spec, ref, args.dest):
             print('screen2: %s' % d.relative_to(REPO))
