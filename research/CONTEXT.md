@@ -74,6 +74,7 @@
 - 给其他 agent 的分析说明（2026-12-14）：research/briefs/j017_comboA_brief_ZH.md，包含数据设定（目标数据 medium、4999 条转移）、OTDF 实现细节、otdf_c 机制、j014/j017b/j017c 结果、目前的解读和待分析的问题。
 - 组合A的判定只用两条标准：6 任务均分高于 otdf；至少 4 个任务不低于 otdf。用户 12-09 去掉了“不低于 BC”这一条，BC 只作参考。
 - 需要记住的实现事实：官方 OTDF 的 actor 损失是 (B,1) × (B,) 广播，均值 = mean(exp_adv) × mean(bc)，策略实际上是对“OT 筛选后的源样本 + 目标样本”做不加权的 BC，critic 只起缩放作用。这能解释 OTDF 在源数据有害任务上的大幅下降。组合A的 co-teaching 因此也作用于 actor 使用的源样本行；otdf_fix 组单独测改正广播的影响（诊断，不是候选）。
+- 上游已修复这个广播（2026-12-14 核实）：OTDF 仓库 92099c9（2026-11-23，提交说明只有 "Update OTDF.py"）把 Policy.bc_loss 改成 torch.sum(..., dim=1, keepdim=True)，返回 (B,1)，策略 loss 变成逐行 exp(β·A) 加权的 BC。与 41e2e62（2025-04-15）相比，整个仓库的代码改动只有这一行（另加文件末尾换行），上游 HEAD 就是 92099c9。本项目所有任务目录里的 OTDF.py 都是 41e2e62 原字节（sha256 前缀 af78c07d），修复版 sha256 前缀 06a4c2fc。j013–j016 登记于 11-27，比上游修复晚 4 天，当时没有核对上游更新。因此 j014 的全部 OTDF 组、j017 的 otdf / otdf_c / otdf_p16 / rho0 都是修复前代码的结果；BC 系列（j010、V18b、V21）不受影响。otdf_fix 组（OTDFFixedAWR）在数学上与上游修复相同，但只在冒烟里跑过 3000 步：补记二把它移出筛查，补记五又把它从确认阶段去掉，所以目前没有修复后的完整结果。实现提醒：如果改用 92099c9 的 OTDF.py，bc_loss 变成 (B,1)，OTDFFixedAWR 里 (B,) × (B,1) 和 OTDFCoTeach 里 .unsqueeze(1) 都会重新广播，必须在新目录里改写并加形状检查。
 
 ## 交接（2026-11-21）
 - 主研究对话换新对话。交接文档（Claude 文档）：https://claude.ai/artifact/7m2FcaghSWQuY2xV35jWy4 —— 课题设定、当前状态、实验结论一览、下一步候选方向、工作流程、规则、待办。新对话先读它和本文件。
