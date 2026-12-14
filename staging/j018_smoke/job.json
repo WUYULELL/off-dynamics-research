@@ -1,0 +1,15 @@
+{
+  "job_id": "j018_smoke",
+  "description": "组合A修复版（OTDF 上游 92099c9）冒烟测试：6 个任务的数据 / OT 代价 / 环境预检；hopper 腿关节 medium、种子 3129 上 otdf_v2、otdf_c_v2、rho0_v2、otdf_p16_v2 各 3000 步（小损失筛选爬坡缩短为 1000 步）。每个 run 建好 agent 后先做逐行策略 loss 自检（官方 update_policy 必须等于逐行加权形式、且不同于旧的广播形式），每一步训练都检查各项形状；估计完整任务耗时。",
+  "hypothesis": "见 research/PLAN.md 的 j018 登记（通过 = 预检 + 全部 run 完成，自检或形状检查失败时 run 失败）。",
+  "gpus": 1,
+  "max_hours": 2.0,
+  "retries": 1,
+  "conda_env": "offdynamics38",
+  "result_dirs": [
+    "outputs"
+  ],
+  "approved_by_user": false,
+  "created_by": "claude",
+  "parent_job": null
+}
