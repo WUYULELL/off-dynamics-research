@@ -1,0 +1,118 @@
+{
+  "job": "j017c_otdfc_fill_s3129",
+  "kind": "pilot",
+  "time": "2026-12-13T18:14:03Z",
+  "metric": "Last5 = mean of the last five evaluation means (10 episodes each, target environment, normalised score)",
+  "seeds": [
+    3129
+  ],
+  "preflight_passed": true,
+  "complete": true,
+  "groups": [
+    "otdf_c"
+  ],
+  "tasks": {
+    "walker2d-morph-leg-hard": {
+      "otdf_c": {
+        "per_seed": {
+          "3129": 55.193829528198876
+        },
+        "mean": 55.193829528198876,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-gravity-0.5": {
+      "otdf_c": {
+        "per_seed": {
+          "3129": 40.86081362625769
+        },
+        "mean": 40.86081362625769,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "reference": {
+    "walker2d-morph-leg-hard": {
+      "3129": {
+        "BC": 61.5378925038151,
+        "rho0": 57.040537695020966,
+        "rho80": 14.154680590660794
+      }
+    },
+    "walker2d-gravity-0.5": {
+      "3129": {
+        "BC": 24.80110065016185,
+        "rho0": 34.74044351751186,
+        "rho80": 38.50986341827951
+      }
+    }
+  },
+  "fidelity": {},
+  "coteach_final": {
+    "otdf_c__walklegh__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.55,
+      "kept_in_ot_top": 0.25,
+      "td_src_mean": 182.07437133789062,
+      "td_tar_mean": 1.22133469581604,
+      "td_kept_mean": 0.44627195596694946
+    },
+    "otdf_c__walkg05__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.25,
+      "kept_in_ot_top": 0.3,
+      "td_src_mean": 84.4286117553711,
+      "td_tar_mean": 3.4243431091308594,
+      "td_kept_mean": 0.41408687829971313
+    }
+  },
+  "synther": {},
+  "failures": [],
+  "runs": [
+    {
+      "run": "otdf_c__walklegh__s3129",
+      "task": "walker2d-morph-leg-hard",
+      "seed": 3129,
+      "group": "otdf_c",
+      "last5": 55.193829528198876,
+      "final": 51.52683368035192,
+      "best_point": 64.5288521413348,
+      "length_last5": 903.7,
+      "steps": 1000000,
+      "steps_per_second": 21.969820075488208,
+      "eval_seconds": 7222.178811734979,
+      "points": 100,
+      "wall_hours": 14.670221762710288,
+      "learner": "OTDFCoTeach",
+      "first_eval": 52.78440034320545
+    },
+    {
+      "run": "otdf_c__walkg05__s3129",
+      "task": "walker2d-gravity-0.5",
+      "seed": 3129,
+      "group": "otdf_c",
+      "last5": 40.86081362625769,
+      "final": 38.691911951492685,
+      "best_point": 50.43200527538424,
+      "length_last5": 675.7,
+      "steps": 1000000,
+      "steps_per_second": 22.248736832339123,
+      "eval_seconds": 5291.242995717184,
+      "points": 100,
+      "wall_hours": 13.976809731560271,
+      "learner": "OTDFCoTeach",
+      "first_eval": 27.963141580620352
+    }
+  ],
+  "extra_runs": []
+}

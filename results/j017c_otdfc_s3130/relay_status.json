@@ -1,0 +1,18 @@
+{
+  "job_id": "j017c_otdfc_s3130",
+  "attempts": 1,
+  "history": [
+    {
+      "time": "2026-12-14T14:08:30+08:00",
+      "state": "completed",
+      "note": "人工中转（labrun.sh，j017c_run_20261213_results_20261214_042025）"
+    }
+  ],
+  "state": "completed",
+  "note": "人工中转（labrun.sh，j017c_run_20261213_results_20261214_042025）",
+  "gpus": "3",
+  "started_at": "2026-12-13T10:35:06+08:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-14T01:12:41+08:00",
+  "updated_at": "2026-12-14T14:08:30+08:00"
+}

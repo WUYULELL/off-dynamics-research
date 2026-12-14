@@ -1,0 +1,16 @@
+[
+  {
+    "id": "otdf_c__walklegh__s3129",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_c__walkg05__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-0.5",
+    "seed": 3129,
+    "needs": null
+  }
+]

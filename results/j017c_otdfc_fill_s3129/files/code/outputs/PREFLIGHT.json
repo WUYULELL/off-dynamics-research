@@ -1,0 +1,31 @@
+{
+  "time": "2026-12-13T03:33:17Z",
+  "job": "j017c_otdfc_fill_s3129",
+  "checks": {
+    "imports": {
+      "passed": true,
+      "output": "1.11.0+cu113 True 1 0.18.3"
+    },
+    "source_walker2d": {
+      "passed": true,
+      "file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5"
+    },
+    "task_walklegh": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5",
+      "target_file": "~/odrl_target_extra_20261121/raw/walker2d_morph_leg_hard_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/walker2d-morph-leg-hard-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999322,
+      "target_rows": 4999
+    },
+    "task_walkg05": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5",
+      "target_file": "~/odrl_target_extra_20261121/raw/walker2d_gravity_0.5_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/walker2d-gravity-0.5-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999322,
+      "target_rows": 4999
+    }
+  },
+  "all_passed": true
+}

@@ -1,0 +1,123 @@
+[kit] start 2026-12-13T11:11:40+08:00 attempt=1 CUDA_VISIBLE_DEVICES=1 maxsec=144000
+[kit] python=~/conda-envs/offdynamics38/bin/python
+[combo_a] job=j017c_p16_s3130 CUDA_VISIBLE_DEVICES=1
+[launcher 2026-12-13T03:11:48Z] job j017c_p16_s3130 (pilot), CUDA_VISIBLE_DEVICES=1
+[launcher 2026-12-13T03:12:21Z] preflight passed (9 checks)
+[launcher 2026-12-13T03:12:22Z] start otdf_p16__hopfootm__s3130 (attempt 0, 1 running)
+[launcher 2026-12-13T03:12:22Z] status pending=5, running=1
+[launcher 2026-12-13T03:12:42Z] start otdf_p16__walkg20__s3130 (attempt 0, 2 running)
+[launcher 2026-12-13T03:13:02Z] start otdf_p16__walklegh__s3130 (attempt 0, 3 running)
+[launcher 2026-12-13T03:13:23Z] start otdf_p16__hoplegm__s3130 (attempt 0, 4 running)
+[launcher 2026-12-13T03:13:44Z] start otdf_p16__walkthih__s3130 (attempt 0, 5 running)
+[launcher 2026-12-13T03:14:04Z] start otdf_p16__walkg05__s3130 (attempt 0, 6 running)
+[launcher 2026-12-13T03:22:22Z] status running=6
+[launcher 2026-12-13T03:32:25Z] status running=6
+[launcher 2026-12-13T03:42:29Z] status running=6
+[launcher 2026-12-13T03:52:33Z] status running=6
+[launcher 2026-12-13T04:02:36Z] status running=6
+[launcher 2026-12-13T04:12:40Z] status running=6
+[launcher 2026-12-13T04:22:43Z] status running=6
+[launcher 2026-12-13T04:32:47Z] status running=6
+[launcher 2026-12-13T04:42:51Z] status running=6
+[launcher 2026-12-13T04:52:54Z] status running=6
+[launcher 2026-12-13T05:02:57Z] status running=6
+[launcher 2026-12-13T05:13:02Z] status running=6
+[launcher 2026-12-13T05:23:05Z] status running=6
+[launcher 2026-12-13T05:33:09Z] status running=6
+[launcher 2026-12-13T05:43:13Z] status running=6
+[launcher 2026-12-13T05:53:16Z] status running=6
+[launcher 2026-12-13T06:03:20Z] status running=6
+[launcher 2026-12-13T06:13:24Z] status running=6
+[launcher 2026-12-13T06:23:27Z] status running=6
+[launcher 2026-12-13T06:33:31Z] status running=6
+[launcher 2026-12-13T06:43:34Z] status running=6
+[launcher 2026-12-13T06:53:38Z] status running=6
+[launcher 2026-12-13T07:03:41Z] status running=6
+[launcher 2026-12-13T07:13:45Z] status running=6
+[launcher 2026-12-13T07:23:48Z] status running=6
+[launcher 2026-12-13T07:33:52Z] status running=6
+[launcher 2026-12-13T07:43:56Z] status running=6
+[launcher 2026-12-13T07:54:00Z] status running=6
+[launcher 2026-12-13T08:04:04Z] status running=6
+[launcher 2026-12-13T08:14:07Z] status running=6
+[launcher 2026-12-13T08:24:11Z] status running=6
+[launcher 2026-12-13T08:34:15Z] status running=6
+[launcher 2026-12-13T08:44:15Z] status running=6
+[launcher 2026-12-13T08:54:19Z] status running=6
+[launcher 2026-12-13T09:04:23Z] status running=6
+[launcher 2026-12-13T09:14:26Z] status running=6
+[launcher 2026-12-13T09:24:29Z] status running=6
+[launcher 2026-12-13T09:34:32Z] status running=6
+[launcher 2026-12-13T09:44:36Z] status running=6
+[launcher 2026-12-13T09:54:39Z] status running=6
+[launcher 2026-12-13T10:04:42Z] status running=6
+[launcher 2026-12-13T10:14:46Z] status running=6
+[launcher 2026-12-13T10:24:49Z] status running=6
+[launcher 2026-12-13T10:34:52Z] status running=6
+[launcher 2026-12-13T10:44:56Z] status running=6
+[launcher 2026-12-13T10:54:59Z] status running=6
+[launcher 2026-12-13T11:05:02Z] status running=6
+[launcher 2026-12-13T11:15:06Z] status running=6
+[launcher 2026-12-13T11:25:09Z] status running=6
+[launcher 2026-12-13T11:35:13Z] status running=6
+[launcher 2026-12-13T11:45:16Z] status running=6
+[launcher 2026-12-13T11:55:20Z] status running=6
+[launcher 2026-12-13T12:05:23Z] status running=6
+[launcher 2026-12-13T12:15:26Z] status running=6
+[launcher 2026-12-13T12:25:29Z] status running=6
+[launcher 2026-12-13T12:35:32Z] status running=6
+[launcher 2026-12-13T12:45:35Z] status running=6
+[launcher 2026-12-13T12:55:39Z] status running=6
+[launcher 2026-12-13T13:05:42Z] status running=6
+[launcher 2026-12-13T13:15:46Z] status running=6
+[launcher 2026-12-13T13:25:49Z] status running=6
+[launcher 2026-12-13T13:35:53Z] status running=6
+[launcher 2026-12-13T13:45:56Z] status running=6
+[launcher 2026-12-13T13:56:00Z] status running=6
+[launcher 2026-12-13T14:06:04Z] status running=6
+[launcher 2026-12-13T14:16:08Z] status running=6
+[launcher 2026-12-13T14:26:11Z] status running=6
+[launcher 2026-12-13T14:36:15Z] status running=6
+[launcher 2026-12-13T14:46:18Z] status running=6
+[launcher 2026-12-13T14:56:22Z] status running=6
+[launcher 2026-12-13T15:06:25Z] status running=6
+[launcher 2026-12-13T15:16:28Z] status running=6
+[launcher 2026-12-13T15:26:32Z] status running=6
+[launcher 2026-12-13T15:36:35Z] status running=6
+[launcher 2026-12-13T15:46:38Z] status running=6
+[launcher 2026-12-13T15:56:42Z] status running=6
+[launcher 2026-12-13T16:06:45Z] status running=6
+[launcher 2026-12-13T16:16:49Z] status running=6
+[launcher 2026-12-13T16:26:52Z] status running=6
+[launcher 2026-12-13T16:36:57Z] status running=6
+[launcher 2026-12-13T16:47:01Z] status running=6
+[launcher 2026-12-13T16:57:05Z] status running=6
+[launcher 2026-12-13T17:07:08Z] status running=6
+[launcher 2026-12-13T17:17:12Z] status running=6
+[launcher 2026-12-13T17:27:16Z] status running=6
+[launcher 2026-12-13T17:37:16Z] status running=6
+[launcher 2026-12-13T17:47:20Z] status running=6
+[launcher 2026-12-13T17:57:24Z] status running=6
+[launcher 2026-12-13T18:07:27Z] status running=6
+[launcher 2026-12-13T18:17:30Z] status running=6
+[launcher 2026-12-13T18:26:03Z] done otdf_p16__hoplegm__s3130 (15.2 h)
+[launcher 2026-12-13T18:27:34Z] status completed=1, running=5
+[launcher 2026-12-13T18:37:37Z] status completed=1, running=5
+[launcher 2026-12-13T18:47:40Z] status completed=1, running=5
+[launcher 2026-12-13T18:47:55Z] done otdf_p16__walkg20__s3130 (15.6 h)
+[launcher 2026-12-13T18:57:44Z] status completed=2, running=4
+[launcher 2026-12-13T19:07:47Z] status completed=2, running=4
+[launcher 2026-12-13T19:08:02Z] done otdf_p16__walkg05__s3130 (15.9 h)
+[launcher 2026-12-13T19:17:50Z] status completed=3, running=3
+[launcher 2026-12-13T19:27:54Z] status completed=3, running=3
+[launcher 2026-12-13T19:37:57Z] status completed=3, running=3
+[launcher 2026-12-13T19:43:18Z] done otdf_p16__walkthih__s3130 (16.5 h)
+[launcher 2026-12-13T19:48:00Z] status completed=4, running=2
+[launcher 2026-12-13T19:53:52Z] done otdf_p16__hopfootm__s3130 (16.7 h)
+[launcher 2026-12-13T19:58:03Z] status completed=5, running=1
+[launcher 2026-12-13T20:08:07Z] status completed=5, running=1
+[launcher 2026-12-13T20:16:55Z] done otdf_p16__walklegh__s3130 (17.1 h)
+[launcher 2026-12-13T20:16:55Z] status completed=6
+[launcher 2026-12-13T20:16:55Z] all 6 runs completed
+[combo_a] exit code 0
+[kit] end 2026-12-14T04:16:55+08:00 rc=0

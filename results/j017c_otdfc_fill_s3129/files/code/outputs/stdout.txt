@@ -1,0 +1,96 @@
+[launcher 2026-12-13T03:33:16Z] job j017c_otdfc_fill_s3129 (pilot), CUDA_VISIBLE_DEVICES=0
+[launcher 2026-12-13T03:33:28Z] preflight passed (4 checks)
+[launcher 2026-12-13T03:33:28Z] start otdf_c__walklegh__s3129 (attempt 0, 1 running)
+[launcher 2026-12-13T03:33:28Z] status pending=1, running=1
+[launcher 2026-12-13T03:33:48Z] start otdf_c__walkg05__s3129 (attempt 0, 2 running)
+[launcher 2026-12-13T03:43:32Z] status running=2
+[launcher 2026-12-13T03:53:36Z] status running=2
+[launcher 2026-12-13T04:03:40Z] status running=2
+[launcher 2026-12-13T04:13:43Z] status running=2
+[launcher 2026-12-13T04:23:47Z] status running=2
+[launcher 2026-12-13T04:33:50Z] status running=2
+[launcher 2026-12-13T04:43:53Z] status running=2
+[launcher 2026-12-13T04:53:58Z] status running=2
+[launcher 2026-12-13T05:04:01Z] status running=2
+[launcher 2026-12-13T05:14:04Z] status running=2
+[launcher 2026-12-13T05:24:08Z] status running=2
+[launcher 2026-12-13T05:34:11Z] status running=2
+[launcher 2026-12-13T05:44:15Z] status running=2
+[launcher 2026-12-13T05:54:18Z] status running=2
+[launcher 2026-12-13T06:04:22Z] status running=2
+[launcher 2026-12-13T06:14:26Z] status running=2
+[launcher 2026-12-13T06:24:29Z] status running=2
+[launcher 2026-12-13T06:34:33Z] status running=2
+[launcher 2026-12-13T06:44:36Z] status running=2
+[launcher 2026-12-13T06:54:40Z] status running=2
+[launcher 2026-12-13T07:04:44Z] status running=2
+[launcher 2026-12-13T07:14:47Z] status running=2
+[launcher 2026-12-13T07:24:51Z] status running=2
+[launcher 2026-12-13T07:34:54Z] status running=2
+[launcher 2026-12-13T07:44:57Z] status running=2
+[launcher 2026-12-13T07:55:00Z] status running=2
+[launcher 2026-12-13T08:05:01Z] status running=2
+[launcher 2026-12-13T08:15:05Z] status running=2
+[launcher 2026-12-13T08:25:08Z] status running=2
+[launcher 2026-12-13T08:35:09Z] status running=2
+[launcher 2026-12-13T08:45:12Z] status running=2
+[launcher 2026-12-13T08:55:15Z] status running=2
+[launcher 2026-12-13T09:05:18Z] status running=2
+[launcher 2026-12-13T09:15:22Z] status running=2
+[launcher 2026-12-13T09:25:25Z] status running=2
+[launcher 2026-12-13T09:35:29Z] status running=2
+[launcher 2026-12-13T09:45:32Z] status running=2
+[launcher 2026-12-13T09:55:35Z] status running=2
+[launcher 2026-12-13T10:05:39Z] status running=2
+[launcher 2026-12-13T10:15:42Z] status running=2
+[launcher 2026-12-13T10:25:46Z] status running=2
+[launcher 2026-12-13T10:35:49Z] status running=2
+[launcher 2026-12-13T10:45:53Z] status running=2
+[launcher 2026-12-13T10:55:56Z] status running=2
+[launcher 2026-12-13T11:05:59Z] status running=2
+[launcher 2026-12-13T11:16:03Z] status running=2
+[launcher 2026-12-13T11:26:06Z] status running=2
+[launcher 2026-12-13T11:36:10Z] status running=2
+[launcher 2026-12-13T11:46:13Z] status running=2
+[launcher 2026-12-13T11:56:16Z] status running=2
+[launcher 2026-12-13T12:06:20Z] status running=2
+[launcher 2026-12-13T12:16:24Z] status running=2
+[launcher 2026-12-13T12:26:27Z] status running=2
+[launcher 2026-12-13T12:36:30Z] status running=2
+[launcher 2026-12-13T12:46:34Z] status running=2
+[launcher 2026-12-13T12:56:37Z] status running=2
+[launcher 2026-12-13T13:06:41Z] status running=2
+[launcher 2026-12-13T13:16:44Z] status running=2
+[launcher 2026-12-13T13:26:47Z] status running=2
+[launcher 2026-12-13T13:36:51Z] status running=2
+[launcher 2026-12-13T13:46:51Z] status running=2
+[launcher 2026-12-13T13:56:55Z] status running=2
+[launcher 2026-12-13T14:06:58Z] status running=2
+[launcher 2026-12-13T14:17:02Z] status running=2
+[launcher 2026-12-13T14:27:05Z] status running=2
+[launcher 2026-12-13T14:37:09Z] status running=2
+[launcher 2026-12-13T14:47:12Z] status running=2
+[launcher 2026-12-13T14:57:15Z] status running=2
+[launcher 2026-12-13T15:07:19Z] status running=2
+[launcher 2026-12-13T15:17:22Z] status running=2
+[launcher 2026-12-13T15:27:26Z] status running=2
+[launcher 2026-12-13T15:37:29Z] status running=2
+[launcher 2026-12-13T15:47:32Z] status running=2
+[launcher 2026-12-13T15:57:36Z] status running=2
+[launcher 2026-12-13T16:07:39Z] status running=2
+[launcher 2026-12-13T16:17:42Z] status running=2
+[launcher 2026-12-13T16:27:45Z] status running=2
+[launcher 2026-12-13T16:37:49Z] status running=2
+[launcher 2026-12-13T16:47:52Z] status running=2
+[launcher 2026-12-13T16:57:56Z] status running=2
+[launcher 2026-12-13T17:07:59Z] status running=2
+[launcher 2026-12-13T17:18:03Z] status running=2
+[launcher 2026-12-13T17:28:06Z] status running=2
+[launcher 2026-12-13T17:32:48Z] done otdf_c__walkg05__s3129 (14.0 h)
+[launcher 2026-12-13T17:38:11Z] status completed=1, running=1
+[launcher 2026-12-13T17:48:14Z] status completed=1, running=1
+[launcher 2026-12-13T17:58:17Z] status completed=1, running=1
+[launcher 2026-12-13T18:08:20Z] status completed=1, running=1
+[launcher 2026-12-13T18:14:03Z] done otdf_c__walklegh__s3129 (14.7 h)
+[launcher 2026-12-13T18:14:03Z] status completed=2
+[launcher 2026-12-13T18:14:04Z] all 2 runs completed
