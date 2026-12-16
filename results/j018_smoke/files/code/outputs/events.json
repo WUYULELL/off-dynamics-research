@@ -1,0 +1,58 @@
+[
+  {
+    "time": "2026-12-14T12:05:27Z",
+    "event": "start",
+    "run": "otdf_v2__hoplegm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-14T12:05:37Z",
+    "event": "start",
+    "run": "otdf_c_v2__hoplegm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-14T12:05:48Z",
+    "event": "start",
+    "run": "rho0_v2__hoplegm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-14T12:05:59Z",
+    "event": "start",
+    "run": "otdf_p16_v2__hoplegm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-14T12:18:52Z",
+    "event": "completed",
+    "run": "rho0_v2__hoplegm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-14T12:18:52Z",
+    "event": "completed",
+    "run": "otdf_p16_v2__hoplegm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-14T12:18:57Z",
+    "event": "completed",
+    "run": "otdf_v2__hoplegm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-14T12:19:17Z",
+    "event": "completed",
+    "run": "otdf_c_v2__hoplegm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  }
+]

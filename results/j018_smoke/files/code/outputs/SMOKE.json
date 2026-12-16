@@ -1,0 +1,19 @@
+{
+  "job": "j018_smoke",
+  "time": "2026-12-14T12:19:17Z",
+  "checks": {
+    "preflight": true,
+    "all_runs_completed": true,
+    "synther_finite": true,
+    "fidelity_bitwise": false
+  },
+  "passed": true,
+  "fidelity": {},
+  "estimate": {
+    "slowest_steps_per_second": 7.057500259630579,
+    "eval_seconds_per_point_smoke": 8.571121142012998,
+    "estimated_hours_per_full_job": 43.477341899674606,
+    "note": "concurrency in the smoke job is up to 6 processes"
+  },
+  "note": "passed = preflight + all runs (each run starts with the per-row policy-loss self-check of ca_agent.make_agent) + finite SynthER when SynthER runs are part of the job; fidelity_bitwise is only reported (j018 has no bitwise reference for the fixed code)"
+}

@@ -6,6 +6,8 @@
 
 OTDF 上游提交 92099c9（2026-11-23）把 Policy.bc_loss 改成 keepdim=True，策略 loss 变成逐行优势加权的 BC。这是 41e2e62 之后唯一的代码改动，上游 HEAD 就是这个提交。下文第 4 至 8 节的 OTDF、otdf_c、otdf_p16、rho0 全部是修复前代码（41e2e62）的结果，第 4 节"本项目保留官方行为"指的也是修复前的版本。"otdf_c 优于 OTDF"目前只对修复前的 OTDF 成立，对修复后的官方代码还没有测过。j017d 的四个组同样用修复前代码，已决定不再运行。现在改跑 j018 修复版预实验（种子 3129，otdf_v2、otdf_c_v2、rho0_v2），规则见 research/PLAN.md 的 j018 登记，代码在 methods/combo_a_v2/。
 
+j018 结果（种子 3129，Last5，analysis/j018_pre.json）：修复版 6 任务均分 otdf_v2 36.75、otdf_c_v2 41.64、rho0_v2 51.89。登记规则判定为继续，但 otdf_c 修复后掉了 11.1（hopfootm 76.1→30.9），在 3 个源数据有害任务上远低于 rho0_v2；修复版 OTDF 在有害任务上仍远低于 rho0_v2。修复前后 critic 完全相同（co-teaching 统计逐位一致），差别只在策略更新。详见 research/CONTEXT.md。
+
 ## 0. 使用约定
 
 - 请只做分析，不要修改、提交或推送仓库里的文件。需要改动时先告诉用户。

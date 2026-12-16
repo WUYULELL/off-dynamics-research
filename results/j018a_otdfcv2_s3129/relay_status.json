@@ -1,0 +1,18 @@
+{
+  "job_id": "j018a_otdfcv2_s3129",
+  "attempts": 1,
+  "history": [
+    {
+      "time": "2026-12-16T10:40:49+08:00",
+      "state": "completed",
+      "note": "人工中转（labrun.sh，j018_run_20261214_results_20261215_221220）"
+    }
+  ],
+  "state": "completed",
+  "note": "人工中转（labrun.sh，j018_run_20261214_results_20261215_221220）",
+  "gpus": "1",
+  "started_at": "2026-12-14T22:15:57+08:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T21:44:27+08:00",
+  "updated_at": "2026-12-16T10:40:49+08:00"
+}

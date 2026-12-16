@@ -1,0 +1,192 @@
+{
+  "job": "j018a_rho0v2_s3129",
+  "kind": "pilot",
+  "time": "2026-12-15T14:10:47Z",
+  "metric": "Last5 = mean of the last five evaluation means (10 episodes each, target environment, normalised score)",
+  "seeds": [
+    3129
+  ],
+  "preflight_passed": true,
+  "complete": true,
+  "groups": [
+    "rho0_v2"
+  ],
+  "tasks": {
+    "hopper-kinematic-footjnt-medium": {
+      "rho0_v2": {
+        "per_seed": {
+          "3129": 75.52840871598941
+        },
+        "mean": 75.52840871598941,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-gravity-2.0": {
+      "rho0_v2": {
+        "per_seed": {
+          "3129": 47.07938633593087
+        },
+        "mean": 47.07938633593087,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-morph-leg-hard": {
+      "rho0_v2": {
+        "per_seed": {
+          "3129": 59.36655401082403
+        },
+        "mean": 59.36655401082403,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "rho0_v2": {
+        "per_seed": {
+          "3129": 38.41918908530142
+        },
+        "mean": 38.41918908530142,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "rho0_v2": {
+        "per_seed": {
+          "3129": 56.636416905063605
+        },
+        "mean": 56.636416905063605,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-gravity-0.5": {
+      "rho0_v2": {
+        "per_seed": {
+          "3129": 34.30253244643514
+        },
+        "mean": 34.30253244643514,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "reference": {},
+  "fidelity": {},
+  "coteach_final": {},
+  "synther": {},
+  "failures": [],
+  "runs": [
+    {
+      "run": "rho0_v2__hopfootm__s3129",
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "group": "rho0_v2",
+      "last5": 75.52840871598941,
+      "final": 81.01688555916508,
+      "best_point": 81.01688555916508,
+      "length_last5": 918.78,
+      "steps": 1000000,
+      "steps_per_second": 18.966946440132734,
+      "eval_seconds": 10253.113053954265,
+      "points": 100,
+      "wall_hours": 17.6033438631,
+      "learner": "OTDF",
+      "first_eval": 34.289749139605135
+    },
+    {
+      "run": "rho0_v2__walkg20__s3129",
+      "task": "walker2d-gravity-2.0",
+      "seed": 3129,
+      "group": "rho0_v2",
+      "last5": 47.07938633593087,
+      "final": 46.2955249442134,
+      "best_point": 59.632436529190045,
+      "length_last5": 715.86,
+      "steps": 1000000,
+      "steps_per_second": 18.827178636439793,
+      "eval_seconds": 8365.162793263211,
+      "points": 100,
+      "wall_hours": 17.18983949102028,
+      "learner": "OTDF",
+      "first_eval": 10.668759227628048
+    },
+    {
+      "run": "rho0_v2__walklegh__s3129",
+      "task": "walker2d-morph-leg-hard",
+      "seed": 3129,
+      "group": "rho0_v2",
+      "last5": 59.36655401082403,
+      "final": 60.259811562530686,
+      "best_point": 63.816513890784265,
+      "length_last5": 960.78,
+      "steps": 1000000,
+      "steps_per_second": 18.99004477095204,
+      "eval_seconds": 11233.94591071509,
+      "points": 100,
+      "wall_hours": 17.85796973519333,
+      "learner": "OTDF",
+      "first_eval": 45.59025674678084
+    },
+    {
+      "run": "rho0_v2__hoplegm__s3129",
+      "task": "hopper-kinematic-legjnt-medium",
+      "seed": 3129,
+      "group": "rho0_v2",
+      "last5": 38.41918908530142,
+      "final": 37.82170453802232,
+      "best_point": 52.48674735364858,
+      "length_last5": 360.14,
+      "steps": 1000000,
+      "steps_per_second": 18.795511036680047,
+      "eval_seconds": 4365.30036239035,
+      "points": 100,
+      "wall_hours": 16.100032624358896,
+      "learner": "OTDF",
+      "first_eval": 28.585430347346325
+    },
+    {
+      "run": "rho0_v2__walkthih__s3129",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "seed": 3129,
+      "group": "rho0_v2",
+      "last5": 56.636416905063605,
+      "final": 50.736907625116196,
+      "best_point": 82.11745223268453,
+      "length_last5": 714.1800000000001,
+      "steps": 1000000,
+      "steps_per_second": 19.084300429181198,
+      "eval_seconds": 9627.406520806253,
+      "points": 100,
+      "wall_hours": 17.343149255571383,
+      "learner": "OTDF",
+      "first_eval": 12.104711542568143
+    },
+    {
+      "run": "rho0_v2__walkg05__s3129",
+      "task": "walker2d-gravity-0.5",
+      "seed": 3129,
+      "group": "rho0_v2",
+      "last5": 34.30253244643514,
+      "final": 31.12269286571909,
+      "best_point": 46.759255649215795,
+      "length_last5": 581.74,
+      "steps": 1000000,
+      "steps_per_second": 19.031960454909015,
+      "eval_seconds": 6468.785670272075,
+      "points": 100,
+      "wall_hours": 16.503679807626128,
+      "learner": "OTDF",
+      "first_eval": 25.070507274418606
+    }
+  ],
+  "extra_runs": []
+}

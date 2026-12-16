@@ -1,0 +1,259 @@
+{
+  "job": "j018a_otdfcv2_s3129",
+  "kind": "pilot",
+  "time": "2026-12-15T13:44:27Z",
+  "metric": "Last5 = mean of the last five evaluation means (10 episodes each, target environment, normalised score)",
+  "seeds": [
+    3129
+  ],
+  "preflight_passed": true,
+  "complete": true,
+  "groups": [
+    "otdf_c_v2"
+  ],
+  "tasks": {
+    "hopper-kinematic-footjnt-medium": {
+      "otdf_c_v2": {
+        "per_seed": {
+          "3129": 30.902684602661413
+        },
+        "mean": 30.902684602661413,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-gravity-2.0": {
+      "otdf_c_v2": {
+        "per_seed": {
+          "3129": 40.96461591193833
+        },
+        "mean": 40.96461591193833,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-morph-leg-hard": {
+      "otdf_c_v2": {
+        "per_seed": {
+          "3129": 37.01576858747868
+        },
+        "mean": 37.01576858747868,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "hopper-kinematic-legjnt-medium": {
+      "otdf_c_v2": {
+        "per_seed": {
+          "3129": 39.01086435021439
+        },
+        "mean": 39.01086435021439,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-kinematic-thighjnt-hard": {
+      "otdf_c_v2": {
+        "per_seed": {
+          "3129": 67.03873288120712
+        },
+        "mean": 67.03873288120712,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    },
+    "walker2d-gravity-0.5": {
+      "otdf_c_v2": {
+        "per_seed": {
+          "3129": 34.89108682700448
+        },
+        "mean": 34.89108682700448,
+        "sd": 0.0,
+        "se": 0.0,
+        "n": 1
+      }
+    }
+  },
+  "reference": {},
+  "fidelity": {},
+  "coteach_final": {
+    "otdf_c_v2__hopfootm__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.7,
+      "kept_in_ot_top": 0.1,
+      "td_src_mean": 52.91215896606445,
+      "td_tar_mean": 1.8417725563049316,
+      "td_kept_mean": 0.07959313690662384
+    },
+    "otdf_c_v2__walkg20__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.55,
+      "kept_in_ot_top": 0.2,
+      "td_src_mean": 35.585975646972656,
+      "td_tar_mean": 1.1485435962677002,
+      "td_kept_mean": 0.15902657806873322
+    },
+    "otdf_c_v2__walklegh__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.55,
+      "kept_in_ot_top": 0.25,
+      "td_src_mean": 182.07437133789062,
+      "td_tar_mean": 1.22133469581604,
+      "td_kept_mean": 0.44627195596694946
+    },
+    "otdf_c_v2__hoplegm__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.45,
+      "kept_in_ot_top": 0.25,
+      "td_src_mean": 43.74355697631836,
+      "td_tar_mean": 0.6461101770401001,
+      "td_kept_mean": 0.20466002821922302
+    },
+    "otdf_c_v2__walkthih__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.5,
+      "kept_in_ot_top": 0.2,
+      "td_src_mean": 96.79617309570312,
+      "td_tar_mean": 1.6443111896514893,
+      "td_kept_mean": 0.34242892265319824
+    },
+    "otdf_c_v2__walkg05__s3129": {
+      "step": 1000000,
+      "forget_rate": 0.8,
+      "n_src": 102,
+      "n_keep": 20,
+      "critic_overlap": 0.25,
+      "kept_in_ot_top": 0.3,
+      "td_src_mean": 84.4286117553711,
+      "td_tar_mean": 3.4243431091308594,
+      "td_kept_mean": 0.41408687829971313
+    }
+  },
+  "synther": {},
+  "failures": [],
+  "runs": [
+    {
+      "run": "otdf_c_v2__hopfootm__s3129",
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "group": "otdf_c_v2",
+      "last5": 30.902684602661413,
+      "final": 32.80619923032685,
+      "best_point": 75.48370786311662,
+      "length_last5": 386.06000000000006,
+      "steps": 1000000,
+      "steps_per_second": 13.39258569063759,
+      "eval_seconds": 6571.8714562242385,
+      "points": 100,
+      "wall_hours": 22.678322636139185,
+      "learner": "OTDFCoTeach",
+      "first_eval": 17.85839781649751
+    },
+    {
+      "run": "otdf_c_v2__walkg20__s3129",
+      "task": "walker2d-gravity-2.0",
+      "seed": 3129,
+      "group": "otdf_c_v2",
+      "last5": 40.96461591193833,
+      "final": 40.501912885433946,
+      "best_point": 56.725079274842244,
+      "length_last5": 602.74,
+      "steps": 1000000,
+      "steps_per_second": 13.31225368445341,
+      "eval_seconds": 6181.503840093152,
+      "points": 100,
+      "wall_hours": 22.70066511252166,
+      "learner": "OTDFCoTeach",
+      "first_eval": 4.868444472561657
+    },
+    {
+      "run": "otdf_c_v2__walklegh__s3129",
+      "task": "walker2d-morph-leg-hard",
+      "seed": 3129,
+      "group": "otdf_c_v2",
+      "last5": 37.01576858747868,
+      "final": 36.258560049053855,
+      "best_point": 56.16365856941535,
+      "length_last5": 584.4200000000001,
+      "steps": 1000000,
+      "steps_per_second": 13.32796929938549,
+      "eval_seconds": 8062.438853573054,
+      "points": 100,
+      "wall_hours": 23.199407207832216,
+      "learner": "OTDFCoTeach",
+      "first_eval": 14.487918621220349
+    },
+    {
+      "run": "otdf_c_v2__hoplegm__s3129",
+      "task": "hopper-kinematic-legjnt-medium",
+      "seed": 3129,
+      "group": "otdf_c_v2",
+      "last5": 39.01086435021439,
+      "final": 37.96096983587485,
+      "best_point": 62.313110038187276,
+      "length_last5": 364.78,
+      "steps": 1000000,
+      "steps_per_second": 13.32400485724016,
+      "eval_seconds": 5228.079580120335,
+      "points": 100,
+      "wall_hours": 22.41178838050224,
+      "learner": "OTDFCoTeach",
+      "first_eval": 34.72829954430898
+    },
+    {
+      "run": "otdf_c_v2__walkthih__s3129",
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "seed": 3129,
+      "group": "otdf_c_v2",
+      "last5": 67.03873288120712,
+      "final": 66.8225980770315,
+      "best_point": 74.07522474832629,
+      "length_last5": 822.3399999999999,
+      "steps": 1000000,
+      "steps_per_second": 13.369259109913525,
+      "eval_seconds": 8709.887468715664,
+      "points": 100,
+      "wall_hours": 23.312509959968626,
+      "learner": "OTDFCoTeach",
+      "first_eval": 7.884417467358668
+    },
+    {
+      "run": "otdf_c_v2__walkg05__s3129",
+      "task": "walker2d-gravity-0.5",
+      "seed": 3129,
+      "group": "otdf_c_v2",
+      "last5": 34.89108682700448,
+      "final": 39.22172523811566,
+      "best_point": 50.21474052151517,
+      "length_last5": 595.58,
+      "steps": 1000000,
+      "steps_per_second": 13.317969703240191,
+      "eval_seconds": 8643.396478009061,
+      "points": 100,
+      "wall_hours": 23.372127399478615,
+      "learner": "OTDFCoTeach",
+      "first_eval": 5.611032571509326
+    }
+  ],
+  "extra_runs": []
+}

@@ -1,0 +1,19 @@
+[kit] start 2026-12-14T20:02:17+08:00 attempt=1 CUDA_VISIBLE_DEVICES=1 maxsec=7200
+[kit] python=~/conda-envs/offdynamics38/bin/python
+[combo_a_v2] job=j018_smoke CUDA_VISIBLE_DEVICES=1
+[launcher 2026-12-14T12:02:28Z] job j018_smoke (smoke), CUDA_VISIBLE_DEVICES=1
+[launcher 2026-12-14T12:05:26Z] preflight passed (9 checks)
+[launcher 2026-12-14T12:05:27Z] start otdf_v2__hoplegm__s3129 (attempt 0, 1 running)
+[launcher 2026-12-14T12:05:27Z] status pending=3, running=1
+[launcher 2026-12-14T12:05:38Z] start otdf_c_v2__hoplegm__s3129 (attempt 0, 2 running)
+[launcher 2026-12-14T12:05:49Z] start rho0_v2__hoplegm__s3129 (attempt 0, 3 running)
+[launcher 2026-12-14T12:05:59Z] start otdf_p16_v2__hoplegm__s3129 (attempt 0, 4 running)
+[launcher 2026-12-14T12:15:30Z] status running=4
+[launcher 2026-12-14T12:18:52Z] done rho0_v2__hoplegm__s3129 (0.2 h)
+[launcher 2026-12-14T12:18:52Z] done otdf_p16_v2__hoplegm__s3129 (0.2 h)
+[launcher 2026-12-14T12:18:57Z] done otdf_v2__hoplegm__s3129 (0.2 h)
+[launcher 2026-12-14T12:19:17Z] done otdf_c_v2__hoplegm__s3129 (0.2 h)
+[launcher 2026-12-14T12:19:17Z] status completed=4
+[launcher 2026-12-14T12:19:17Z] all 4 runs completed
+[combo_a_v2] exit code 0
+[kit] end 2026-12-14T20:19:18+08:00 rc=0

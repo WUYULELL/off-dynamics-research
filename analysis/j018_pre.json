@@ -1,0 +1,194 @@
+{
+  "note": "j018 pre-experiment, seed 3129, Last5; fixed official OTDF (upstream 92099c9). Old = pre-fix code (41e2e62) at the same seed: otdf_v2 <- j014 rho80, otdf_c_v2 <- j017 otdf_c, rho0_v2 <- j014 rho0.",
+  "verdict": {
+    "rule": "PLAN j018: (1) six-task mean otdf_c_v2 > otdf_v2; (2) otdf_c_v2 >= otdf_v2 on >= 4 of 6 tasks",
+    "six_task_mean": {
+      "otdf_c_v2": 41.6372921934174,
+      "otdf_v2": 36.75349826437862
+    },
+    "criterion1": true,
+    "tasks_at_or_above": 4,
+    "criterion2": true,
+    "continue_on_fixed_code": true,
+    "decision": "continue: seed 3130, then confirmation 3134-3138 (register first)"
+  },
+  "per_task": [
+    {
+      "task": "hopper-kinematic-footjnt-medium",
+      "short": "hopfootm",
+      "harmful": true,
+      "otdf_v2": 38.1510560291292,
+      "otdf_v2_old": 39.18084004129894,
+      "otdf_v2_fix_effect": -1.029784012169742,
+      "otdf_c_v2": 30.902684602661413,
+      "otdf_c_v2_old": 76.08037870478104,
+      "otdf_c_v2_fix_effect": -45.17769410211963,
+      "rho0_v2": 75.52840871598941,
+      "rho0_v2_old": 77.57925130978943,
+      "rho0_v2_fix_effect": -2.050842593800013
+    },
+    {
+      "task": "walker2d-gravity-2.0",
+      "short": "walkg20",
+      "harmful": true,
+      "otdf_v2": 37.76437120106463,
+      "otdf_v2_old": 35.32378471622674,
+      "otdf_v2_fix_effect": 2.440586484837887,
+      "otdf_c_v2": 40.96461591193833,
+      "otdf_c_v2_old": 39.95978940794714,
+      "otdf_c_v2_fix_effect": 1.0048265039911897,
+      "rho0_v2": 47.07938633593087,
+      "rho0_v2_old": 38.30351719166397,
+      "rho0_v2_fix_effect": 8.775869144266899
+    },
+    {
+      "task": "walker2d-morph-leg-hard",
+      "short": "walklegh",
+      "harmful": true,
+      "otdf_v2": 23.386997812854524,
+      "otdf_v2_old": 14.154680590660794,
+      "otdf_v2_fix_effect": 9.23231722219373,
+      "otdf_c_v2": 37.01576858747868,
+      "otdf_c_v2_old": 55.193829528198876,
+      "otdf_c_v2_fix_effect": -18.178060940720194,
+      "rho0_v2": 59.36655401082403,
+      "rho0_v2_old": 57.040537695020966,
+      "rho0_v2_fix_effect": 2.3260163158030664
+    },
+    {
+      "task": "hopper-kinematic-legjnt-medium",
+      "short": "hoplegm",
+      "harmful": false,
+      "otdf_v2": 41.492617411668974,
+      "otdf_v2_old": 41.988393189642785,
+      "otdf_v2_fix_effect": -0.49577577797381167,
+      "otdf_c_v2": 39.01086435021439,
+      "otdf_c_v2_old": 43.318420480787225,
+      "otdf_c_v2_fix_effect": -4.307556130572834,
+      "rho0_v2": 38.41918908530142,
+      "rho0_v2_old": 38.90975470005133,
+      "rho0_v2_fix_effect": -0.49056561474991156
+    },
+    {
+      "task": "walker2d-kinematic-thighjnt-hard",
+      "short": "walkthih",
+      "harmful": false,
+      "otdf_v2": 64.9295663506734,
+      "otdf_v2_old": 70.6619500476922,
+      "otdf_v2_fix_effect": -5.732383697018804,
+      "otdf_c_v2": 67.03873288120712,
+      "otdf_c_v2_old": 60.97878251748667,
+      "otdf_c_v2_fix_effect": 6.0599503637204535,
+      "rho0_v2": 56.636416905063605,
+      "rho0_v2_old": 42.37057244834081,
+      "rho0_v2_fix_effect": 14.265844456722796
+    },
+    {
+      "task": "walker2d-gravity-0.5",
+      "short": "walkg05",
+      "harmful": false,
+      "otdf_v2": 14.796380780881012,
+      "otdf_v2_old": 38.50986341827951,
+      "otdf_v2_fix_effect": -23.713482637398496,
+      "otdf_c_v2": 34.89108682700448,
+      "otdf_c_v2_old": 40.86081362625769,
+      "otdf_c_v2_fix_effect": -5.969726799253209,
+      "rho0_v2": 34.30253244643514,
+      "rho0_v2_old": 34.74044351751186,
+      "rho0_v2_fix_effect": -0.43791107107672644
+    }
+  ],
+  "means": {
+    "otdf_v2": {
+      "six": 36.75349826437862,
+      "harmful": 33.10080834768278,
+      "beneficial": 40.40618818107446
+    },
+    "otdf_c_v2": {
+      "six": 41.6372921934174,
+      "harmful": 36.29435636735948,
+      "beneficial": 46.980228019475334
+    },
+    "rho0_v2": {
+      "six": 51.888747916590745,
+      "harmful": 60.65811635424811,
+      "beneficial": 43.11937947893339
+    },
+    "otdf_v2_old": {
+      "six": 39.96991866730016,
+      "harmful": 29.553101782728827,
+      "beneficial": 50.3867355518715
+    },
+    "otdf_c_v2_old": {
+      "six": 52.73200237757644,
+      "harmful": 57.07799921364235,
+      "beneficial": 48.38600554151052
+    },
+    "rho0_v2_old": {
+      "six": 48.15734614372973,
+      "harmful": 57.64110206549145,
+      "beneficial": 38.673590221968
+    },
+    "otdf_v2_fix_effect": {
+      "six": -3.216420402921539,
+      "harmful": 3.5477065649539585,
+      "beneficial": -9.980547370797037
+    },
+    "otdf_c_v2_fix_effect": {
+      "six": -11.094710184159036,
+      "harmful": -20.783642846282877,
+      "beneficial": -1.4057775220351967
+    },
+    "rho0_v2_fix_effect": {
+      "six": 3.7314017728610183,
+      "harmful": 3.0170142887566507,
+      "beneficial": 4.445789256965386
+    }
+  },
+  "differences": {
+    "otdf_c_v2_minus_otdf_v2": {
+      "per_task": {
+        "hopfootm": -7.248371426467788,
+        "walkg20": 3.2002447108737044,
+        "walklegh": 13.628770774624158,
+        "hoplegm": -2.481753061454583,
+        "walkthih": 2.1091665305337273,
+        "walkg05": 20.094706046123466
+      },
+      "six": 4.883793929038781,
+      "harmful": 3.1935480196766917,
+      "beneficial": 6.5740398384008705
+    },
+    "otdf_v2_minus_rho0_v2": {
+      "per_task": {
+        "hopfootm": -37.37735268686021,
+        "walkg20": -9.315015134866243,
+        "walklegh": -35.97955619796951,
+        "hoplegm": 3.073428326367555,
+        "walkthih": 8.293149445609792,
+        "walkg05": -19.506151665554125
+      },
+      "six": -15.135249652212124,
+      "harmful": -27.55730800656532,
+      "beneficial": -2.7131912978589257
+    },
+    "otdf_c_v2_minus_rho0_v2": {
+      "per_task": {
+        "hopfootm": -44.625724113328005,
+        "walkg20": -6.114770423992539,
+        "walklegh": -22.35078542334535,
+        "hoplegm": 0.591675264912972,
+        "walkthih": 10.40231597614352,
+        "walkg05": 0.5885543805693416
+      },
+      "six": -10.251455723173343,
+      "harmful": -24.363759986888635,
+      "beneficial": 3.8608485405419444
+    }
+  },
+  "sources": [
+    "j018a_otdfcv2_s3129",
+    "j018a_otdfv2_s3129",
+    "j018a_rho0v2_s3129"
+  ]
+}

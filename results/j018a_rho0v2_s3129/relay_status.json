@@ -1,0 +1,18 @@
+{
+  "job_id": "j018a_rho0v2_s3129",
+  "attempts": 1,
+  "history": [
+    {
+      "time": "2026-12-16T10:40:49+08:00",
+      "state": "completed",
+      "note": "人工中转（labrun.sh，j018_run_20261214_results_20261215_221220）"
+    }
+  ],
+  "state": "completed",
+  "note": "人工中转（labrun.sh，j018_run_20261214_results_20261215_221220）",
+  "gpus": "3",
+  "started_at": "2026-12-15T04:14:49+08:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-15T22:10:48+08:00",
+  "updated_at": "2026-12-16T10:40:49+08:00"
+}
