@@ -1,0 +1,15 @@
+{
+  "job_id": "j018b_smoke",
+  "description": "j018b 冒烟测试：6 个任务预检；hopper 腿关节 medium、种子 3129 上 5 个组各 3000 步（每 1000 步评估，诊断窗口 100 步，小损失爬坡缩短为 1000 步）；保真：otdf_v2 / walklegh、otdf_c_v2 / hopfootm、rho0_v2 / walkg05 在种子 3129 上按正式配置各跑 1 万步，第一次评估必须与 j018a 同一 run 相同；otdf_vq_v2 与 otdf_v2 每个评估点的 Q/V 哈希必须相同；每个 run 先做逐行策略 loss 自检，OTDF-VQ 另做目标切片自检。",
+  "hypothesis": "见 research/PLAN.md 的 j018b 登记（冒烟通过 = 预检 + 全部 run 完成 + 保真 + Q/V 相同 + 诊断已记录）。",
+  "gpus": 1,
+  "max_hours": 2.0,
+  "retries": 1,
+  "conda_env": "offdynamics38",
+  "result_dirs": [
+    "outputs"
+  ],
+  "approved_by_user": false,
+  "created_by": "claude",
+  "parent_job": null
+}

@@ -1,0 +1,154 @@
+{
+  "job": "j018b_smoke",
+  "kind": "smoke",
+  "tasks": [
+    "hopper-kinematic-legjnt-medium"
+  ],
+  "seeds": [
+    3129
+  ],
+  "seed_origin": 3129,
+  "groups": [
+    {
+      "name": "otdf_v2",
+      "proportion": 0.8
+    },
+    {
+      "name": "otdf_c_v2",
+      "proportion": 0.8,
+      "coteach": {
+        "forget_rate": 0.8,
+        "ramp_steps": 1000
+      }
+    },
+    {
+      "name": "rho0_v2",
+      "proportion": 0.0
+    },
+    {
+      "name": "otdf_p16_v2",
+      "proportion": 0.16
+    },
+    {
+      "name": "otdf_vq_v2",
+      "proportion": 0.8,
+      "actor": "target_only"
+    }
+  ],
+  "train": {
+    "steps": 3000,
+    "eval_every": 1000,
+    "eval_episodes": 2,
+    "save_last": 1,
+    "eval_max_steps": 300,
+    "diag_window": 100
+  },
+  "synther": {
+    "steps": 100000,
+    "batch": 256,
+    "lr": 0.0003,
+    "width": 1024,
+    "depth": 6,
+    "num_samples": 1000000,
+    "sample_steps": 128,
+    "sample_batch": 100000,
+    "diag": {
+      "memo_samples": 5000,
+      "sim_samples": 1000
+    }
+  },
+  "preflight_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "reference": {},
+  "upstream_commit": "92099c986af4761c80d56aa960cd1664e29cc102",
+  "extra_runs": [
+    {
+      "id": "fid_otdf_v2__walklegh__s3129",
+      "group": {
+        "name": "otdf_v2",
+        "proportion": 0.8
+      },
+      "task": "walker2d-morph-leg-hard",
+      "seed": 3129,
+      "train": {
+        "steps": 10000,
+        "eval_every": 10000,
+        "eval_episodes": 10,
+        "save_last": 0,
+        "eval_max_steps": 1000,
+        "diag_window": 1000
+      },
+      "expect_first_eval": 16.938618858014827,
+      "reference": "j018a_otdfv2_s3129 / otdf_v2__walklegh__s3129, evaluation at 10000 steps"
+    },
+    {
+      "id": "fid_otdf_c_v2__hopfootm__s3129",
+      "group": {
+        "name": "otdf_c_v2",
+        "proportion": 0.8,
+        "coteach": {
+          "forget_rate": 0.8,
+          "ramp_steps": 100000
+        }
+      },
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "train": {
+        "steps": 10000,
+        "eval_every": 10000,
+        "eval_episodes": 10,
+        "save_last": 0,
+        "eval_max_steps": 1000,
+        "diag_window": 1000
+      },
+      "expect_first_eval": 17.85839781649751,
+      "reference": "j018a_otdfcv2_s3129 / otdf_c_v2__hopfootm__s3129, evaluation at 10000 steps"
+    },
+    {
+      "id": "fid_rho0_v2__walkg05__s3129",
+      "group": {
+        "name": "rho0_v2",
+        "proportion": 0.0
+      },
+      "task": "walker2d-gravity-0.5",
+      "seed": 3129,
+      "train": {
+        "steps": 10000,
+        "eval_every": 10000,
+        "eval_episodes": 10,
+        "save_last": 0,
+        "eval_max_steps": 1000,
+        "diag_window": 1000
+      },
+      "expect_first_eval": 25.070507274418606,
+      "reference": "j018a_rho0v2_s3129 / rho0_v2__walkg05__s3129, evaluation at 10000 steps"
+    }
+  ],
+  "qv_pairs": [
+    [
+      "otdf_vq_v2__hoplegm__s3129",
+      "otdf_v2__hoplegm__s3129"
+    ]
+  ],
+  "full_estimate": {
+    "points": 100,
+    "eval_episodes": 10,
+    "vae_and_load_hours": 0.15,
+    "synther_hours": 0.0
+  },
+  "max_per_gpu": 6,
+  "mem_limit": 0.75,
+  "mem_estimate_gb": {
+    "train": 3.0,
+    "synther": 3.5
+  },
+  "external_retry_max": 3,
+  "launch_gap_seconds": 10,
+  "oom_cooldown_seconds": 120
+}

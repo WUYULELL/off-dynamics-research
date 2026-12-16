@@ -1,0 +1,64 @@
+{
+  "job": "j018b_rho0v2_s3130",
+  "kind": "pilot",
+  "stage": "j018b",
+  "tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "seeds": [
+    3130
+  ],
+  "seed_origin": 3129,
+  "groups": [
+    {
+      "name": "rho0_v2",
+      "proportion": 0.0
+    }
+  ],
+  "train": {
+    "steps": 1000000,
+    "eval_every": 10000,
+    "eval_episodes": 10,
+    "save_last": 5,
+    "eval_max_steps": 1000,
+    "diag_window": 1000
+  },
+  "synther": {
+    "steps": 100000,
+    "batch": 256,
+    "lr": 0.0003,
+    "width": 1024,
+    "depth": 6,
+    "num_samples": 1000000,
+    "sample_steps": 128,
+    "sample_batch": 100000,
+    "diag": {
+      "memo_samples": 5000,
+      "sim_samples": 1000
+    }
+  },
+  "preflight_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "reference": {},
+  "upstream_commit": "92099c986af4761c80d56aa960cd1664e29cc102",
+  "max_per_gpu": 6,
+  "mem_limit": 0.75,
+  "mem_estimate_gb": {
+    "train": 3.0,
+    "synther": 3.5
+  },
+  "external_retry_max": 3,
+  "launch_gap_seconds": 20,
+  "oom_cooldown_seconds": 300
+}

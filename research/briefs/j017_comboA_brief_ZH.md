@@ -8,6 +8,8 @@ OTDF 上游提交 92099c9（2026-11-23）把 Policy.bc_loss 改成 keepdim=True�
 
 j018 结果（种子 3129，Last5，analysis/j018_pre.json）：修复版 6 任务均分 otdf_v2 36.75、otdf_c_v2 41.64、rho0_v2 51.89。登记规则判定为继续，但 otdf_c 修复后掉了 11.1（hopfootm 76.1→30.9），在 3 个源数据有害任务上远低于 rho0_v2；修复版 OTDF 在有害任务上仍远低于 rho0_v2。修复前后 critic 完全相同（co-teaching 统计逐位一致），差别只在策略更新。详见 research/CONTEXT.md。
 
+j018b（运行中）：种子 3130 补齐四个组，另加探索组 OTDF-VQ（源数据只训练 Q 和 V，策略只学目标行），规则见 PLAN 的 j018b 登记，代码在 methods/combo_a_v2b/。
+
 ## 0. 使用约定
 
 - 请只做分析，不要修改、提交或推送仓库里的文件。需要改动时先告诉用户。
