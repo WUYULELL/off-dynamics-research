@@ -1,0 +1,67 @@
+{
+  "time": "2026-12-17T08:50:17Z",
+  "job": "j018b_rho0v2_s3130",
+  "checks": {
+    "imports": {
+      "passed": true,
+      "output": "1.11.0+cu113 True 1 0.18.3"
+    },
+    "source_hopper": {
+      "passed": true,
+      "file": "~/d4rl_source_20261121/hopper_medium-v2.hdf5"
+    },
+    "source_walker2d": {
+      "passed": true,
+      "file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5"
+    },
+    "task_hopfootm": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/hopper_medium-v2.hdf5",
+      "target_file": "~/odrl_target_extra_20261121/raw/hopper_kinematic_footjnt_medium_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/hopper-kinematic-footjnt-medium-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999998,
+      "target_rows": 4999
+    },
+    "task_walkg20": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5",
+      "target_file": "~/odrl_target_extra_20261121/raw/walker2d_gravity_2.0_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/walker2d-gravity-2.0-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999322,
+      "target_rows": 4999
+    },
+    "task_walklegh": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5",
+      "target_file": "~/odrl_target_extra_20261121/raw/walker2d_morph_leg_hard_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/walker2d-morph-leg-hard-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999322,
+      "target_rows": 4999
+    },
+    "task_hoplegm": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/hopper_medium-v2.hdf5",
+      "target_file": "data/hopper_kinematic_legjnt_medium_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/hopper-kinematic-legjnt-medium-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999998,
+      "target_rows": 4999
+    },
+    "task_walkthih": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5",
+      "target_file": "data/walker2d_kinematic_thighjnt_hard_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/walker2d-kinematic-thighjnt-hard-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999322,
+      "target_rows": 4999
+    },
+    "task_walkg05": {
+      "passed": true,
+      "source_file": "~/d4rl_source_20261121/walker2d_medium-v2.hdf5",
+      "target_file": "~/odrl_target_extra_20261121/raw/walker2d_gravity_0.5_medium.hdf5",
+      "cost_file": "~/auto_jobs/j013c_adapt_preflight/code/costlogs/walker2d-gravity-0.5-srcdatatype-medium-tardatatype-medium.hdf5",
+      "source_rows": 999322,
+      "target_rows": 4999
+    }
+  },
+  "all_passed": true
+}

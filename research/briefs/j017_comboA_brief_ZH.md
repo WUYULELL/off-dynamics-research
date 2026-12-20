@@ -1,6 +1,6 @@
 # j017 组合A：方法、设置与目前结果（供其他 agent 分析）
 
-2026-12-14 整理。仓库 WUYULELL/off-dynamics-research，分支 auto-loop。文中数字都来自仓库里的结果文件，路径见第 10 节。j017d 确认实验正在服务器上运行，结果还没有回来。
+2026-12-14 整理。仓库 WUYULELL/off-dynamics-research，分支 auto-loop。文中数字都来自仓库里的结果文件，路径见第 10 节。j017d 后续取消，修复版进度见下方更新。
 
 ## 更新（2026-12-14）：上游已修复策略 loss 的广播
 
@@ -8,7 +8,7 @@ OTDF 上游提交 92099c9（2026-11-23）把 Policy.bc_loss 改成 keepdim=True�
 
 j018 结果（种子 3129，Last5，analysis/j018_pre.json）：修复版 6 任务均分 otdf_v2 36.75、otdf_c_v2 41.64、rho0_v2 51.89。登记规则判定为继续，但 otdf_c 修复后掉了 11.1（hopfootm 76.1→30.9），在 3 个源数据有害任务上远低于 rho0_v2；修复版 OTDF 在有害任务上仍远低于 rho0_v2。修复前后 critic 完全相同（co-teaching 统计逐位一致），差别只在策略更新。详见 research/CONTEXT.md。
 
-j018b（运行中）：种子 3130 补齐四个组，另加探索组 OTDF-VQ（源数据只训练 Q 和 V，策略只学目标行），规则见 PLAN 的 j018b 登记，代码在 methods/combo_a_v2b/。
+j018b 已完成（2026-12-20 导入）。修复版两种子筛查中，C 得 40.94，OTDF 得 37.32，C 在 3/6 项达到或超过 OTDF，按规则 A 停止。OTDF-VQ 得 51.43，六项均高于 OTDF，低于 ρ0 的 52.56，按规则 B 暂不升为候选。见[分析报告](../../analysis/j018b_report_ZH.md)和[合并结果](../../analysis/j018b_screen.json)。
 
 ## 0. 使用约定
 

@@ -1,0 +1,50 @@
+{
+  "job": "j018b_smoke",
+  "time": "2026-12-16T04:47:32Z",
+  "checks": {
+    "preflight": true,
+    "all_runs_completed": true,
+    "synther_finite": true,
+    "fidelity_bitwise": true,
+    "qv_identical": true,
+    "diagnostics_recorded": true
+  },
+  "passed": true,
+  "fidelity": {
+    "fid_otdf_v2__walklegh__s3129": {
+      "first_eval": 16.938618858014827,
+      "reference_first_eval": 16.938618858014827,
+      "reference": "j018a_otdfv2_s3129 / otdf_v2__walklegh__s3129, evaluation at 10000 steps",
+      "difference": 0.0
+    },
+    "fid_otdf_c_v2__hopfootm__s3129": {
+      "first_eval": 17.85839781649751,
+      "reference_first_eval": 17.85839781649751,
+      "reference": "j018a_otdfcv2_s3129 / otdf_c_v2__hopfootm__s3129, evaluation at 10000 steps",
+      "difference": 0.0
+    },
+    "fid_rho0_v2__walkg05__s3129": {
+      "first_eval": 25.070507274418606,
+      "reference_first_eval": 25.070507274418606,
+      "reference": "j018a_rho0v2_s3129 / rho0_v2__walkg05__s3129, evaluation at 10000 steps",
+      "difference": 0.0
+    }
+  },
+  "qv_pairs": [
+    {
+      "runs": [
+        "otdf_vq_v2__hoplegm__s3129",
+        "otdf_v2__hoplegm__s3129"
+      ],
+      "points": 3,
+      "identical": true
+    }
+  ],
+  "estimate": {
+    "slowest_steps_per_second": 13.295666939002944,
+    "eval_seconds_per_point_smoke": 10.757261666003615,
+    "estimated_hours_per_full_job": 26.02256754036557,
+    "note": "concurrency in the smoke job is up to 6 processes"
+  },
+  "note": "passed = every check: preflight; all runs completed (each run starts with the self-checks of ca_agent.make_agent: per-row policy loss for every group, target-only actor slice for OTDF-VQ); finite SynthER when SynthER runs are part of the job; first evaluation of every fidelity run equal to its reference run (|difference| < 1e-3); identical Q/V digests at every evaluation point for each qv pair; policy diagnostics recorded by every run"
+}

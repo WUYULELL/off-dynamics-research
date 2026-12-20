@@ -1,0 +1,31 @@
+[kit] start 2026-12-16T12:24:56+08:00 attempt=1 CUDA_VISIBLE_DEVICES=3 maxsec=7200
+[kit] python=~/conda-envs/offdynamics38/bin/python
+[combo_a_v2b] job=j018b_smoke CUDA_VISIBLE_DEVICES=3
+[launcher 2026-12-16T04:25:00Z] job j018b_smoke (smoke), CUDA_VISIBLE_DEVICES=3
+[launcher 2026-12-16T04:26:14Z] preflight passed (9 checks)
+[launcher 2026-12-16T04:26:14Z] start otdf_v2__hoplegm__s3129 (attempt 0, 1 running)
+[launcher 2026-12-16T04:26:14Z] status pending=7, running=1
+[launcher 2026-12-16T04:26:25Z] start otdf_c_v2__hoplegm__s3129 (attempt 0, 2 running)
+[launcher 2026-12-16T04:26:35Z] start rho0_v2__hoplegm__s3129 (attempt 0, 3 running)
+[launcher 2026-12-16T04:26:46Z] start otdf_p16_v2__hoplegm__s3129 (attempt 0, 4 running)
+[launcher 2026-12-16T04:26:57Z] start otdf_vq_v2__hoplegm__s3129 (attempt 0, 5 running)
+[launcher 2026-12-16T04:27:08Z] start fid_otdf_v2__walklegh__s3129 (attempt 0, 6 running)
+[launcher 2026-12-16T04:28:03Z] fid_otdf_v2__walklegh__s3129 interrupted (rc 1, CUDA OOM): retry 1/3 from step 0, same seed
+[launcher 2026-12-16T04:28:03Z] fid_otdf_v2__walklegh__s3129: kept the unfinished directory as runs/_archive/fid_otdf_v2__walklegh__s3129__interrupted_1797395283
+[launcher 2026-12-16T04:32:41Z] done rho0_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-16T04:33:03Z] done otdf_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-16T04:33:03Z] done otdf_c_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-16T04:33:03Z] done otdf_p16_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-16T04:33:03Z] start fid_otdf_v2__walklegh__s3129 (attempt 1, 2 running)
+[launcher 2026-12-16T04:33:14Z] done otdf_vq_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-16T04:33:14Z] start fid_otdf_c_v2__hopfootm__s3129 (attempt 0, 2 running)
+[launcher 2026-12-16T04:33:25Z] start fid_rho0_v2__walkg05__s3129 (attempt 0, 3 running)
+[launcher 2026-12-16T04:36:16Z] status completed=5, running=3
+[launcher 2026-12-16T04:46:20Z] status completed=5, running=3
+[launcher 2026-12-16T04:46:55Z] done fid_otdf_v2__walklegh__s3129 (0.2 h)
+[launcher 2026-12-16T04:46:55Z] done fid_otdf_c_v2__hopfootm__s3129 (0.2 h)
+[launcher 2026-12-16T04:47:31Z] done fid_rho0_v2__walkg05__s3129 (0.2 h)
+[launcher 2026-12-16T04:47:31Z] status completed=8
+[launcher 2026-12-16T04:47:32Z] all 8 runs completed
+[combo_a_v2b] exit code 0
+[kit] end 2026-12-16T12:47:32+08:00 rc=0

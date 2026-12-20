@@ -1,0 +1,13 @@
+{
+  "source": "j018b_run_20261215_results_20261218_210013",
+  "imported_at": "2026-12-20T15:07:38+08:00",
+  "state": "finished",
+  "exit_code": 0,
+  "gpu": "2",
+  "attempt": 1,
+  "started_at": "2026-12-16T20:00:26+08:00",
+  "finished_at": "2026-12-17T09:28:52+08:00",
+  "n_files": 11,
+  "collect_stderr": null,
+  "reused": null
+}

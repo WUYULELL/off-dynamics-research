@@ -1,0 +1,58 @@
+[
+  {
+    "id": "otdf_v2__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_c_v2__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "rho0_v2__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_p16_v2__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "otdf_vq_v2__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "fid_otdf_v2__walklegh__s3129",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "fid_otdf_c_v2__hopfootm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-footjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "fid_rho0_v2__walkg05__s3129",
+    "kind": "train",
+    "task": "walker2d-gravity-0.5",
+    "seed": 3129,
+    "needs": null
+  }
+]
