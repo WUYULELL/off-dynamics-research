@@ -1,0 +1,86 @@
+[
+  {
+    "time": "2026-12-25T22:08:59Z",
+    "event": "start",
+    "run": "scaled_awr__hopfootm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-25T22:09:19Z",
+    "event": "start",
+    "run": "scaled_awr__walkg20__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-25T22:09:40Z",
+    "event": "start",
+    "run": "scaled_awr__walklegh__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-25T22:10:00Z",
+    "event": "start",
+    "run": "scaled_awr__hoplegm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-25T22:10:20Z",
+    "event": "start",
+    "run": "scaled_awr__walkthih__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-25T22:10:40Z",
+    "event": "start",
+    "run": "scaled_awr__walkg05__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-26T12:35:03Z",
+    "event": "completed",
+    "run": "scaled_awr__hoplegm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-26T12:46:41Z",
+    "event": "completed",
+    "run": "scaled_awr__walkg20__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-26T12:49:57Z",
+    "event": "completed",
+    "run": "scaled_awr__walkg05__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-26T12:51:17Z",
+    "event": "completed",
+    "run": "scaled_awr__walkthih__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-26T12:55:23Z",
+    "event": "completed",
+    "run": "scaled_awr__hopfootm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-26T13:09:02Z",
+    "event": "completed",
+    "run": "scaled_awr__walklegh__s3129",
+    "attempt": 0,
+    "returncode": 0
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "time": "2026-12-20T11:07:37Z",
+  "runs": {
+    "otdf_v2__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_vq_v2__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "rho0_v2__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "vq_crr__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "rho0_crr__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "otdf_crr__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "actor_only_v2__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "fid_otdf_v2__walklegh__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "fid_otdf_vq_v2__hopfootm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "fid_rho0_v2__walkg05__s3129": {
+      "state": "completed",
+      "attempts": 0
+    }
+  }
+}

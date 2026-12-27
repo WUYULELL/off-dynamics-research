@@ -1,0 +1,86 @@
+[
+  {
+    "time": "2026-12-24T12:14:34Z",
+    "event": "start",
+    "run": "random_mask__hopfootm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-24T12:14:54Z",
+    "event": "start",
+    "run": "random_mask__walkg20__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-24T12:15:14Z",
+    "event": "start",
+    "run": "random_mask__walklegh__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-24T12:15:34Z",
+    "event": "start",
+    "run": "random_mask__hoplegm__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-24T12:15:54Z",
+    "event": "start",
+    "run": "random_mask__walkthih__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-24T12:16:15Z",
+    "event": "start",
+    "run": "random_mask__walkg05__s3129",
+    "attempt": 0,
+    "run_kind": "train"
+  },
+  {
+    "time": "2026-12-25T04:12:52Z",
+    "event": "completed",
+    "run": "random_mask__hoplegm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-25T04:16:13Z",
+    "event": "completed",
+    "run": "random_mask__walkg05__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-25T04:23:25Z",
+    "event": "completed",
+    "run": "random_mask__walkg20__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-25T04:40:05Z",
+    "event": "completed",
+    "run": "random_mask__walkthih__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-25T04:41:00Z",
+    "event": "completed",
+    "run": "random_mask__hopfootm__s3129",
+    "attempt": 0,
+    "returncode": 0
+  },
+  {
+    "time": "2026-12-25T04:44:26Z",
+    "event": "completed",
+    "run": "random_mask__walklegh__s3129",
+    "attempt": 0,
+    "returncode": 0
+  }
+]

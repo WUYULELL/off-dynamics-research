@@ -1,0 +1,52 @@
+{
+  "stage": "j020",
+  "seed_origin": 3129,
+  "preflight_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "upstream_commit": "92099c986af4761c80d56aa960cd1664e29cc102",
+  "reference": {},
+  "job": "j020_scaled_awr_s3130",
+  "kind": "pilot",
+  "tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "seeds": [
+    3130
+  ],
+  "groups": [
+    {
+      "name": "scaled_awr",
+      "control": "scaled_awr",
+      "actor": "all",
+      "proportion": 0.8
+    }
+  ],
+  "train": {
+    "steps": 1000000,
+    "eval_every": 10000,
+    "eval_episodes": 10,
+    "save_last": 5,
+    "eval_max_steps": 1000,
+    "diag_window": 1000
+  },
+  "max_per_gpu": 6,
+  "mem_limit": 0.75,
+  "mem_estimate_gb": {
+    "train": 3.0,
+    "synther": 3.5
+  },
+  "external_retry_max": 3,
+  "launch_gap_seconds": 20,
+  "oom_cooldown_seconds": 300
+}

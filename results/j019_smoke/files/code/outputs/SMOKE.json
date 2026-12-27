@@ -1,0 +1,88 @@
+{
+  "job": "j019_smoke",
+  "time": "2026-12-20T11:07:38Z",
+  "checks": {
+    "preflight": true,
+    "all_runs_completed": true,
+    "synther_finite": true,
+    "fidelity_bitwise": true,
+    "qv_identical": true,
+    "diagnostics_recorded": true,
+    "all_expected_runs": true,
+    "pair_count_and_steps": true,
+    "crr_diagnostics": true,
+    "rows_vq_crr": true,
+    "rows_rho0_crr": true,
+    "rows_otdf_crr": true
+  },
+  "passed": true,
+  "fidelity": {
+    "fid_otdf_v2__walklegh__s3129": {
+      "first_eval": 16.938618858014827,
+      "reference_first_eval": 16.938618858014827,
+      "reference": "j018a_otdfv2_s3129 / otdf_v2__walklegh__s3129, step 10000",
+      "difference": 0.0
+    },
+    "fid_otdf_vq_v2__hopfootm__s3129": {
+      "first_eval": 63.742985588335486,
+      "reference_first_eval": 63.742985588335486,
+      "reference": "j018b_vqv2_s3129 / otdf_vq_v2__hopfootm__s3129, step 10000",
+      "difference": 0.0
+    },
+    "fid_rho0_v2__walkg05__s3129": {
+      "first_eval": 25.070507274418606,
+      "reference_first_eval": 25.070507274418606,
+      "reference": "j018a_rho0v2_s3129 / rho0_v2__walkg05__s3129, step 10000",
+      "difference": 0.0
+    }
+  },
+  "qv_pairs": [
+    {
+      "runs": [
+        "otdf_vq_v2__hoplegm__s3129",
+        "otdf_v2__hoplegm__s3129"
+      ],
+      "points": 3,
+      "identical": true
+    },
+    {
+      "runs": [
+        "otdf_crr__hoplegm__s3129",
+        "otdf_v2__hoplegm__s3129"
+      ],
+      "points": 3,
+      "identical": true
+    },
+    {
+      "runs": [
+        "vq_crr__hoplegm__s3129",
+        "otdf_vq_v2__hoplegm__s3129"
+      ],
+      "points": 3,
+      "identical": true
+    },
+    {
+      "runs": [
+        "rho0_crr__hoplegm__s3129",
+        "rho0_v2__hoplegm__s3129"
+      ],
+      "points": 3,
+      "identical": true
+    },
+    {
+      "runs": [
+        "actor_only_v2__hoplegm__s3129",
+        "rho0_v2__hoplegm__s3129"
+      ],
+      "points": 3,
+      "identical": true
+    }
+  ],
+  "estimate": {
+    "slowest_steps_per_second": 16.904674319962915,
+    "eval_seconds_per_point_smoke": 7.308367658678132,
+    "estimated_hours_per_full_job": 19.965513563750562,
+    "note": "concurrency in the smoke job is up to 6 processes"
+  },
+  "note": "j019: 6-task preflight, 7 short runs, 3 historical first evaluations within 1e-3, 5 Q/V digest pairs at 3 steps and valid CRR diagnostics. No return-based selection."
+}

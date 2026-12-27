@@ -1,0 +1,29 @@
+{
+  "time": "2026-12-24T12:08:47Z",
+  "runs": {
+    "otdf_crr__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "random_mask__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "uniform_bc__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "scaled_awr__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "fid_random_mask__hopfootm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "fid_uniform_bc__walklegh__s3130": {
+      "state": "completed",
+      "attempts": 0
+    }
+  }
+}

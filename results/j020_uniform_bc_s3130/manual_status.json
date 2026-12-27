@@ -1,0 +1,13 @@
+{
+  "source": "j020_crr_20261224_results_20261227_101405",
+  "imported_at": "2026-12-27T19:47:23+08:00",
+  "state": "finished",
+  "exit_code": 0,
+  "gpu": "0",
+  "attempt": 1,
+  "started_at": "2026-12-25T12:44:53+08:00",
+  "finished_at": "2026-12-26T05:59:39+08:00",
+  "n_files": 12,
+  "collect_stderr": null,
+  "reused": null
+}

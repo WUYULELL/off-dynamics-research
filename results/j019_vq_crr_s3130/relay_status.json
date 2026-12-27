@@ -1,0 +1,18 @@
+{
+  "job_id": "j019_vq_crr_s3130",
+  "attempts": 1,
+  "history": [
+    {
+      "time": "2026-12-27T19:47:22+08:00",
+      "state": "completed",
+      "note": "人工中转（labrun.sh，j019_crr_20261220_results_20261224_084321）"
+    }
+  ],
+  "state": "completed",
+  "note": "人工中转（labrun.sh，j019_crr_20261220_results_20261224_084321）",
+  "gpus": "1",
+  "started_at": "2026-12-21T19:57:19+08:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T17:21:18+08:00",
+  "updated_at": "2026-12-27T19:47:22+08:00"
+}

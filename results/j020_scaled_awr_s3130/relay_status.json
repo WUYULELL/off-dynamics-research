@@ -1,0 +1,18 @@
+{
+  "job_id": "j020_scaled_awr_s3130",
+  "attempts": 1,
+  "history": [
+    {
+      "time": "2026-12-27T19:47:23+08:00",
+      "state": "completed",
+      "note": "人工中转（labrun.sh，j020_crr_20261224_results_20261227_101405）"
+    }
+  ],
+  "state": "completed",
+  "note": "人工中转（labrun.sh，j020_crr_20261224_results_20261227_101405）",
+  "gpus": "3",
+  "started_at": "2026-12-26T11:35:15+08:00",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T10:11:48+08:00",
+  "updated_at": "2026-12-27T19:47:23+08:00"
+}

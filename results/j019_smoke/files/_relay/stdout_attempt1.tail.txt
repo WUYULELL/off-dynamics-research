@@ -1,0 +1,31 @@
+[kit] start 2026-12-20T18:48:09+08:00 attempt=1 CUDA_VISIBLE_DEVICES=0 maxsec=7200
+[kit] python=~/conda-envs/offdynamics38/bin/python
+[j019_crr] job=j019_smoke CUDA_VISIBLE_DEVICES=0
+[launcher 2026-12-20T10:48:32Z] job j019_smoke (smoke), CUDA_VISIBLE_DEVICES=0
+[launcher 2026-12-20T10:50:06Z] preflight passed (9 checks)
+[launcher 2026-12-20T10:50:06Z] start otdf_v2__hoplegm__s3129 (attempt 0, 1 running)
+[launcher 2026-12-20T10:50:06Z] status pending=9, running=1
+[launcher 2026-12-20T10:50:17Z] start otdf_vq_v2__hoplegm__s3129 (attempt 0, 2 running)
+[launcher 2026-12-20T10:50:27Z] start rho0_v2__hoplegm__s3129 (attempt 0, 3 running)
+[launcher 2026-12-20T10:50:37Z] start vq_crr__hoplegm__s3129 (attempt 0, 4 running)
+[launcher 2026-12-20T10:50:48Z] start rho0_crr__hoplegm__s3129 (attempt 0, 5 running)
+[launcher 2026-12-20T10:50:58Z] start otdf_crr__hoplegm__s3129 (attempt 0, 6 running)
+[launcher 2026-12-20T10:55:30Z] done rho0_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-20T10:55:30Z] start actor_only_v2__hoplegm__s3129 (attempt 0, 6 running)
+[launcher 2026-12-20T10:55:35Z] done otdf_vq_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-20T10:55:40Z] done otdf_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-20T10:55:41Z] start fid_otdf_v2__walklegh__s3129 (attempt 0, 5 running)
+[launcher 2026-12-20T10:55:51Z] done vq_crr__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-20T10:55:51Z] start fid_otdf_vq_v2__hopfootm__s3129 (attempt 0, 5 running)
+[launcher 2026-12-20T10:55:56Z] done rho0_crr__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-20T10:56:02Z] start fid_rho0_v2__walkg05__s3129 (attempt 0, 5 running)
+[launcher 2026-12-20T10:56:12Z] done otdf_crr__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-20T11:00:09Z] status completed=6, running=4
+[launcher 2026-12-20T11:00:29Z] done actor_only_v2__hoplegm__s3129 (0.1 h)
+[launcher 2026-12-20T11:06:41Z] done fid_otdf_v2__walklegh__s3129 (0.2 h)
+[launcher 2026-12-20T11:07:17Z] done fid_rho0_v2__walkg05__s3129 (0.2 h)
+[launcher 2026-12-20T11:07:37Z] done fid_otdf_vq_v2__hopfootm__s3129 (0.2 h)
+[launcher 2026-12-20T11:07:37Z] status completed=10
+[launcher 2026-12-20T11:07:38Z] all 10 runs completed
+[j019_crr] exit code 0
+[kit] end 2026-12-20T19:07:38+08:00 rc=0

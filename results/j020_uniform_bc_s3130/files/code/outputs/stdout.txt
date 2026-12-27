@@ -1,0 +1,119 @@
+[launcher 2026-12-25T04:45:04Z] job j020_uniform_bc_s3130 (pilot), CUDA_VISIBLE_DEVICES=0
+[launcher 2026-12-25T04:45:21Z] preflight passed (9 checks)
+[launcher 2026-12-25T04:45:21Z] start uniform_bc__hopfootm__s3130 (attempt 0, 1 running)
+[launcher 2026-12-25T04:45:21Z] status pending=5, running=1
+[launcher 2026-12-25T04:45:41Z] start uniform_bc__walkg20__s3130 (attempt 0, 2 running)
+[launcher 2026-12-25T04:46:02Z] start uniform_bc__walklegh__s3130 (attempt 0, 3 running)
+[launcher 2026-12-25T04:46:22Z] start uniform_bc__hoplegm__s3130 (attempt 0, 4 running)
+[launcher 2026-12-25T04:46:42Z] start uniform_bc__walkthih__s3130 (attempt 0, 5 running)
+[launcher 2026-12-25T04:47:02Z] start uniform_bc__walkg05__s3130 (attempt 0, 6 running)
+[launcher 2026-12-25T04:55:25Z] status running=6
+[launcher 2026-12-25T05:05:30Z] status running=6
+[launcher 2026-12-25T05:15:28Z] status running=6
+[launcher 2026-12-25T05:25:30Z] status running=6
+[launcher 2026-12-25T05:35:34Z] status running=6
+[launcher 2026-12-25T05:45:37Z] status running=6
+[launcher 2026-12-25T05:55:40Z] status running=6
+[launcher 2026-12-25T06:05:42Z] status running=6
+[launcher 2026-12-25T06:15:45Z] status running=6
+[launcher 2026-12-25T06:25:48Z] status running=6
+[launcher 2026-12-25T06:35:51Z] status running=6
+[launcher 2026-12-25T06:45:54Z] status running=6
+[launcher 2026-12-25T06:55:57Z] status running=6
+[launcher 2026-12-25T07:06:00Z] status running=6
+[launcher 2026-12-25T07:16:03Z] status running=6
+[launcher 2026-12-25T07:26:06Z] status running=6
+[launcher 2026-12-25T07:36:08Z] status running=6
+[launcher 2026-12-25T07:46:11Z] status running=6
+[launcher 2026-12-25T07:56:14Z] status running=6
+[launcher 2026-12-25T08:06:17Z] status running=6
+[launcher 2026-12-25T08:16:19Z] status running=6
+[launcher 2026-12-25T08:26:22Z] status running=6
+[launcher 2026-12-25T08:36:25Z] status running=6
+[launcher 2026-12-25T08:46:28Z] status running=6
+[launcher 2026-12-25T08:56:31Z] status running=6
+[launcher 2026-12-25T09:06:34Z] status running=6
+[launcher 2026-12-25T09:16:37Z] status running=6
+[launcher 2026-12-25T09:26:40Z] status running=6
+[launcher 2026-12-25T09:36:42Z] status running=6
+[launcher 2026-12-25T09:46:45Z] status running=6
+[launcher 2026-12-25T09:56:48Z] status running=6
+[launcher 2026-12-25T10:06:51Z] status running=6
+[launcher 2026-12-25T10:16:54Z] status running=6
+[launcher 2026-12-25T10:26:56Z] status running=6
+[launcher 2026-12-25T10:36:59Z] status running=6
+[launcher 2026-12-25T10:47:02Z] status running=6
+[launcher 2026-12-25T10:57:05Z] status running=6
+[launcher 2026-12-25T11:07:08Z] status running=6
+[launcher 2026-12-25T11:17:10Z] status running=6
+[launcher 2026-12-25T11:27:14Z] status running=6
+[launcher 2026-12-25T11:37:18Z] status running=6
+[launcher 2026-12-25T11:47:22Z] status running=6
+[launcher 2026-12-25T11:57:25Z] status running=6
+[launcher 2026-12-25T12:07:29Z] status running=6
+[launcher 2026-12-25T12:17:33Z] status running=6
+[launcher 2026-12-25T12:27:36Z] status running=6
+[launcher 2026-12-25T12:37:39Z] status running=6
+[launcher 2026-12-25T12:47:42Z] status running=6
+[launcher 2026-12-25T12:57:44Z] status running=6
+[launcher 2026-12-25T13:07:47Z] status running=6
+[launcher 2026-12-25T13:17:50Z] status running=6
+[launcher 2026-12-25T13:27:53Z] status running=6
+[launcher 2026-12-25T13:37:56Z] status running=6
+[launcher 2026-12-25T13:47:59Z] status running=6
+[launcher 2026-12-25T13:58:02Z] status running=6
+[launcher 2026-12-25T14:08:04Z] status running=6
+[launcher 2026-12-25T14:18:07Z] status running=6
+[launcher 2026-12-25T14:28:10Z] status running=6
+[launcher 2026-12-25T14:38:13Z] status running=6
+[launcher 2026-12-25T14:48:16Z] status running=6
+[launcher 2026-12-25T14:58:19Z] status running=6
+[launcher 2026-12-25T15:08:22Z] status running=6
+[launcher 2026-12-25T15:18:25Z] status running=6
+[launcher 2026-12-25T15:28:28Z] status running=6
+[launcher 2026-12-25T15:38:31Z] status running=6
+[launcher 2026-12-25T15:48:33Z] status running=6
+[launcher 2026-12-25T15:58:36Z] status running=6
+[launcher 2026-12-25T16:08:39Z] status running=6
+[launcher 2026-12-25T16:18:42Z] status running=6
+[launcher 2026-12-25T16:28:45Z] status running=6
+[launcher 2026-12-25T16:38:48Z] status running=6
+[launcher 2026-12-25T16:48:51Z] status running=6
+[launcher 2026-12-25T16:58:53Z] status running=6
+[launcher 2026-12-25T17:08:56Z] status running=6
+[launcher 2026-12-25T17:18:59Z] status running=6
+[launcher 2026-12-25T17:29:02Z] status running=6
+[launcher 2026-12-25T17:39:05Z] status running=6
+[launcher 2026-12-25T17:49:08Z] status running=6
+[launcher 2026-12-25T17:59:10Z] status running=6
+[launcher 2026-12-25T18:09:13Z] status running=6
+[launcher 2026-12-25T18:19:16Z] status running=6
+[launcher 2026-12-25T18:29:19Z] status running=6
+[launcher 2026-12-25T18:39:22Z] status running=6
+[launcher 2026-12-25T18:49:25Z] status running=6
+[launcher 2026-12-25T18:59:28Z] status running=6
+[launcher 2026-12-25T19:09:31Z] status running=6
+[launcher 2026-12-25T19:19:34Z] status running=6
+[launcher 2026-12-25T19:29:37Z] status running=6
+[launcher 2026-12-25T19:39:39Z] status running=6
+[launcher 2026-12-25T19:49:42Z] status running=6
+[launcher 2026-12-25T19:59:45Z] status running=6
+[launcher 2026-12-25T20:09:48Z] status running=6
+[launcher 2026-12-25T20:19:51Z] status running=6
+[launcher 2026-12-25T20:29:54Z] status running=6
+[launcher 2026-12-25T20:39:56Z] status running=6
+[launcher 2026-12-25T20:49:59Z] status running=6
+[launcher 2026-12-25T21:00:02Z] status running=6
+[launcher 2026-12-25T21:10:05Z] status running=6
+[launcher 2026-12-25T21:20:08Z] status running=6
+[launcher 2026-12-25T21:21:18Z] done uniform_bc__hoplegm__s3130 (16.6 h)
+[launcher 2026-12-25T21:30:10Z] status completed=1, running=5
+[launcher 2026-12-25T21:31:16Z] done uniform_bc__walkg05__s3130 (16.7 h)
+[launcher 2026-12-25T21:31:36Z] done uniform_bc__walkg20__s3130 (16.8 h)
+[launcher 2026-12-25T21:40:13Z] status completed=3, running=3
+[launcher 2026-12-25T21:50:16Z] status completed=3, running=3
+[launcher 2026-12-25T21:52:52Z] done uniform_bc__hopfootm__s3130 (17.1 h)
+[launcher 2026-12-25T21:59:34Z] done uniform_bc__walklegh__s3130 (17.2 h)
+[launcher 2026-12-25T21:59:39Z] done uniform_bc__walkthih__s3130 (17.2 h)
+[launcher 2026-12-25T21:59:39Z] status completed=6
+[launcher 2026-12-25T21:59:39Z] all 6 runs completed

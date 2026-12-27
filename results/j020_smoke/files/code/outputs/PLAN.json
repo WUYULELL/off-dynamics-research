@@ -1,0 +1,44 @@
+[
+  {
+    "id": "otdf_crr__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "random_mask__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "uniform_bc__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "scaled_awr__hoplegm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-legjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "fid_random_mask__hopfootm__s3129",
+    "kind": "train",
+    "task": "hopper-kinematic-footjnt-medium",
+    "seed": 3129,
+    "needs": null
+  },
+  {
+    "id": "fid_uniform_bc__walklegh__s3130",
+    "kind": "train",
+    "task": "walker2d-morph-leg-hard",
+    "seed": 3130,
+    "needs": null
+  }
+]

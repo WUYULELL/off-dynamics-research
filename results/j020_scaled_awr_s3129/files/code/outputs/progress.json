@@ -1,0 +1,29 @@
+{
+  "time": "2026-12-26T13:09:02Z",
+  "runs": {
+    "scaled_awr__hopfootm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "scaled_awr__walkg20__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "scaled_awr__walklegh__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "scaled_awr__hoplegm__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "scaled_awr__walkthih__s3129": {
+      "state": "completed",
+      "attempts": 0
+    },
+    "scaled_awr__walkg05__s3129": {
+      "state": "completed",
+      "attempts": 0
+    }
+  }
+}

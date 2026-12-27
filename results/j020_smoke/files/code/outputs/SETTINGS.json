@@ -1,0 +1,138 @@
+{
+  "stage": "j020",
+  "seed_origin": 3129,
+  "preflight_tasks": [
+    "hopper-kinematic-footjnt-medium",
+    "walker2d-gravity-2.0",
+    "walker2d-morph-leg-hard",
+    "hopper-kinematic-legjnt-medium",
+    "walker2d-kinematic-thighjnt-hard",
+    "walker2d-gravity-0.5"
+  ],
+  "upstream_commit": "92099c986af4761c80d56aa960cd1664e29cc102",
+  "reference": {},
+  "job": "j020_smoke",
+  "kind": "smoke",
+  "tasks": [
+    "hopper-kinematic-legjnt-medium"
+  ],
+  "seeds": [
+    3129
+  ],
+  "groups": [
+    {
+      "name": "otdf_crr",
+      "proportion": 0.8,
+      "actor": "all",
+      "crr": {
+        "kind": "binary_mean",
+        "samples": 4
+      }
+    },
+    {
+      "name": "random_mask",
+      "control": "random_mask",
+      "actor": "all",
+      "proportion": 0.8
+    },
+    {
+      "name": "uniform_bc",
+      "control": "uniform_bc",
+      "actor": "all",
+      "proportion": 0.8
+    },
+    {
+      "name": "scaled_awr",
+      "control": "scaled_awr",
+      "actor": "all",
+      "proportion": 0.8
+    }
+  ],
+  "train": {
+    "steps": 3000,
+    "eval_every": 1000,
+    "eval_episodes": 2,
+    "save_last": 0,
+    "eval_max_steps": 300,
+    "diag_window": 100
+  },
+  "max_per_gpu": 6,
+  "mem_limit": 0.75,
+  "mem_estimate_gb": {
+    "train": 3.0,
+    "synther": 3.5
+  },
+  "external_retry_max": 3,
+  "launch_gap_seconds": 10,
+  "oom_cooldown_seconds": 120,
+  "extra_runs": [
+    {
+      "id": "fid_random_mask__hopfootm__s3129",
+      "group": {
+        "name": "random_mask",
+        "control": "random_mask",
+        "actor": "all",
+        "proportion": 0.8
+      },
+      "task": "hopper-kinematic-footjnt-medium",
+      "seed": 3129,
+      "train": {
+        "steps": 10000,
+        "eval_every": 10000,
+        "eval_episodes": 10,
+        "save_last": 0,
+        "eval_max_steps": 1000,
+        "diag_window": 1000
+      },
+      "expect_crr": {
+        "score": 41.58430267557101,
+        "qv": "bafad14c4b7a35dd7b85a6684d05211cfe408adbfa23ff749fd8c72b79950797",
+        "counts": [
+          58022,
+          61743
+        ]
+      }
+    },
+    {
+      "id": "fid_uniform_bc__walklegh__s3130",
+      "group": {
+        "name": "uniform_bc",
+        "control": "uniform_bc",
+        "actor": "all",
+        "proportion": 0.8
+      },
+      "task": "walker2d-morph-leg-hard",
+      "seed": 3130,
+      "train": {
+        "steps": 10000,
+        "eval_every": 10000,
+        "eval_episodes": 10,
+        "save_last": 0,
+        "eval_max_steps": 1000,
+        "diag_window": 1000
+      },
+      "expect_crr": {
+        "score": 53.49814217720149,
+        "qv": "c15d527e9d42a0cc972672e07d7595679ba50bbb32aa75bce70cc08685648a81",
+        "counts": [
+          71302,
+          58913
+        ]
+      }
+    }
+  ],
+  "qv_pairs": [
+    [
+      "random_mask",
+      "otdf_crr"
+    ],
+    [
+      "uniform_bc",
+      "otdf_crr"
+    ],
+    [
+      "scaled_awr",
+      "otdf_crr"
+    ]
+  ]
+}

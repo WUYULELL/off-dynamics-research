@@ -1,0 +1,41 @@
+{
+  "job": "j020_smoke",
+  "time": "2026-12-24T12:08:47Z",
+  "checks": {
+    "preflight": true,
+    "completed": true,
+    "expected_runs": true,
+    "complete_otdf_crr": true,
+    "complete_random_mask": true,
+    "complete_uniform_bc": true,
+    "complete_scaled_awr": true,
+    "qv_random_mask_otdf_crr": true,
+    "qv_uniform_bc_otdf_crr": true,
+    "qv_scaled_awr_otdf_crr": true,
+    "crr_pass_rates": true,
+    "replay_random_mask": true,
+    "distinct_random_mask": true,
+    "replay_uniform_bc": true,
+    "distinct_uniform_bc": true,
+    "replay_scaled_awr": true,
+    "distinct_scaled_awr": true,
+    "all_masks_match": true,
+    "historical_fid_random_mask__hopfootm__s3129": true,
+    "historical_fid_uniform_bc__walklegh__s3130": true
+  },
+  "passed": true,
+  "fidelity": [
+    {
+      "run": "fid_random_mask__hopfootm__s3129",
+      "difference": 0.0,
+      "qv_ok": true,
+      "counts_ok": true
+    },
+    {
+      "run": "fid_uniform_bc__walklegh__s3130",
+      "difference": 0.0,
+      "qv_ok": true,
+      "counts_ok": true
+    }
+  ]
+}
